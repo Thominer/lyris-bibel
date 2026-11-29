@@ -71,17 +71,36 @@ if(W&&WP&&/^\w+\.html$/.test(WP.d)){W.href=WP.d+'?weiter';$('weiter-ort').textCo
 function navBereit(){ort();var rumpf=document.querySelector('#navi .blatt-rumpf');
  document.querySelectorAll('#navi details.buch').forEach(function(d){d.classList.toggle('aktuell',d.getAttribute('data-abk')===HIER);});
  var d=HIER&&document.querySelector('#navi details.buch[data-abk="'+HIER+'"]');
- if(d){d.open=true;if(ORT.k){var r=$('k-'+HIER+'-'+ORT.k);if(r)r.checked=true;}
-  requestAnimationFrame(function(){rumpf.scrollTop+=d.getBoundingClientRect().top-rumpf.getBoundingClientRect().top-6;});}
+ if(d){d.open=true;d.querySelectorAll('input.kw:checked').forEach(function(r){r.checked=false;});
+  var c=ORT.k&&d.querySelector('.kapitel.gitter>[data-k="'+ORT.k+'"]');if(c)versfeld(c,true);
+  // zuerst der Buchanfang; ginge das Versfeld des Kapitels dabei unten hinaus, die Kapitelzeile weiter oben
+  requestAnimationFrame(function(){var rr=rumpf.getBoundingClientRect(),dy=d.getBoundingClientRect().top-rr.top-6;
+   if(VF){var u=VF.vp.getBoundingClientRect().bottom-dy-rr.bottom+12;if(u>0)dy+=Math.min(u,c.getBoundingClientRect().top-rr.top-dy-60);}
+   rumpf.scrollTop+=dy;});}
  var q=document.querySelector('#navi input[name="q"]');if(q&&FEIN.matches)q.focus({preventScroll:true});}
-// Kapitel der übrigen Bücher: ohne Skript ein Verweis auf das Kapitel, mit Skript zuerst das Versraster
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('.kapitel.gitter>a[data-k]');if(!a)return;
- var d=a.closest('details.buch'),b=d&&NACH[d.getAttribute('data-abk')];if(!b)return;ev.preventDefault();var war=a.classList.contains('gew');
- d.querySelectorAll('.vp.js').forEach(function(x){x.remove();});d.querySelectorAll('a.gew').forEach(function(x){x.classList.remove('gew');});
- if(war)return;a.classList.add('gew');var k=+a.getAttribute('data-k'),vs=verse(b,k),ziel=b.datei+'#'+b.abk+'-'+k;
- var vp=el('div','vp offen js'),kp=el('div','vf-kopf'),l=el('a','vf-lesen',b.wort==='Psalm'?'Psalm lesen':'Kapitel lesen'),g=el('div','gitter verse');
+// Kapitel → Verse: Ohne Skript verweist ein Kapitel auf seine Seite (übrige Bücher) oder zeigt die Verse unter allen
+// Kapiteln (aktuelles Buch). Mit Skript klappen die Verse wie ein Aufklappfeld direkt unter der Zeile des gewählten
+// Kapitels auf, ein Pfeil zeigt auf das Kapitel (Wunsch des Übersetzers vom 29.11.2026).
+var VF=null;
+function versfeld(a,still){var d=a.closest('details.buch'),b=d&&NACH[d.getAttribute('data-abk')];if(!b)return;
+ var war=a.classList.contains('gew');
+ document.querySelectorAll('#navi .vp.js').forEach(function(x){x.remove();});
+ document.querySelectorAll('#navi .kapitel.gitter>.gew').forEach(function(x){x.classList.remove('gew');});VF=null;
+ if(war&&!still)return;a.classList.add('gew');
+ var k=+a.getAttribute('data-k'),vs=verse(b,k),ziel=(b.abk===HIER?'':b.datei)+'#'+b.abk+'-'+k;
+ var vp=el('div','vp offen js aufklapp'),kp=el('div','vf-kopf'),l=el('a','vf-lesen',b.wort==='Psalm'?'Psalm lesen':'Kapitel lesen'),g=el('div','gitter verse');
  kp.appendChild(el('span','vf-titel',kapname(b,k)+' · '+vs.length+(vs.length===1?' Vers':' Verse')));l.href=ziel;kp.appendChild(l);vp.appendChild(kp);
- vs.forEach(function(v){var x=el('a',null,v);x.href=ziel+'-'+v;g.appendChild(x);});vp.appendChild(g);a.parentNode.appendChild(vp);});
+ vs.forEach(function(v){var x=el('a',null,v);x.href=ziel+'-'+v;g.appendChild(x);});vp.appendChild(g);
+ VF={a:a,vp:vp};setzeVF();
+ if(!still)requestAnimationFrame(function(){vp.scrollIntoView({block:'nearest',behavior:'smooth'});});}
+// das Feld hinter das letzte Kapitel derselben Zeile setzen; nach dem Drehen neu
+function setzeVF(){if(!VF)return;var a=VF.a,z=a,n=a.nextElementSibling;
+ while(n&&n.hasAttribute('data-k')&&n.offsetTop===a.offsetTop){z=n;n=n.nextElementSibling;}
+ z.parentNode.insertBefore(VF.vp,z.nextSibling);
+ VF.vp.style.setProperty('--pfeil',Math.round(a.offsetLeft+a.offsetWidth/2-VF.vp.offsetLeft)+'px');}
+window.addEventListener('resize',function(){if(VF)requestAnimationFrame(setzeVF);});
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('#navi .kapitel.gitter>a[data-k],#navi .kapitel.gitter>label[data-k]');
+ if(!a)return;ev.preventDefault();var d=a.closest('details.buch');if(d)d.querySelectorAll('input.kw:checked').forEach(function(r){r.checked=false;});versfeld(a);});
 
 // Sprungziel hervorheben
 function hebe(e){if(!e.matches('sup.v,span.initiale'))return;var sec=e.closest('.kapitel-text');if(!sec)return;
