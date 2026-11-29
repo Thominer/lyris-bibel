@@ -191,7 +191,8 @@ details.buch.aktuell>summary .bname{color:var(--akzent)}
 .segment{max-width:100%}
 @media (max-width:420px){#einst .zeile>.segment{flex:1 1 100%}#einst .segment label{flex:1 1 auto;padding:0 .4rem}}
 .segment.groesse label{padding:0 .35rem;min-width:2.3rem;line-height:1}
-#einst .segment.groesse label{min-width:0;flex:1 1 0;padding:0 .15rem}
+.segment.groesse label{min-width:2.6rem;padding:0 .45rem}
+@media (max-width:420px){#einst .segment.groesse label{min-width:0;flex:1 1 0;padding:0 .15rem}}
 .einst-hinweis{font-size:.8rem;color:var(--leise);margin:.6rem 0 0}
 .einst-hinweis a{color:var(--akzent);text-decoration:none}.einst-hinweis a::after{content:" →"}
 .nur-gross{}

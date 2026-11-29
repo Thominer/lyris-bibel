@@ -84,8 +84,8 @@ function navBereit(){ort();var rumpf=document.querySelector('#navi .blatt-rumpf'
 var VF=null;
 function versfeld(a,still){var d=a.closest('details.buch'),b=d&&NACH[d.getAttribute('data-abk')];if(!b)return;
  var war=a.classList.contains('gew');
- document.querySelectorAll('#navi .vp.js').forEach(function(x){x.remove();});
- document.querySelectorAll('#navi .kapitel.gitter>.gew').forEach(function(x){x.classList.remove('gew');});VF=null;
+ document.querySelectorAll('.vp.js').forEach(function(x){x.remove();});
+ document.querySelectorAll('.kapitel.gitter>.gew').forEach(function(x){x.classList.remove('gew');});VF=null;
  if(war&&!still)return;a.classList.add('gew');
  var k=+a.getAttribute('data-k'),vs=verse(b,k),ziel=(b.abk===HIER?'':b.datei)+'#'+b.abk+'-'+k;
  var vp=el('div','vp offen js aufklapp'),kp=el('div','vf-kopf'),l=el('a','vf-lesen',b.wort==='Psalm'?'Psalm lesen':'Kapitel lesen'),g=el('div','gitter verse');
@@ -99,7 +99,7 @@ function setzeVF(){if(!VF)return;var a=VF.a,z=a,n=a.nextElementSibling;
  z.parentNode.insertBefore(VF.vp,z.nextSibling);
  VF.vp.style.setProperty('--pfeil',Math.round(a.offsetLeft+a.offsetWidth/2-VF.vp.offsetLeft)+'px');}
 window.addEventListener('resize',function(){if(VF)requestAnimationFrame(setzeVF);});
-document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('#navi .kapitel.gitter>a[data-k],#navi .kapitel.gitter>label[data-k]');
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('.kapitel.gitter>a[data-k],.kapitel.gitter>label[data-k]');
  if(!a)return;ev.preventDefault();var d=a.closest('details.buch');if(d)d.querySelectorAll('input.kw:checked').forEach(function(r){r.checked=false;});versfeld(a);});
 
 // Sprungziel hervorheben
