@@ -382,7 +382,10 @@ mark{background:var(--hl);color:inherit;border-radius:2px;padding:0 .05em}
 .seite{--schrift:'Cardo','Times New Roman',serif;--sf:1}
 main,#pop{font-family:var(--schrift);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 main{font-size:calc(1em * var(--fs) * var(--sf))}
-#pop{font-size:calc(.95rem * var(--sf))}
+/* Fussnoten etwas grösser (Wunsch des Übersetzers vom 01.12.2026); das Fenster folgt auch der Schriftgrösse */
+#pop{font-size:calc(1.05rem * (1 + (var(--fs) - 1) * .7) * var(--sf))}
+.fussnoten{font-size:.88em}
+.randnote{font-size:.86em}
 .titelei{font-family:'Cardo','Times New Roman',serif}
 .ktext>h2,sup.v,.initiale{font-variant-numeric:lining-nums}
 #einst .zeile>.segment.schriften{flex:1 1 100%;display:grid;grid-template-columns:repeat(3,1fr)}
