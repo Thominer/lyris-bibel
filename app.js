@@ -29,7 +29,7 @@ var DUNKEL=window.matchMedia('(prefers-color-scheme: dark)');if(DUNKEL.addEventL
 
 // Bücher, Kapitel und Verse aus verzeichnis.js
 var BUE=[],NACH={};
-(window.LYB_V||[]).forEach(function(x){var b={abk:x[0],name:x[1],wort:x[2],datei:x[3],kap:x[4],kurz:x[5]};BUE.push(b);NACH[b.abk]=b;});
+(window.LYB_V||[]).forEach(function(x){var b={abk:x[0],name:x[1],wort:x[2],datei:x[3],kap:x[4],kurz:x[5],g:x[6]||0,t:x[7]||'a'};BUE.push(b);NACH[b.abk]=b;});
 function kapname(b,k){return b.kap.length>1?(b.wort==='Psalm'?'Psalm '+k:b.name+' '+k):b.name;}
 function verse(b,k){var x=b.kap[k-1],o=[];if(x==null)return o;if(typeof x!=='number')return x.map(String);for(var i=1;i<=x;i++)o.push(String(i));return o;}
 function stelle(b,k,v){return b.kap.length>1?b.kurz+' '+k+(v?','+v:''):b.kurz+(v?' '+v:'');}
@@ -68,7 +68,7 @@ var W=$('weiter'),WP=lies(POS);
 if(W&&WP&&/^\w+\.html$/.test(WP.d)){W.href=WP.d+'?weiter';$('weiter-ort').textContent=WP.ort||'';W.hidden=false;}
 
 // Navigator beim Öffnen auf das aktuelle Buch und Kapitel stellen
-function navBereit(){ort();var rumpf=document.querySelector('#navi .blatt-rumpf');
+function navBereit(){ort();if(R.classList.contains('raster')&&SZK0){szStart();return;}var rumpf=document.querySelector('#navi .blatt-rumpf');
  document.querySelectorAll('#navi details.buch').forEach(function(d){d.classList.toggle('aktuell',d.getAttribute('data-abk')===HIER);});
  var d=HIER&&document.querySelector('#navi details.buch[data-abk="'+HIER+'"]');
  if(d){d.open=true;d.querySelectorAll('input.kw:checked').forEach(function(r){r.checked=false;});
@@ -78,6 +78,45 @@ function navBereit(){ort();var rumpf=document.querySelector('#navi .blatt-rumpf'
    if(VF){var u=VF.vp.getBoundingClientRect().bottom-dy-rr.bottom+12;if(u>0)dy+=Math.min(u,c.getBoundingClientRect().top-rr.top-dy-60);}
    rumpf.scrollTop+=dy;});}
  var q=document.querySelector('#navi input[name="q"]');if(q&&FEIN.matches)q.focus({preventScroll:true});}
+// Schnellzugriff: Bücher, Kapitel und Verse als Raster nebeneinander, auf schmalen Bildschirmen Schritt für Schritt.
+// Der Knopf neben «Aa» wechselt zwischen Liste und Raster; die Wahl bleibt gespeichert.
+var SZ=null,SZB=null,SZK=null,RASTER='lyb-navi-raster';
+function knopf(cls,text){var x=el('button',cls,text);x.type='button';return x;}
+function szBau(){if(SZ)return SZ;var bl=document.querySelector('#navi .blatt');if(!bl||!BUE.length)return null;
+ SZ=el('div');SZ.id='schnell';var kp=el('div','sz-kopf'),z=knopf('schliessen sz-zurueck','‹'),l=el('a','sz-lesen');
+ z.setAttribute('aria-label','Zurück');kp.appendChild(z);kp.appendChild(el('div','sz-titel'));kp.appendChild(l);SZ.appendChild(kp);
+ var sp=el('div','sz-spalten'),cb=el('div','sz-sp sz-b');cb.appendChild(el('p','sz-spname','Buch'));
+ ['a','n'].forEach(function(te){var g=el('div','sz-gitter');
+  BUE.forEach(function(b){if(b.t!==te)return;var x=knopf('sz-buch g'+b.g,b.kurz);x.dataset.abk=b.abk;x.title=b.name;
+   if(b.kurz.length>5)x.classList.add('lang');g.appendChild(x);});if(g.children.length)cb.appendChild(g);});
+ sp.appendChild(cb);sp.appendChild(el('div','sz-sp sz-k'));sp.appendChild(el('div','sz-sp sz-v'));SZ.appendChild(sp);
+ bl.insertBefore(SZ,bl.querySelector('.blatt-fuss'));
+ SZ.addEventListener('click',function(ev){var x=ev.target.closest('button');if(!x)return;var b;
+  if(x.classList.contains('sz-buch')){SZB=x.dataset.abk;b=NACH[SZB];SZK=b.kap.length===1?1:null;szZeig(SZK?'v':'k');}
+  else if(x.classList.contains('sz-kap')){SZK=+x.dataset.k;szZeig('v');}
+  else if(x.classList.contains('sz-zurueck')){b=NACH[SZB];szZeig(SZ.dataset.schritt==='v'&&b&&b.kap.length>1?'k':'b');}});
+ return SZ;}
+function szZeig(schritt){var b=SZB&&NACH[SZB],t=SZ.querySelector('.sz-titel'),l=SZ.querySelector('.sz-lesen'),
+  ck=SZ.querySelector('.sz-k'),cv=SZ.querySelector('.sz-v');
+ SZ.querySelectorAll('.sz-buch').forEach(function(x){x.classList.toggle('gew',x.dataset.abk===SZB);});
+ ck.textContent='';cv.textContent='';ck.appendChild(el('p','sz-spname',b&&b.wort==='Psalm'?'Psalm':'Kapitel'));cv.appendChild(el('p','sz-spname','Vers'));
+ if(!b){t.textContent='Buch wählen';l.hidden=true;ck.appendChild(el('p','sz-leer','Zuerst ein Buch wählen.'));}
+ else{var basis=(b.abk===HIER?'':b.datei)+'#'+b.abk,g=el('div','sz-gitter');
+  for(var k=1;k<=b.kap.length;k++){var x=knopf('sz-kap',String(k));x.dataset.k=k;if(k===SZK)x.classList.add('gew');g.appendChild(x);}
+  ck.appendChild(g);l.hidden=false;
+  if(SZK){t.textContent=kapname(b,SZK);var gv=el('div','sz-gitter');
+   verse(b,SZK).forEach(function(v){var a=el('a','sz-vers',v);a.href=basis+'-'+SZK+'-'+v;gv.appendChild(a);});cv.appendChild(gv);
+   l.textContent=b.wort==='Psalm'?'Psalm lesen':(b.kap.length>1?'Kapitel lesen':'Buch lesen');l.href=basis+'-'+SZK;}
+  else{t.textContent=b.name;l.textContent='Buch lesen';l.href=basis;cv.appendChild(el('p','sz-leer',b.wort==='Psalm'?'Einen Psalm wählen.':'Ein Kapitel wählen.'));}}
+ SZ.dataset.schritt=schritt;
+ requestAnimationFrame(function(){SZ.querySelectorAll('.sz-sp').forEach(function(c){var w=c.querySelector('.gew');c.scrollTop=0;
+  if(w&&w.offsetTop+w.offsetHeight>c.clientHeight)c.scrollTop=w.offsetTop-c.clientHeight/3;});});}
+function szStart(){if(!szBau())return;SZB=HIER&&NACH[HIER]?HIER:null;
+ SZK=SZB?(ORT.abk===SZB&&ORT.k?+ORT.k:(NACH[SZB].kap.length===1?1:null)):null;szZeig(SZK?'v':(SZB?'k':'b'));}
+function szModus(an){R.classList.toggle('raster',an);schreib(RASTER,an?1:0);var k=$('sz-knopf');if(k)k.setAttribute('aria-pressed',an?'true':'false');
+ if(an)szStart();else navBereit();}
+var SZK0=$('sz-knopf');if(SZK0){if(lies(RASTER)){R.classList.add('raster');SZK0.setAttribute('aria-pressed','true');}
+ SZK0.addEventListener('click',function(){szModus(!R.classList.contains('raster'));});}
 // Kapitel → Verse: Ohne Skript verweist ein Kapitel auf seine Seite (übrige Bücher) oder zeigt die Verse unter allen
 // Kapiteln (aktuelles Buch). Mit Skript klappen die Verse wie ein Aufklappfeld direkt unter der Zeile des gewählten
 // Kapitels auf, ein Pfeil zeigt auf das Kapitel (Wunsch des Übersetzers vom 29.11.2026).
