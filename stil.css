@@ -244,7 +244,7 @@ p.prosa{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .poesie .z2{padding-left:3.6em}
 .initiale{float:left;font-size:3.1em;line-height:.9;margin:.06em .12em 0 0;color:var(--akzent)}
 p.mit-initiale::after{content:"";display:block;clear:both}
-sup.v{font-size:.62em;color:var(--akzent);font-weight:normal;vertical-align:.55em;line-height:0}
+sup.v{font-size:.62em;color:var(--akzent);font-weight:normal;vertical-align:.55em;line-height:0;margin-right:-.2em}
 sup.fn{line-height:0;vertical-align:.55em;font-size:.78em}
 sup.fn a{color:var(--akzent);text-decoration:none;font-style:italic;padding:.15em .14em;margin:0 -.04em}
 #e-v-aus:checked~.seite sup.v{font-size:0;margin:0}
