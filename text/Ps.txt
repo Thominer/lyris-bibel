@@ -133,14 +133,14 @@
 11	6	Regnen lässt er auf die Frevler Schlingen; Feuer und Schwefel und ein dörrender Wind sind ihnen als Becher zugeteilt.
 11	7	Denn gerecht ist der HERR, Gerechtigkeit liebt er; die Redlichen werden sein Angesicht erschauen.
 12	1	Dem Chormeister. Auf der Achten. Ein Psalm. Von David.
-12	2	Rette, HERR, denn der Getreue hat ein Ende genommen, denn geschwunden sind die Verlässlichen unter den Menschenkindern.
-12	3	Trug reden sie, einer mit seinem Nächsten, mit glatter Lippe, mit zweierlei Herz reden sie.
-12	4	Der HERR haue ab alle glatten Lippen, die Zunge, die Grosses redet,
-12	5	sie, die sagen: «Mit unserer Zunge werden wir mächtig, unsere Lippen sind auf unserer Seite — wer ist uns Herr?»
-12	6	«Wegen der Verheerung der Elenden, wegen des Stöhnens der Armen stehe ich jetzt auf», spricht der HERR, «ich setze in Rettung, wen man anfaucht.»
-12	7	Die Sprüche des HERRN sind reine Sprüche, Silber, geläutert im Tiegel zur Erde hin, siebenfach geklärt.
-12	8	Du, HERR, wirst sie behüten, wirst ihn bewahren vor diesem Geschlecht für immer.
-12	9	Ringsum gehen die Frevler umher, wenn Niedertracht sich erhebt bei den Menschenkindern.
+12	2	Rette, HERR! Der Getreue ist dahin, die Verlässlichen sind ausgestorben unter den Menschen.
+12	3	Trug redet jeder mit seinem Nächsten, mit glatten Lippen, mit zweierlei Herz reden sie.
+12	4	Der HERR schneide alle glatten Lippen ab, die Zunge, die grosse Reden führt.
+12	5	Sie sprechen: «Unsere Zunge macht uns mächtig, unsere Lippen halten zu uns — wer ist Herr über uns?»
+12	6	«Verheerung trifft die Elenden, die Armen stöhnen — jetzt stehe ich auf», spricht der HERR, «ich rette, wen man anfaucht.»
+12	7	Rein ist, was der HERR spricht: Silber, geläutert im Tiegel zur Erde hin, siebenfach geklärt.
+12	8	Du, HERR, wirst sie behüten, wirst ihn vor diesem Geschlecht bewahren, für immer.
+12	9	Ringsum streifen die Frevler, wenn Niedertracht obenan steht unter den Menschen.
 13	1	Dem Chormeister. Ein Psalm. Von David.
 13	2	Wie lange, HERR, vergisst du mich — für alle Zeit? Wie lange verbirgst du vor mir dein Angesicht?
 13	3	Wie lange soll ich Pläne wälzen in meiner Seele, Gram in meinem Herzen bei Tag? Wie lange erhebt sich mein Feind über mich?
@@ -159,17 +159,17 @@
 15	3	wer nicht mit seiner Zunge umhergeht, seinem Nächsten nichts Böses tut und keine Schmach auf den lädt, der ihm nahesteht;
 15	4	verachtet ist in seinen Augen der Verworfene, die aber den HERRN fürchten, ehrt er; er schwört, sich Böses zu tun, und ändert es nicht;
 15	5	sein Silbergeld gibt er nicht auf Zins, und Bestechung gegen den Unschuldigen nimmt er nicht. Wer dies tut, wird niemals wanken.
-16	1	Ein Miktam. Von David. Behüte mich, Gott, denn bei dir berge ich mich.
-16	2	Du sagst zum HERRN: «Du bist mein Herr; mein Gutes gibt es nicht ausser dir.»
-16	3	Die Heiligen, die im Land sind, sie — und die Machtvollen, an denen all mein Gefallen ist.
-16	4	Ihre Schmerzen mehren sich — einem anderen sind sie zugeeilt; ihre Trankopfer aus Blut spende ich nicht, und ihre Namen hebe ich nicht auf meine Lippen.
-16	5	Der HERR ist die Zuteilung meines Anteils und mein Becher; du bist es, der mein Los wahrt.
-16	6	Die Messschnüre fielen mir ins Liebliche; ja, das Erbe ist schön für mich.
-16	7	Ich will den HERRN preisen, der mich beraten hat; auch in den Nächten haben mich meine Nieren erzogen.
-16	8	Den HERRN habe ich mir beständig vor Augen gestellt; denn er ist zu meiner Rechten, ich wanke nicht.
-16	9	Darum freut sich mein Herz, und meine Herrlichkeit jauchzt; auch mein Fleisch wird sicher wohnen.
+16	1	Ein Miktam. Von David. Behüte mich, Gott, ich berge mich bei dir.
+16	2	Meine Seele, du sprichst zum HERRN: «Mein Herr bist du, kein Gut habe ich ausser dir.»
+16	3	Den Heiligen im Land und den Edlen gilt all mein Gefallen.
+16	4	Es mehren sich die Schmerzen derer, die einem andern nachlaufen; ihre Trankopfer von Blut giesse ich nicht aus, ihre Namen kommen mir nicht über die Lippen.
+16	5	Mein zugemessener Anteil, mein Becher ist der HERR; du hältst mein Los in der Hand.
+16	6	Die Messschnur fiel mir auf lieblichen Grund; wie schön ist mein Erbe!
+16	7	Preisen will ich den HERRN, der mir Rat gibt; selbst nachts mahnen mich meine Nieren.
+16	8	Den HERRN habe ich allezeit vor Augen; mit ihm zu meiner Rechten wanke ich nicht.
+16	9	Darum freut sich mein Herz, meine Herrlichkeit jauchzt; auch mein Fleisch wohnt geborgen.
 16	10	Denn du überlässt meine Seele nicht dem Totenreich, du lässt deinen Getreuen die Grube nicht sehen.
-16	11	Du tust mir den Pfad des Lebens kund; Freuden, die sättigen, sind bei deinem Angesicht, Liebliches in deiner Rechten für alle Zeit.
+16	11	Du zeigst mir den Pfad des Lebens; bei deinem Angesicht ist Freude, die sättigt, in deiner Rechten Liebliches für alle Zeit.
 17	1	Ein Gebet. Von David. Erhöre, HERR, die Gerechtigkeit, hab acht auf meinen Aufschrei, vernimm mein Gebet von Lippen ohne Arglist.
 17	2	Von deinem Angesicht gehe mein Recht hervor; deine Augen erschauen Aufrichtigkeit.
 17	3	Du hast mein Herz geprüft, hast mich in der Nacht aufgesucht, hast mich geläutert — du findest nichts. Ich habe es bedacht: Mein Mund geht nicht darüber hinaus.
