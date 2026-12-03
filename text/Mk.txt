@@ -1,8 +1,8 @@
 1	1	Anfang des Evangeliums von Jesus Christus.
-1	2	Wie geschrieben steht bei Jesaja, dem Propheten: «Siehe, ich sende meinen Boten vor deinem Angesicht her, der deinen Weg zurüsten wird.
+1	2	Wie geschrieben steht bei Jesaja, dem Propheten: «Siehe, ich sende meinen Boten vor deinem Angesicht her, der deinen Weg bereiten wird.
 1	3	Stimme eines Rufenden in der Wüste: Bereitet den Weg des HERRN, macht gerade seine Pfade!»
 1	4	Johannes der Täufer trat auf in der Wüste und rief eine Taufe der Umkehr aus zur Vergebung der Sünden.
-1	5	Und das ganze Land Judäa und alle Jerusalemer zogen hinaus zu ihm und liessen sich von ihm taufen im Jordanstrom und bekannten ihre Sünden.
+1	5	Und das ganze Land Judäa und alle Bewohner Jerusalems zogen hinaus zu ihm und liessen sich von ihm taufen im Jordan und bekannten ihre Sünden.
 1	6	Und Johannes war bekleidet mit Kamelhaar und einem ledernen Gürtel um seine Hüften, und er ass Heuschrecken und wilden Honig.
 1	7	Und er rief aus: «Es kommt nach mir, der stärker ist als ich, und ich bin nicht tauglich, mich zu bücken und den Riemen seiner Sandalen zu lösen.
 1	8	Ich habe euch mit Wasser getauft, er aber wird euch mit heiligem Geist taufen.»
@@ -13,15 +13,15 @@
 1	13	Und er war in der Wüste vierzig Tage, versucht vom Satan, und er war bei den wilden Tieren, und die Engel dienten ihm.
 1	14	Nachdem aber Johannes ausgeliefert worden war, kam Jesus nach Galiläa und rief das Evangelium Gottes aus
 1	15	und sagte: «Die Zeit ist erfüllt, und das Königreich Gottes ist nahe gekommen. Kehrt um und glaubt an das Evangelium!»
-1	16	Und als er am Meer von Galiläa entlangging, sah er Simon und Andreas, den Bruder Simons, wie sie die Netze im Meer auswarfen; denn sie waren Fischer.
-1	17	Und Jesus sagte zu ihnen: «Kommt her, mir nach, und ich werde euch zu Menschenfischern machen.»
+1	16	Und als er am See von Galiläa entlangging, sah er Simon und Andreas, den Bruder Simons, wie sie die Netze im See auswarfen; denn sie waren Fischer.
+1	17	Und Jesus sagte zu ihnen: «Kommt, mir nach, und ich werde euch zu Menschenfischern machen.»
 1	18	Und sogleich liessen sie die Netze und folgten ihm.
 1	19	Und als er ein wenig weiterging, sah er Jakobus, den Sohn des Zebedäus, und Johannes, seinen Bruder, wie sie im Boot die Netze ausbesserten.
 1	20	Und sogleich rief er sie; und sie liessen ihren Vater Zebedäus im Boot mit den Tagelöhnern und gingen ihm nach.
 1	21	Und sie gingen nach Kafarnaum hinein. Und sogleich am Sabbat lehrte er in der Synagoge.
 1	22	Und sie waren ausser sich über seine Lehre; denn er lehrte sie wie einer, der Vollmacht hat, und nicht wie die Schriftgelehrten.
 1	23	Und sogleich war in ihrer Synagoge ein Mensch mit einem unreinen Geist, und er schrie auf
-1	24	und sagte: «Was haben wir mit dir zu schaffen, Jesus von Nazaret? Du bist gekommen, uns zu vertilgen. Ich weiss, wer du bist: der Heilige Gottes.»
+1	24	und sagte: «Was haben wir mit dir zu schaffen, Jesus von Nazaret? Bist du gekommen, uns zu vertilgen? Ich weiss, wer du bist: der Heilige Gottes.»
 1	25	Und Jesus fuhr ihn an: «Verstumme und fahre aus von ihm!»
 1	26	Und der unreine Geist zerrte ihn hin und her, rief mit lauter Stimme und fuhr aus von ihm.
 1	27	Und alle waren bestürzt, sodass sie sich untereinander fragten: «Was ist das? Eine neue Lehre mit Vollmacht! Auch den unreinen Geistern befiehlt er, und sie gehorchen ihm.»
@@ -29,20 +29,20 @@
 1	29	Und sogleich gingen sie aus der Synagoge hinaus und kamen in das Haus des Simon und Andreas, mit Jakobus und Johannes.
 1	30	Die Schwiegermutter Simons aber lag im Fieber, und sogleich sagten sie ihm von ihr.
 1	31	Und er trat herzu, ergriff ihre Hand und liess sie aufstehen; und das Fieber liess sie, und sie diente ihnen.
-1	32	Als es aber Abend geworden war und die Sonne untergegangen, brachten sie alle Kranken und Besessenen zu ihm;
+1	32	Als es aber Abend geworden und die Sonne untergegangen war, brachten sie alle Kranken und Besessenen zu ihm;
 1	33	und die ganze Stadt war vor der Tür versammelt.
 1	34	Und er heilte viele, die an mancherlei Krankheiten litten, und trieb viele Dämonen aus; und er liess die Dämonen nicht reden, denn sie kannten ihn.
-1	35	Und frühmorgens, als es noch tief in der Nacht war, stand er auf, ging hinaus und ging fort an einen einsamen Ort, und dort betete er.
+1	35	Und frühmorgens, als es noch finster war, stand er auf, ging hinaus und ging fort an einen einsamen Ort, und dort betete er.
 1	36	Und Simon und die mit ihm waren, eilten ihm nach
 1	37	und fanden ihn und sagten zu ihm: «Alle suchen dich.»
 1	38	Und er sagte zu ihnen: «Lasst uns anderswohin gehen, in die Ortschaften ringsum, damit ich auch dort ausrufe; denn dazu bin ich hinausgegangen.»
 1	39	Und er ging und rief aus in ihren Synagogen in ganz Galiläa und trieb die Dämonen aus.
 1	40	Und es kam ein Aussätziger zu ihm, bat ihn, kniete nieder und sagte zu ihm: «Wenn du willst, kannst du mich rein machen.»
-1	41	Und er wurde zornig, streckte seine Hand aus, berührte ihn und sagte zu ihm: «Ich will, werde rein!»
+1	41	Und innerlich bewegt, streckte er seine Hand aus, berührte ihn und sagte zu ihm: «Ich will, werde rein!»
 1	42	Und sogleich wich der Aussatz von ihm, und er wurde rein.
 1	43	Und er herrschte ihn an und trieb ihn sogleich fort
 1	44	und sagte zu ihm: «Sieh zu, dass du niemandem etwas sagst; sondern geh, zeige dich dem Priester und bring für deine Reinigung dar, was Mose angeordnet hat, zum Zeugnis für sie.»
-1	45	Er aber ging hinaus und begann, viel auszurufen und das Wort zu verbreiten, sodass er nicht mehr öffentlich in eine Stadt hineingehen konnte, sondern draussen an einsamen Orten war; und sie kamen zu ihm von überall her.
+1	45	Er aber ging hinaus und begann, es überall kundzutun und das Wort zu verbreiten, sodass er nicht mehr öffentlich in eine Stadt hineingehen konnte, sondern draussen an einsamen Orten war; und sie kamen zu ihm von überall her.
 2	1	Und als er nach einigen Tagen wieder nach Kafarnaum hineinging, hörte man, dass er im Haus war.
 2	2	Und viele versammelten sich, sodass nicht einmal mehr vor der Tür Raum war, und er redete zu ihnen das Wort.
 2	3	Und sie kamen und brachten einen Gelähmten zu ihm, von vieren getragen.
@@ -55,7 +55,7 @@
 2	10	Damit ihr aber wisst, dass der Menschensohn Vollmacht hat, auf der Erde Sünden zu vergeben» — sagte er zu dem Gelähmten:
 2	11	«Ich sage dir: Steh auf, nimm deine Matte und geh in dein Haus!»
 2	12	Und er stand auf, nahm sogleich die Matte und ging hinaus vor allen, sodass alle fassungslos waren und Gott verherrlichten und sagten: «Solches haben wir noch nie gesehen.»
-2	13	Und er ging wieder hinaus an das Meer; und die ganze Menge kam zu ihm, und er lehrte sie.
+2	13	Und er ging wieder hinaus an den See; und die ganze Menge kam zu ihm, und er lehrte sie.
 2	14	Und als er vorbeiging, sah er Levi, den Sohn des Alphäus, an der Zollstätte sitzen, und er sagte zu ihm: «Folge mir!» Und er stand auf und folgte ihm.
 2	15	Und es geschah, dass er in seinem Haus zu Tisch lag, und viele Zöllner und Sünder lagen mit Jesus und seinen Jüngern zu Tisch; denn es waren viele, und sie folgten ihm.
 2	16	Und die Schriftgelehrten der Pharisäer sahen, dass er mit den Sündern und Zöllnern ass, und sagten zu seinen Jüngern: «Mit den Zöllnern und Sündern isst er?»
@@ -77,7 +77,7 @@
 3	4	Und er sagte zu ihnen: «Ist es erlaubt, am Sabbat Gutes zu tun oder Böses zu tun, ein Leben zu retten oder zu töten?» Sie aber schwiegen.
 3	5	Und er sah sie ringsum an mit Zorn, betrübt über die Verhärtung ihres Herzens, und sagte zu dem Menschen: «Streck die Hand aus!» Und er streckte sie aus, und seine Hand wurde wiederhergestellt.
 3	6	Und die Pharisäer gingen hinaus und berieten sich sogleich mit den Herodianern gegen ihn, wie sie ihn vertilgen könnten.
-3	7	Und Jesus zog sich mit seinen Jüngern zurück an das Meer; und eine grosse Schar aus Galiläa folgte, und aus Judäa
+3	7	Und Jesus zog sich mit seinen Jüngern zurück an den See; und eine grosse Schar aus Galiläa folgte, und aus Judäa
 3	8	und aus Jerusalem und aus Idumäa und von jenseits des Jordan und aus der Gegend um Tyrus und Sidon, eine grosse Schar, die hörten, was er alles tat, und zu ihm kamen.
 3	9	Und er sagte zu seinen Jüngern, dass ein kleines Boot für ihn bereitstehen solle wegen der Menge, damit sie ihn nicht bedrängten.
 3	10	Denn er heilte viele, sodass alle, die Plagen hatten, auf ihn eindrangen, um ihn zu berühren.
@@ -124,7 +124,7 @@
 4	16	Und das sind ebenso die auf das Felsige Gesäten: Wenn sie das Wort hören, empfangen sie es sogleich mit Freude,
 4	17	und sie haben keine Wurzel in sich, sondern sind nur für eine Zeit; dann, wenn Bedrängnis oder Verfolgung um des Wortes willen entsteht, straucheln sie sogleich.
 4	18	Und andere sind die in die Dornen Gesäten: Das sind die, die das Wort gehört haben,
-4	19	und die Sorgen der Weltzeit und der Betrug des Reichtums und die Begierden nach dem Übrigen dringen ein und ersticken das Wort, und es bleibt fruchtlos.
+4	19	und die Sorgen der Weltzeit und der Betrug des Reichtums und die Begierden nach dem Übrigen dringen ein und ersticken das Wort, und es wird fruchtlos.
 4	20	Und jene sind die auf die gute Erde Gesäten, die das Wort hören und annehmen und Frucht bringen, dreissigfach und sechzigfach und hundertfach.»
 4	21	Und er sagte zu ihnen: «Kommt etwa die Lampe, damit sie unter den Scheffel gestellt werde oder unter das Bett? Nicht, damit sie auf den Leuchter gestellt werde?
 4	22	Denn nichts ist verborgen, es sei denn, damit es offenbar werde, und nichts ist geheim, es sei denn, damit es an den Tag komme.
@@ -147,7 +147,7 @@
 4	39	Und er stand auf, fuhr den Wind an und sagte zu dem See: «Schweig, verstumme!» Und der Wind kam zur Ruhe, und es wurde eine grosse Stille.
 4	40	Und er sagte zu ihnen: «Was seid ihr verzagt? Habt ihr noch keinen Glauben?»
 4	41	Und sie fürchteten sich mit grosser Furcht und sagten zueinander: «Wer ist denn dieser, dass auch der Wind und der See ihm gehorchen?»
-5	1	Und sie kamen an das andere Ufer des Meeres in die Gegend der Gerasener.
+5	1	Und sie kamen an das andere Ufer des Sees in die Gegend der Gerasener.
 5	2	Und als er aus dem Boot gestiegen war, begegnete ihm sogleich aus den Gräbern ein Mensch mit einem unreinen Geist,
 5	3	der seine Wohnung in den Gräbern hatte; und nicht einmal mit einer Kette konnte ihn noch jemand binden.
 5	4	Denn er war oft mit Fussfesseln und Ketten gebunden worden, und die Ketten waren von ihm entzweigerissen und die Fussfesseln zerbrochen worden, und niemand war stark genug, ihn zu bändigen.
@@ -159,7 +159,7 @@
 5	10	Und er bat ihn sehr, dass er sie nicht aus der Gegend sende.
 5	11	Es war aber dort am Berg eine grosse Herde Schweine, die weidete.
 5	12	Und sie baten ihn: «Schick uns in die Schweine, damit wir in sie hineinfahren!»
-5	13	Und er gestattete es ihnen. Und die unreinen Geister fuhren aus und fuhren in die Schweine, und die Herde stürzte sich den Abhang hinab in das Meer, etwa zweitausend, und sie ertranken im Meer.
+5	13	Und er gestattete es ihnen. Und die unreinen Geister fuhren aus und fuhren in die Schweine, und die Herde stürzte sich den Abhang hinab in den See, etwa zweitausend, und sie ertranken im See.
 5	14	Und die sie weideten, flohen und berichteten es in der Stadt und in den Gehöften. Und sie kamen, um zu sehen, was geschehen war.
 5	15	Und sie kamen zu Jesus und sahen den Besessenen sitzen, bekleidet und bei Sinnen, ihn, der die Legion gehabt hatte, und sie fürchteten sich.
 5	16	Und die es gesehen hatten, erzählten ihnen, was dem Besessenen geschehen war, und von den Schweinen.
@@ -167,7 +167,7 @@
 5	18	Und als er in das Boot stieg, bat ihn der, der besessen gewesen war, dass er bei ihm sein dürfe.
 5	19	Und er liess ihn nicht, sondern sagte zu ihm: «Geh in dein Haus zu den Deinen und berichte ihnen, was alles der Herr an dir getan hat und wie er dir gnädig war.»
 5	20	Und er ging fort und begann, in der Dekapolis auszurufen, was alles Jesus an ihm getan hatte; und alle staunten.
-5	21	Und als Jesus im Boot wieder an das andere Ufer hinübergefahren war, versammelte sich eine grosse Menge bei ihm, und er war am Meer.
+5	21	Und als Jesus im Boot wieder an das andere Ufer hinübergefahren war, versammelte sich eine grosse Menge bei ihm, und er war am See.
 5	22	Und es kam einer der Synagogenvorsteher, mit Namen Jaïrus, und als er ihn sah, fiel er zu seinen Füssen
 5	23	und bat ihn sehr: «Mein Töchterchen liegt in den letzten Zügen. Komm doch und leg ihr die Hände auf, damit sie gerettet werde und lebe!»
 5	24	Und er ging mit ihm. Und eine grosse Menge folgte ihm, und sie bedrängten ihn.
@@ -236,9 +236,9 @@
 6	44	Und die die Brote gegessen hatten, waren fünftausend Männer.
 6	45	Und sogleich nötigte er seine Jünger, in das Boot zu steigen und voraus an das andere Ufer nach Betsaida zu fahren, während er selbst die Menge entliess.
 6	46	Und als er sich von ihnen verabschiedet hatte, ging er fort auf den Berg, um zu beten.
-6	47	Und als es Abend geworden war, war das Boot mitten auf dem Meer, und er allein auf dem Land.
-6	48	Und er sah, wie sie sich beim Rudern abquälten, denn der Wind war ihnen entgegen; um die vierte Nachtwache kam er zu ihnen, auf dem Meer gehend, und er wollte an ihnen vorübergehen.
-6	49	Sie aber sahen ihn auf dem Meer gehen und meinten, es sei ein Gespenst, und schrien auf;
+6	47	Und als es Abend geworden war, war das Boot mitten auf dem See, und er allein auf dem Land.
+6	48	Und er sah, wie sie sich beim Rudern abquälten, denn der Wind war ihnen entgegen; um die vierte Nachtwache kam er zu ihnen, auf dem See gehend, und er wollte an ihnen vorübergehen.
+6	49	Sie aber sahen ihn auf dem See gehen und meinten, es sei ein Gespenst, und schrien auf;
 6	50	denn alle sahen ihn und erschraken. Er aber redete sogleich mit ihnen und sagte zu ihnen: «Seid getrost, ich bin es; fürchtet euch nicht!»
 6	51	Und er stieg zu ihnen in das Boot, und der Wind kam zur Ruhe. Und sie waren in sich über die Massen fassungslos;
 6	52	denn sie hatten bei den Broten nicht verstanden, sondern ihr Herz war verhärtet.
@@ -275,7 +275,7 @@
 7	28	Sie aber antwortete ihm: «Herr, auch die Hündchen unter dem Tisch essen von den Brosamen der Kinder.»
 7	29	Und er sagte zu ihr: «Um dieses Wortes willen geh; der Dämon ist aus deiner Tochter ausgefahren.»
 7	30	Und sie ging fort in ihr Haus und fand das Kind hingeworfen auf dem Bett, und der Dämon war ausgefahren.
-7	31	Und wieder ging er aus dem Gebiet von Tyrus hinaus und kam durch Sidon an das Meer von Galiläa, mitten in das Gebiet der Dekapolis.
+7	31	Und wieder ging er aus dem Gebiet von Tyrus hinaus und kam durch Sidon an den See von Galiläa, mitten in das Gebiet der Dekapolis.
 7	32	Und sie brachten einen Tauben, der stammelte, zu ihm und baten ihn, ihm die Hand aufzulegen.
 7	33	Und er nahm ihn beiseite, weg von der Menge, für sich allein, legte seine Finger in seine Ohren, spuckte und berührte seine Zunge;
 7	34	und er blickte auf zum Himmel, seufzte und sagte zu ihm: «Effata», das heisst: «Öffne dich!»

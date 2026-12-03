@@ -75,12 +75,12 @@
 4	10	Da sagt Jesus zu ihm: «Geh, Satan! Denn es steht geschrieben: ‹Vor dem HERRN, deinem Gott, sollst du dich niederwerfen, und ihm allein sollst du dienen.›»
 4	11	Da lässt ihn der Teufel, und siehe, Engel traten herzu und dienten ihm.
 4	12	Als er aber hörte, dass Johannes ausgeliefert worden war, zog er sich nach Galiläa zurück.
-4	13	Und er verliess Nazaret, kam und wohnte in Kafarnaum, das am Meer liegt, im Gebiet von Sebulon und Naftali,
+4	13	Und er verliess Nazaret, kam und wohnte in Kafarnaum, das am See liegt, im Gebiet von Sebulon und Naftali,
 4	14	damit erfüllt würde, was durch den Propheten Jesaja gesagt worden ist, der spricht:
 4	15	«Land Sebulon und Land Naftali, den Weg des Meeres, jenseits des Jordan, Galiläa der Völker:
 4	16	Das Volk, das in Finsternis sass, hat ein grosses Licht gesehen, und die im Land und im Todesschatten sassen, denen ist ein Licht aufgegangen.»
 4	17	Von da an begann Jesus auszurufen und zu sagen: «Kehrt um, denn das Königreich der Himmel ist nahe gekommen!»
-4	18	Als er aber am Meer von Galiläa umherging, sah er zwei Brüder, Simon, der Petrus genannt wird, und Andreas, seinen Bruder, wie sie ein Wurfnetz ins Meer warfen; denn sie waren Fischer.
+4	18	Als er aber am See von Galiläa umherging, sah er zwei Brüder, Simon, der Petrus genannt wird, und Andreas, seinen Bruder, wie sie ein Wurfnetz in den See warfen; denn sie waren Fischer.
 4	19	Und er sagt zu ihnen: «Kommt her, mir nach, und ich werde euch zu Menschenfischern machen.»
 4	20	Sie aber liessen sogleich die Netze und folgten ihm.
 4	21	Und als er von dort weiterging, sah er zwei andere Brüder, Jakobus, den Sohn des Zebedäus, und Johannes, seinen Bruder, im Boot mit Zebedäus, ihrem Vater, wie sie ihre Netze ausbesserten; und er rief sie.
@@ -222,15 +222,15 @@
 8	21	Ein anderer aber von den Jüngern sagte zu ihm: «Herr, gestatte mir, zuerst hinzugehen und meinen Vater zu begraben.»
 8	22	Jesus aber sagt zu ihm: «Folge mir, und lass die Toten ihre Toten begraben.»
 8	23	Und als er in ein Boot gestiegen war, folgten ihm seine Jünger.
-8	24	Und siehe, es entstand ein grosses Beben auf dem Meer, sodass das Boot von den Wellen bedeckt wurde; er aber schlief.
+8	24	Und siehe, es entstand ein grosses Beben auf dem See, sodass das Boot von den Wellen bedeckt wurde; er aber schlief.
 8	25	Und sie traten herzu, weckten ihn und sagten: «Herr, rette, wir kommen um!»
-8	26	Und er sagt zu ihnen: «Was seid ihr verzagt, ihr Kleingläubigen?» Da stand er auf, fuhr die Winde und das Meer an, und es wurde eine grosse Stille.
-8	27	Die Menschen aber staunten und sagten: «Was für einer ist dieser, dass auch die Winde und das Meer ihm gehorchen?»
+8	26	Und er sagt zu ihnen: «Was seid ihr verzagt, ihr Kleingläubigen?» Da stand er auf, fuhr die Winde und den See an, und es wurde eine grosse Stille.
+8	27	Die Menschen aber staunten und sagten: «Was für einer ist dieser, dass auch die Winde und der See ihm gehorchen?»
 8	28	Und als er an das andere Ufer kam, in die Gegend der Gadarener, begegneten ihm zwei Besessene, die aus den Gräbern herauskamen, sehr gefährlich, sodass niemand stark genug war, auf jenem Weg vorüberzugehen.
 8	29	Und siehe, sie schrien und sagten: «Was haben wir mit dir zu schaffen, Sohn Gottes? Bist du hierhergekommen, uns vor der Zeit zu quälen?»
 8	30	Es war aber fern von ihnen eine Herde vieler Schweine, die weidete.
 8	31	Die Dämonen aber baten ihn und sagten: «Wenn du uns austreibst, sende uns in die Herde der Schweine.»
-8	32	Und er sagte zu ihnen: «Geht!» Sie aber fuhren aus und gingen fort in die Schweine; und siehe, die ganze Herde stürzte sich den Abhang hinab in das Meer, und sie starben in den Wassern.
+8	32	Und er sagte zu ihnen: «Geht!» Sie aber fuhren aus und gingen fort in die Schweine; und siehe, die ganze Herde stürzte sich den Abhang hinab in den See, und sie starben in den Wassern.
 8	33	Die sie weideten, flohen aber, gingen fort in die Stadt und berichteten alles, auch das mit den Besessenen.
 8	34	Und siehe, die ganze Stadt ging hinaus, um Jesus zu begegnen, und als sie ihn sahen, baten sie, dass er aus ihrem Gebiet fortziehe.
 9	1	Und er stieg in ein Boot, fuhr hinüber und kam in seine eigene Stadt.
@@ -393,7 +393,7 @@
 12	48	Er aber antwortete dem, der es ihm sagte: «Wer ist meine Mutter, und wer sind meine Brüder?»
 12	49	Und er streckte seine Hand nach seinen Jüngern aus und sagte: «Siehe, meine Mutter und meine Brüder!
 12	50	Denn wer den Willen meines Vaters in den Himmeln tut, der ist mir Bruder und Schwester und Mutter.»
-13	1	An jenem Tag ging Jesus aus dem Haus hinaus und sass am Meer.
+13	1	An jenem Tag ging Jesus aus dem Haus hinaus und sass am See.
 13	2	Und es versammelten sich viele Mengen bei ihm, sodass er in ein Boot stieg und darin sass, und die ganze Menge stand am Strand.
 13	3	Und er redete vieles in Gleichnissen zu ihnen und sagte: «Siehe, der Sämann ging hinaus, um zu säen.
 13	4	Und beim Säen fielen die einen an den Weg, und die Vögel kamen und frassen sie auf.
@@ -475,8 +475,8 @@
 14	22	Und sogleich nötigte er die Jünger, in ein Boot zu steigen und ihm an das andere Ufer vorauszufahren, bis er die Mengen entlassen hätte.
 14	23	Und als er die Mengen entlassen hatte, stieg er auf den Berg hinauf, für sich allein, um zu beten. Als es aber Abend geworden war, war er allein dort.
 14	24	Das Boot aber war schon viele Stadien vom Land entfernt und wurde von den Wellen gequält, denn der Wind war entgegen.
-14	25	In der vierten Nachtwache aber kam er zu ihnen, über das Meer gehend.
-14	26	Als die Jünger ihn aber auf dem Meer gehen sahen, erschraken sie und sagten: «Es ist ein Gespenst», und schrien vor Furcht.
+14	25	In der vierten Nachtwache aber kam er zu ihnen, über den See gehend.
+14	26	Als die Jünger ihn aber auf dem See gehen sahen, erschraken sie und sagten: «Es ist ein Gespenst», und schrien vor Furcht.
 14	27	Sogleich aber redete Jesus zu ihnen und sagte: «Seid getrost, ich bin es; fürchtet euch nicht!»
 14	28	Petrus aber antwortete ihm: «Herr, wenn du es bist, so heiss mich, über die Wasser zu dir zu kommen.»
 14	29	Er aber sagte: «Komm!» Und Petrus stieg aus dem Boot hinab, ging über die Wasser und kam zu Jesus.
@@ -515,7 +515,7 @@
 15	26	Er aber antwortete: «Es ist nicht gut, das Brot der Kinder zu nehmen und den Hündchen hinzuwerfen.»
 15	27	Sie aber sagte: «Ja, Herr; denn auch die Hündchen essen von den Brosamen, die vom Tisch ihrer Herren fallen.»
 15	28	Da antwortete ihr Jesus: «O Frau, gross ist dein Glaube; dir soll geschehen, wie du willst.» Und ihre Tochter wurde heil von jener Stunde an.
-15	29	Und Jesus zog von dort fort und kam an das Meer von Galiläa, und er stieg auf den Berg hinauf und sass dort.
+15	29	Und Jesus zog von dort fort und kam an den See von Galiläa, und er stieg auf den Berg hinauf und sass dort.
 15	30	Und es traten viele Mengen zu ihm herzu, die Stumme, Blinde, Lahme, Verstümmelte und viele andere bei sich hatten, und sie warfen sie ihm zu Füssen, und er heilte sie,
 15	31	sodass die Menge staunte, als sie sahen, dass Stumme redeten, Verstümmelte gesund waren und Lahme umhergingen und Blinde sahen; und sie verherrlichten den Gott Israels.
 15	32	Jesus aber rief seine Jünger zu sich und sagte: «Es ergreift mich im Innersten wegen der Menge, denn schon drei Tage bleiben sie bei mir und haben nichts zu essen; und ich will sie nicht nüchtern entlassen, damit sie nicht etwa auf dem Weg ermatten.»
@@ -579,7 +579,7 @@
 17	24	Als sie aber nach Kafarnaum kamen, traten die, welche die Doppeldrachmen empfangen, zu Petrus herzu und sagten: «Entrichtet euer Lehrer die Doppeldrachmen nicht?»
 17	25	Er sagt: «Ja.» Und als er in das Haus kam, war Jesus ihm voraus und sagte: «Was meinst du, Simon? Die Könige der Erde, von wem nehmen sie Zoll oder Steuer? Von ihren Söhnen oder von den Fremden?»
 17	26	Als er aber sagte: «Von den Fremden», sagte Jesus zu ihm: «Also sind die Söhne frei.
-17	27	Damit wir sie aber nicht zum Straucheln bringen, geh an das Meer, wirf eine Angel aus, und heb den ersten Fisch auf, der heraufsteigt; und wenn du seinen Mund öffnest, wirst du einen Stater finden; den nimm und gib ihnen für mich und dich.»
+17	27	Damit wir sie aber nicht zum Straucheln bringen, geh an den See, wirf eine Angel aus, und heb den ersten Fisch auf, der heraufsteigt; und wenn du seinen Mund öffnest, wirst du einen Stater finden; den nimm und gib ihnen für mich und dich.»
 18	1	In jener Stunde traten die Jünger zu Jesus herzu und sagten: «Wer ist denn der Grösste im Königreich der Himmel?»
 18	2	Und er rief ein Kind zu sich, stellte es in ihre Mitte
 18	3	und sagte: «Amen, ich sage euch: Wenn ihr euch nicht wendet und werdet wie die Kinder, werdet ihr nicht in das Königreich der Himmel hineingehen.

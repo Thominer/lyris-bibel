@@ -210,7 +210,7 @@
 5	45	Meint nicht, dass ich euch beim Vater anklagen werde; es ist einer, der euch anklagt: Mose, auf den ihr hofft.
 5	46	Denn wenn ihr Mose glaubtet, würdet ihr mir glauben; denn über mich hat jener geschrieben.
 5	47	Wenn ihr aber seinen Buchstaben nicht glaubt, wie werdet ihr meinen Worten glauben?»
-6	1	Danach ging Jesus weg an das andere Ufer des Meeres von Galiläa, von Tiberias.
+6	1	Danach ging Jesus weg an das andere Ufer des Sees von Galiläa, von Tiberias.
 6	2	Es folgte ihm aber eine grosse Menge, weil sie die Zeichen sahen, die er an den Schwachen tat.
 6	3	Jesus aber ging hinauf auf den Berg und sass dort mit seinen Jüngern.
 6	4	Es war aber nahe das Passa, das Fest der Juden.
@@ -225,16 +225,16 @@
 6	13	Da brachten sie sie zusammen und füllten zwölf Körbe mit Brocken von den fünf Gerstenbroten, die denen übrig waren, die gegessen hatten.
 6	14	Als nun die Menschen das Zeichen sahen, das er getan hatte, sagten sie: «Dieser ist wahrhaftig der Prophet, der in die Welt kommt.»
 6	15	Da nun Jesus erkannte, dass sie kommen und ihn an sich reissen wollten, um ihn zum König zu machen, zog er sich wieder auf den Berg zurück, er allein.
-6	16	Als es aber Abend geworden war, stiegen seine Jünger hinab an das Meer,
-6	17	stiegen in ein Boot und kamen über das Meer auf Kafarnaum zu. Und es war schon Finsternis geworden, und Jesus war noch nicht zu ihnen gekommen,
-6	18	und das Meer stand auf, da ein grosser Wind wehte.
-6	19	Als sie nun etwa fünfundzwanzig oder dreissig Stadien gerudert hatten, sehen sie Jesus auf dem Meer gehen und nahe an das Boot kommen, und sie fürchteten sich.
+6	16	Als es aber Abend geworden war, stiegen seine Jünger hinab an den See,
+6	17	stiegen in ein Boot und kamen über den See auf Kafarnaum zu. Und es war schon Finsternis geworden, und Jesus war noch nicht zu ihnen gekommen,
+6	18	und der See stand auf, da ein grosser Wind wehte.
+6	19	Als sie nun etwa fünfundzwanzig oder dreissig Stadien gerudert hatten, sehen sie Jesus auf dem See gehen und nahe an das Boot kommen, und sie fürchteten sich.
 6	20	Er aber sagt zu ihnen: «Ich bin es; fürchtet euch nicht!»
 6	21	Da wollten sie ihn in das Boot nehmen, und sogleich war das Boot am Land, zu dem sie unterwegs waren.
-6	22	Am nächsten Tag sah die Menge, die jenseits des Meeres stand, dass kein anderes kleines Boot dort gewesen war ausser einem, und dass Jesus nicht mit seinen Jüngern in das Boot hineingegangen war, sondern seine Jünger allein weggegangen waren.
+6	22	Am nächsten Tag sah die Menge, die jenseits des Sees stand, dass kein anderes kleines Boot dort gewesen war ausser einem, und dass Jesus nicht mit seinen Jüngern in das Boot hineingegangen war, sondern seine Jünger allein weggegangen waren.
 6	23	Es kamen aber kleine Boote aus Tiberias nahe an den Ort, wo sie das Brot gegessen hatten, nachdem der Herr gedankt hatte.
 6	24	Als nun die Menge sah, dass Jesus nicht dort war noch seine Jünger, stiegen sie selbst in die kleinen Boote und kamen nach Kafarnaum und suchten Jesus.
-6	25	Und als sie ihn jenseits des Meeres fanden, sagten sie zu ihm: «Rabbi, wann bist du hierher gekommen?»
+6	25	Und als sie ihn jenseits des Sees fanden, sagten sie zu ihm: «Rabbi, wann bist du hierher gekommen?»
 6	26	Jesus antwortete ihnen und sagte: «Amen, amen, ich sage euch: Ihr sucht mich nicht, weil ihr Zeichen gesehen habt, sondern weil ihr von den Broten gegessen habt und satt geworden seid.
 6	27	Wirkt nicht für das Essen, das umkommt, sondern für das Essen, das bleibt ins ewige Leben, das der Menschensohn euch geben wird; denn diesen hat der Vater besiegelt, Gott.»
 6	28	Da sagten sie zu ihm: «Was sollen wir tun, damit wir die Werke Gottes wirken?»
@@ -851,13 +851,13 @@
 20	29	Jesus sagt zu ihm: «Weil du mich gesehen hast, hast du geglaubt? Wohl denen, die nicht gesehen haben und geglaubt haben!»
 20	30	Noch viele andere Zeichen nun hat Jesus vor den Jüngern getan, die nicht in diesem Buch geschrieben sind;
 20	31	diese aber sind geschrieben, damit ihr glaubt, dass Jesus der Christus ist, der Sohn Gottes, und damit ihr als Glaubende Leben habt in seinem Namen.
-21	1	Danach machte sich Jesus den Jüngern wieder offenbar am Meer von Tiberias; er machte sich aber so offenbar:
+21	1	Danach machte sich Jesus den Jüngern wieder offenbar am See von Tiberias; er machte sich aber so offenbar:
 21	2	Es waren beisammen Simon Petrus und Thomas, der Zwilling genannt wird, und Natanaël, der aus Kana in Galiläa, und die Söhne des Zebedäus und zwei andere von seinen Jüngern.
 21	3	Simon Petrus sagt zu ihnen: «Ich gehe fischen.» Sie sagen zu ihm: «Auch wir kommen mit dir.» Sie gingen hinaus und stiegen in das Boot, und in jener Nacht fingen sie nichts.
 21	4	Als es aber schon frühmorgens geworden war, stellte sich Jesus an den Strand; die Jünger wussten jedoch nicht, dass es Jesus ist.
 21	5	Da sagt Jesus zu ihnen: «Kinder, habt ihr etwa Zukost?» Sie antworteten ihm: «Nein.»
 21	6	Er aber sagte zu ihnen: «Werft das Netz rechts vom Boot, und ihr werdet finden.» Da warfen sie es, und sie waren nicht mehr stark genug, es zu ziehen, wegen der Schar der Fische.
-21	7	Da sagt jener Jünger, den Jesus liebte, zu Petrus: «Es ist der Herr!» Als nun Simon Petrus hörte, dass es der Herr ist, umgürtete er sich mit dem Obergewand — denn er war nackt – und warf sich in das Meer.
+21	7	Da sagt jener Jünger, den Jesus liebte, zu Petrus: «Es ist der Herr!» Als nun Simon Petrus hörte, dass es der Herr ist, umgürtete er sich mit dem Obergewand — denn er war nackt – und warf sich in den See.
 21	8	Die anderen Jünger aber kamen mit dem kleinen Boot — denn sie waren nicht fern vom Land, sondern etwa zweihundert Ellen – und schleppten das Netz mit den Fischen.
 21	9	Als sie nun an Land ausstiegen, schauen sie ein Kohlenfeuer liegen und Speisefisch darauf liegen und Brot.
 21	10	Jesus sagt zu ihnen: «Bringt von den Speisefischen, die ihr jetzt gefangen habt!»
