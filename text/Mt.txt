@@ -15,7 +15,7 @@
 1	15	Eliud zeugte Eleasar, Eleasar zeugte Mattan, Mattan zeugte Jakob,
 1	16	Jakob zeugte Josef, den Mann Marias; von ihr wurde Jesus geboren, der Christus genannt wird.
 1	17	So sind es im Ganzen von Abraham bis David vierzehn Generationen, von David bis zur Verschleppung nach Babylon vierzehn Generationen und von der Verschleppung nach Babylon bis zum Christus vierzehn Generationen.
-1	18	Mit dem Ursprung Jesu Christi verhielt es sich so: Seine Mutter Maria war mit Josef verlobt; noch ehe sie zusammenkamen, fand man sie schwanger – aus heiligem Geist.
+1	18	Mit dem Ursprung Jesu Christi verhielt es sich so: Seine Mutter Maria war mit Josef verlobt; noch ehe sie zusammenkamen, fand man sie schwanger — aus heiligem Geist.
 1	19	Josef, ihr Mann, war gerecht und wollte sie nicht blossstellen; so beschloss er, sie ohne Aufsehen freizugeben.
 1	20	Als er das erwog, siehe, da erschien ihm im Traum ein Engel des Herrn und sprach: «Josef, Sohn Davids, fürchte dich nicht, deine Frau Maria heimzuführen; denn was in ihr gezeugt wurde, ist aus heiligem Geist.
 1	21	Sie wird einen Sohn gebären, und du sollst ihm den Namen Jesus geben; denn er wird sein Volk von ihren Sünden retten.»
@@ -98,7 +98,7 @@
 5	8	Wohl den Reinen im Herzen, denn sie werden Gott schauen.
 5	9	Wohl den Friedensstiftern, denn sie werden Kinder Gottes genannt werden.
 5	10	Wohl denen, die um der Gerechtigkeit willen verfolgt worden sind, denn ihrer ist das Königreich der Himmel.
-5	11	Wohl euch, wenn sie euch beschimpfen und verfolgen und euch mit Lügen alles Böse nachsagen – um meinetwillen.
+5	11	Wohl euch, wenn sie euch beschimpfen und verfolgen und euch mit Lügen alles Böse nachsagen — um meinetwillen.
 5	12	Freut euch und jauchzt, denn gross ist euer Lohn in den Himmeln; so haben sie ja auch die Propheten vor euch verfolgt.
 5	13	Ihr seid das Salz der Erde. Wenn aber das Salz fad wird, womit soll es wieder salzig werden? Es taugt zu nichts mehr, als dass man es hinauswirft und die Menschen es zertreten.
 5	14	Ihr seid das Licht der Welt. Eine Stadt, die auf einem Berg liegt, lässt sich nicht verbergen.
@@ -119,7 +119,7 @@
 5	29	Wenn dich aber dein rechtes Auge zum Straucheln bringt, so reiss es aus und wirf es von dir; denn es ist dir zuträglicher, eines deiner Glieder zu verlieren, als mit dem ganzen Leib in die Gehenna geworfen zu werden.
 5	30	Und wenn dich deine rechte Hand zum Straucheln bringt, so hau sie ab und wirf sie von dir; denn es ist dir zuträglicher, eines deiner Glieder zu verlieren, als mit dem ganzen Leib in die Gehenna zu fahren.
 5	31	Es wurde aber gesagt: ‹Wer seine Frau fortschickt, der gebe ihr einen Scheidebrief.›
-5	32	Ich aber sage euch: Jeder, der seine Frau fortschickt – ausser wegen Unzucht –, lässt sie die Ehe brechen; und wer eine Geschiedene heiratet, bricht die Ehe.
+5	32	Ich aber sage euch: Jeder, der seine Frau fortschickt — ausser wegen Unzucht —, lässt sie die Ehe brechen; und wer eine Geschiedene heiratet, bricht die Ehe.
 5	33	Wieder habt ihr gehört, dass den Alten gesagt wurde: ‹Du sollst keinen Meineid schwören, sondern dem HERRN deine Eide halten.›
 5	34	Ich aber sage euch: Schwört überhaupt nicht, weder beim Himmel, denn er ist der Thron Gottes,
 5	35	noch bei der Erde, denn sie ist der Schemel seiner Füsse, noch bei Jerusalem, denn es ist die Stadt des grossen Königs.
@@ -253,7 +253,7 @@
 9	18	Während er so zu ihnen redete, siehe, da kam ein Vorsteher, warf sich vor ihm nieder und sagte: «Meine Tochter ist soeben gestorben. Doch komm und leg ihr deine Hand auf, so wird sie leben.»
 9	19	Jesus stand auf und folgte ihm mit seinen Jüngern.
 9	20	Und siehe, da trat von hinten eine Frau herzu, die seit zwölf Jahren an Blutfluss litt, und berührte den Saum seines Mantels;
-9	21	denn sie sagte bei sich: «Wenn ich nur seinen Mantel berühre, werde ich gerettet.»
+9	21	denn sie sagte bei sich: «Wenn ich nur seinen Mantel berühre, bin ich gerettet.»
 9	22	Jesus wandte sich um, sah sie und sagte: «Sei getrost, meine Tochter; dein Glaube hat dich gerettet.» Und von jener Stunde an war die Frau gerettet.
 9	23	Als Jesus in das Haus des Vorstehers kam und die Flötenspieler und die lärmende Menge sah,
 9	24	sagte er: «Geht weg! Das Mädchen ist nicht gestorben, sondern es schläft.» Da lachten sie ihn aus.
@@ -312,7 +312,7 @@
 10	39	Wer sein Leben findet, wird es verlieren; und wer sein Leben um meinetwillen verliert, wird es finden.
 10	40	Wer euch aufnimmt, nimmt mich auf; und wer mich aufnimmt, nimmt den auf, der mich gesandt hat.
 10	41	Wer einen Propheten aufnimmt, weil er ein Prophet ist, wird den Lohn eines Propheten empfangen; und wer einen Gerechten aufnimmt, weil er ein Gerechter ist, wird den Lohn eines Gerechten empfangen.
-10	42	Und wer einem von diesen Kleinen auch nur einen Becher kaltes Wasser zu trinken gibt, weil er ein Jünger ist – Amen, ich sage euch: Er wird seinen Lohn nicht verlieren.»
+10	42	Und wer einem von diesen Kleinen auch nur einen Becher kaltes Wasser zu trinken gibt, weil er ein Jünger ist — Amen, ich sage euch: Er wird seinen Lohn nicht verlieren.»
 11	1	Als Jesus mit den Anweisungen an seine zwölf Jünger zu Ende war, zog er von dort weiter, um in ihren Städten zu lehren und auszurufen.
 11	2	Als Johannes im Kerker von den Werken des Christus hörte, schickte er seine Jünger
 11	3	und liess ihm sagen: «Bist du der Kommende, oder sollen wir auf einen anderen warten?»
@@ -345,8 +345,8 @@
 11	30	denn mein Joch ist mild, und meine Bürde ist leicht.»
 12	1	In jener Zeit ging Jesus an einem Sabbat durch die Kornfelder. Seine Jünger bekamen Hunger und fingen an, Ähren zu rupfen und zu essen.
 12	2	Die Pharisäer aber sahen es und sagten zu ihm: «Sieh, deine Jünger tun, was am Sabbat nicht erlaubt ist!»
-12	3	Er entgegnete ihnen: «Habt ihr nicht gelesen, was David tat, als er und seine Begleiter Hunger hatten?
-12	4	Wie er in das Haus Gottes ging und sie die Schaubrote assen, was weder ihm noch seinen Begleitern zu essen erlaubt war, sondern allein den Priestern?
+12	3	Er entgegnete ihnen: «Habt ihr nicht gelesen, was David tat, als er Hunger hatte und die mit ihm waren?
+12	4	Wie er in das Haus Gottes ging und sie die Schaubrote assen, was weder ihm zu essen erlaubt war noch denen, die mit ihm waren, sondern allein den Priestern?
 12	5	Oder habt ihr nicht im Gesetz gelesen, dass die Priester am Sabbat im Tempel den Sabbat entweihen und doch schuldlos sind?
 12	6	Ich sage euch: Hier ist Grösseres als der Tempel.
 12	7	Hättet ihr begriffen, was das heisst: ‹Güte will ich und nicht Schlachtopfer›, so hättet ihr die Schuldlosen nicht schuldig gesprochen.
@@ -527,8 +527,8 @@
 15	38	Es assen viertausend Männer, ohne Frauen und Kinder.
 15	39	Dann entliess er die Mengen, stieg ins Boot und fuhr ins Gebiet von Magadan.
 16	1	Da traten die Pharisäer und Sadduzäer herzu, um ihn auf die Probe zu stellen, und verlangten, er solle ihnen ein Zeichen vom Himmel vorführen.
-16	2	Er antwortete ihnen: «Am Abend sagt ihr: ‹Schönes Wetter – der Himmel ist rot!›
-16	3	Und am Morgen: ‹Heute kommt ein Unwetter – der Himmel ist rot und düster!› Das Gesicht des Himmels wisst ihr zu deuten, die Zeichen der Zeiten aber könnt ihr nicht deuten.
+16	2	Er antwortete ihnen: «Am Abend sagt ihr: ‹Schönes Wetter — der Himmel ist rot!›
+16	3	Und am Morgen: ‹Heute kommt ein Unwetter — der Himmel ist rot und düster!› Das Gesicht des Himmels wisst ihr zu deuten, die Zeichen der Zeiten aber könnt ihr nicht deuten.
 16	4	Ein böses und ehebrecherisches Geschlecht verlangt nach einem Zeichen, doch ihm wird kein Zeichen gegeben werden als das Zeichen des Jona.» Damit liess er sie stehen und ging fort.
 16	5	Als die Jünger an das andere Ufer kamen, hatten sie vergessen, Brot mitzunehmen.
 16	6	Jesus sagte zu ihnen: «Seht zu und nehmt euch in Acht vor dem Sauerteig der Pharisäer und Sadduzäer!»
@@ -540,7 +540,7 @@
 16	12	Da verstanden sie: Er hatte nicht gesagt, sie sollten sich vor dem Sauerteig im Brot in Acht nehmen, sondern vor der Lehre der Pharisäer und Sadduzäer.
 16	13	Als Jesus in die Gegend von Cäsarea Philippi kam, fragte er seine Jünger: «Für wen halten die Menschen den Menschensohn?»
 16	14	Sie antworteten: «Die einen für Johannes den Täufer, andere für Elija, wieder andere für Jeremia oder einen der Propheten.»
-16	15	Er sagt zu ihnen: «Ihr aber – für wen haltet ihr mich?»
+16	15	Er sagt zu ihnen: «Ihr aber — für wen haltet ihr mich?»
 16	16	Simon Petrus antwortete: «Du bist der Christus, der Sohn des lebendigen Gottes.»
 16	17	Jesus antwortete ihm: «Wohl dir, Simon Barjona, denn nicht Fleisch und Blut hat dir das offenbart, sondern mein Vater in den Himmeln.
 16	18	Auch ich sage dir: Du bist Petrus, und auf diesen Felsen werde ich meine Gemeinde bauen, und die Tore des Totenreichs werden sie nicht überwältigen.
@@ -591,7 +591,7 @@
 18	9	Und wenn dich dein Auge zum Straucheln bringt, so reiss es aus und wirf es von dir; es ist besser für dich, einäugig ins Leben einzugehen, als mit zwei Augen in das Feuer der Gehenna geworfen zu werden.
 18	10	Seht zu, dass ihr keinen von diesen Kleinen verachtet! Denn ich sage euch: Ihre Engel in den Himmeln schauen allezeit das Angesicht meines Vaters in den Himmeln.
 18	12	Was meint ihr? Wenn einer hundert Schafe hat und eines von ihnen verirrt sich, lässt er dann nicht die neunundneunzig auf den Bergen zurück, macht sich auf und sucht das verirrte?
-18	13	Und gelingt es ihm, es zu finden – Amen, ich sage euch: Er freut sich über dieses eine mehr als über die neunundneunzig, die sich nicht verirrt haben.
+18	13	Und gelingt es ihm, es zu finden — Amen, ich sage euch: Er freut sich über dieses eine mehr als über die neunundneunzig, die sich nicht verirrt haben.
 18	14	So ist es nicht der Wille eures Vaters in den Himmeln, dass eines von diesen Kleinen zugrunde geht.
 18	15	Wenn dein Bruder an dir sündigt, so geh hin und stell ihn zur Rede, unter vier Augen. Hört er auf dich, so hast du deinen Bruder gewonnen.
 18	16	Hört er aber nicht, so nimm noch einen oder zwei mit dir, damit jede Sache durch die Aussage von zwei oder drei Zeugen Bestand hat.
@@ -622,7 +622,7 @@
 19	6	So sind sie nicht mehr zwei, sondern ein Fleisch. Was Gott nun zusammengespannt hat, das soll der Mensch nicht trennen.»
 19	7	Sie sagen zu ihm: «Warum hat Mose dann geboten, einen Scheidebrief zu geben und sie fortzuschicken?»
 19	8	Er sagt zu ihnen: «Wegen eurer Herzenshärte hat Mose euch gestattet, eure Frauen fortzuschicken; von Anfang an aber ist es nicht so gewesen.
-19	9	Doch ich sage euch: Wer seine Frau fortschickt – nicht wegen Unzucht – und eine andere heiratet, bricht die Ehe; und wer eine Geschiedene heiratet, bricht die Ehe.»
+19	9	Doch ich sage euch: Wer seine Frau fortschickt — nicht wegen Unzucht — und eine andere heiratet, bricht die Ehe; und wer eine Geschiedene heiratet, bricht die Ehe.»
 19	10	Die Jünger sagen zu ihm: «Wenn es so steht zwischen einem Menschen und seiner Frau, dann heiratet man besser nicht.»
 19	11	Er sagte zu ihnen: «Nicht alle fassen dieses Wort, nur die, denen es gegeben ist.
 19	12	Denn es gibt Eunuchen, die so aus dem Mutterleib gekommen sind; es gibt Eunuchen, die von Menschen dazu gemacht worden sind; und es gibt Eunuchen, die sich selbst dazu gemacht haben um des Königreichs der Himmel willen. Wer es fassen kann, der fasse es!»
@@ -829,9 +829,9 @@
 24	19	Wehe den Schwangeren und den Stillenden in jenen Tagen!
 24	20	Betet, dass ihr nicht im Winter fliehen müsst und nicht am Sabbat.
 24	21	Denn dann wird grosse Bedrängnis herrschen, wie es keine gegeben hat vom Anfang der Welt bis heute und wie es auch keine mehr geben wird.
-24	22	Wären jene Tage nicht verkürzt worden, kein Mensch würde gerettet; um der Erwählten willen aber werden jene Tage verkürzt werden.
+24	22	Wären jene Tage nicht verkürzt worden, so wäre kein Mensch gerettet worden; um der Erwählten willen aber werden jene Tage verkürzt werden.
 24	23	Wenn dann jemand zu euch sagt: ‹Siehe, hier ist der Christus!› oder ‹Hier!›, so glaubt es nicht.
-24	24	Denn falsche Christusse und falsche Propheten werden auftreten und grosse Zeichen und Wunder tun, um, wenn es möglich wäre, sogar die Erwählten irrezuführen.
+24	24	Denn falsche Christusse und falsche Propheten werden auftreten und grosse Zeichen und Wunder tun, um, wenn möglich, sogar die Erwählten irrezuführen.
 24	25	Siehe, ich habe es euch vorausgesagt.
 24	26	Wenn man euch also sagt: ‹Siehe, er ist in der Wüste!›, so geht nicht hinaus; ‹Siehe, in den Kammern!›, so glaubt es nicht.
 24	27	Denn wie der Blitz im Osten hervorbricht und bis zum Westen zu sehen ist, so wird die Ankunft des Menschensohnes sein.
@@ -948,7 +948,7 @@
 26	41	Wacht und betet, damit ihr nicht in Versuchung kommt! Der Geist ist zwar willig, das Fleisch aber schwach.»
 26	42	Zum zweiten Mal ging er weg und betete: «Mein Vater, wenn dies nicht vorübergehen kann, ohne dass ich es trinke — dein Wille geschehe.»
 26	43	Als er zurückkam, fand er sie wieder schlafend; die Augen waren ihnen schwer geworden.
-26	44	Er liess sie, ging wieder weg und betete zum dritten Mal; wieder sprach er dasselbe Wort.
+26	44	Er liess sie, ging wieder weg und betete zum dritten Mal, wieder mit denselben Worten.
 26	45	Dann kommt er zu den Jüngern und sagt zu ihnen: «Schlaft ihr weiter und ruht euch aus? Siehe, die Stunde ist nahe gekommen, und der Menschensohn wird in die Hände der Sünder ausgeliefert.
 26	46	Steht auf, lasst uns gehen! Siehe, der mich ausliefert, ist nahe gekommen.»
 26	47	Noch während er redete, siehe, da kam Judas, einer der Zwölf, und mit ihm eine grosse Menge mit Schwertern und Knüppeln, geschickt von den Hohepriestern und Ältesten des Volkes.
