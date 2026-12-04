@@ -173,8 +173,8 @@
 7	1	«Richtet nicht, damit ihr nicht gerichtet werdet.
 7	2	Denn nach dem Urteil, das ihr fällt, werdet ihr gerichtet werden, und mit dem Mass, mit dem ihr messt, wird euch gemessen werden.
 7	3	Warum siehst du den Splitter im Auge deines Bruders, den Balken in deinem eigenen Auge aber bemerkst du nicht?
-7	4	Oder wie willst du zu deinem Bruder sagen: ‹Lass mich dir den Splitter aus dem Auge ziehen›, und siehe, in deinem Auge steckt der Balken?
-7	5	Du Heuchler, zieh zuerst den Balken aus deinem eigenen Auge; dann wirst du klar sehen und deinem Bruder den Splitter aus dem Auge ziehen können.
+7	4	Oder wie willst du zu deinem Bruder sagen: ‹Lass mich dir den Splitter aus dem Auge herausziehen›, und sieh, in deinem Auge steckt der Balken?
+7	5	Du Heuchler, zieh zuerst den Balken aus deinem eigenen Auge heraus; dann wirst du klar sehen und deinem Bruder den Splitter aus dem Auge herausziehen können.
 7	6	Gebt das Heilige nicht den Hunden und werft eure Perlen nicht vor die Schweine; sonst zertreten sie die Perlen mit ihren Füssen, wenden sich um und zerfetzen euch.
 7	7	Bittet, und es wird euch gegeben; sucht, und ihr werdet finden; klopft an, und es wird euch geöffnet.
 7	8	Denn jeder, der bittet, empfängt; wer sucht, findet; und wer anklopft, dem wird geöffnet.
@@ -218,7 +218,7 @@
 8	17	damit sich erfüllte, was durch den Propheten Jesaja gesagt ist: «Er hat unsere Schwachheiten genommen und die Krankheiten getragen.»
 8	18	Als Jesus grosse Mengen um sich sah, befahl er, an das andere Ufer zu gehen.
 8	19	Da trat ein Schriftgelehrter herzu und sagte zu ihm: «Lehrer, ich will dir folgen, wohin du auch gehst.»
-8	20	Jesus sagt zu ihm: «Die Füchse haben Baue und die Vögel des Himmels Nester; der Menschensohn aber hat keinen Ort, wo er sein Haupt hinlegen kann.»
+8	20	Jesus sagt zu ihm: «Die Füchse haben Baue und die Vögel des Himmels Nester; der Menschensohn aber hat nicht, wo er das Haupt neige.»
 8	21	Ein anderer von den Jüngern sagte zu ihm: «Herr, erlaube mir, zuerst hinzugehen und meinen Vater zu begraben.»
 8	22	Jesus aber sagt zu ihm: «Folge mir, und lass die Toten ihre Toten begraben.»
 8	23	Er stieg in ein Boot, und seine Jünger folgten ihm.
@@ -286,7 +286,7 @@
 10	13	Ist es würdig, so komme euer Friede über das Haus; ist es nicht würdig, so kehre euer Friede zu euch zurück.
 10	14	Nimmt man euch aber nicht auf und hört nicht auf eure Worte, dann verlasst jenes Haus oder jene Stadt und schüttelt euch den Staub von den Füssen.
 10	15	Amen, ich sage euch: Dem Land Sodom und Gomorra wird es am Tag des Gerichts erträglicher ergehen als jener Stadt.
-10	16	Siehe, ich sende euch wie Schafe mitten unter Wölfe. Seid also klug wie die Schlangen und arglos wie die Tauben.
+10	16	Seht, ich sende euch wie Schafe mitten unter Wölfe. Seid also klug wie die Schlangen und arglos wie die Tauben.
 10	17	Nehmt euch aber in Acht vor den Menschen! Sie werden euch an die Gerichte ausliefern und in ihren Synagogen geisseln.
 10	18	Selbst vor Statthalter und Könige wird man euch um meinetwillen führen, ihnen und den Völkern zum Zeugnis.
 10	19	Wenn sie euch aber ausliefern, sorgt euch nicht, wie oder was ihr reden sollt; denn was ihr reden sollt, wird euch in jener Stunde gegeben.
@@ -317,7 +317,7 @@
 11	2	Als Johannes im Kerker von den Werken des Christus hörte, schickte er seine Jünger
 11	3	und liess ihm sagen: «Bist du der Kommende, oder sollen wir auf einen anderen warten?»
 11	4	Jesus antwortete ihnen: «Geht und berichtet Johannes, was ihr hört und seht:
-11	5	Blinde sehen wieder und Lahme gehen, Aussätzige werden rein und Taube hören, und Tote werden auferweckt und Armen wird die frohe Botschaft verkündet.
+11	5	Blinde sehen wieder und Lahme gehen, Aussätzige werden rein und Taube hören, und Tote werden auferweckt und Armen wird die frohe Botschaft gebracht.
 11	6	Und wohl dem, der nicht über mich strauchelt.»
 11	7	Als sie sich auf den Weg machten, begann Jesus, zu den Mengen von Johannes zu reden: «Was wolltet ihr sehen, als ihr in die Wüste hinauszogt? Ein Rohr, das im Wind schwankt?
 11	8	Oder was wolltet ihr sehen, als ihr hinauszogt? Einen Menschen, in Weiches gekleidet? Wer Weiches trägt, lebt in den Palästen der Könige.
@@ -338,7 +338,7 @@
 11	23	Und du, Kafarnaum, wirst du etwa bis zum Himmel erhöht werden? Bis ins Totenreich wirst du hinabfahren! Denn wären in Sodom die Krafttaten geschehen, die bei dir geschehen sind, es stünde noch heute.
 11	24	Doch ich sage euch: Dem Land Sodom wird es am Tag des Gerichts erträglicher ergehen als dir.»
 11	25	In jener Zeit sprach Jesus: «Ich danke dir, Vater, Herr des Himmels und der Erde, dass du dies vor Weisen und Klugen verborgen und es Unmündigen offenbart hast;
-11	26	ja, Vater, so war es dein Wohlgefallen.
+11	26	ja, Vater, denn so war es Wohlgefallen vor dir.
 11	27	Alles ist mir von meinem Vater übergeben worden. Niemand kennt den Sohn, nur der Vater, und auch den Vater kennt niemand, nur der Sohn und wem der Sohn es offenbaren will.
 11	28	Kommt her zu mir, alle, die ihr euch abmüht und mit Bürden beladen seid: Ich will euch ausruhen lassen.
 11	29	Nehmt mein Joch auf euch und lernt von mir, denn ich bin sanft und von Herzen demütig, und ihr werdet Rast finden für eure Seelen;
@@ -383,7 +383,7 @@
 12	38	Da antworteten ihm einige der Schriftgelehrten und Pharisäer: «Lehrer, wir wollen ein Zeichen von dir sehen.»
 12	39	Er antwortete ihnen: «Ein böses und ehebrecherisches Geschlecht verlangt nach einem Zeichen, doch ihm wird kein Zeichen gegeben werden als das Zeichen des Propheten Jona.
 12	40	Denn wie Jona drei Tage und drei Nächte im Bauch des Fisches war, so wird der Menschensohn drei Tage und drei Nächte im Herzen der Erde sein.
-12	41	Die Männer von Ninive werden im Gericht zusammen mit diesem Geschlecht aufstehen und es verurteilen; denn auf den Ruf Jonas hin kehrten sie um, und seht: Hier ist mehr als Jona!
+12	41	Die Männer von Ninive werden im Gericht zusammen mit diesem Geschlecht aufstehen und es verurteilen; denn auf den Ruf des Jona hin kehrten sie um, und seht: Hier ist mehr als Jona!
 12	42	Die Königin des Südens wird im Gericht zusammen mit diesem Geschlecht aufstehen und es verurteilen; denn sie kam von den Enden der Erde, um die Weisheit Salomos zu hören, und seht: Hier ist mehr als Salomo!
 12	43	Wenn der unreine Geist aus einem Menschen ausgefahren ist, streift er durch wasserlose Gegenden, sucht Rast und findet keine.
 12	44	Dann sagt er: ‹In mein Haus will ich zurückkehren, aus dem ich ausgefahren bin.› Er kommt und findet es leer stehend, gefegt und geschmückt.
@@ -637,10 +637,10 @@
 19	21	Jesus antwortete ihm: «Willst du vollkommen sein, so geh, verkaufe deine Habe und gib es an Arme, dann wirst du einen Schatz in den Himmeln haben; und komm, folge mir!»
 19	22	Als der junge Mann das Wort hörte, ging er betrübt fort; denn er besass viele Güter.
 19	23	Da sagte Jesus zu seinen Jüngern: «Amen, ich sage euch: Ein Reicher wird nur schwer in das Königreich der Himmel hineinkommen.
-19	24	Und noch einmal sage ich euch: Leichter kommt ein Kamel durch ein Nadelöhr hinein als ein Reicher in das Königreich Gottes.»
+19	24	Und noch einmal sage ich euch: Leichter kommt ein Kamel durch ein Nadelöhr als ein Reicher in das Königreich Gottes hinein.»
 19	25	Als die Jünger das hörten, gerieten sie ganz ausser sich: «Wer kann dann noch gerettet werden?»
 19	26	Jesus blickte sie an und sagte: «Bei Menschen ist das unmöglich, bei Gott aber ist alles möglich.»
-19	27	Da antwortete ihm Petrus: «Siehe, wir haben alles zurückgelassen und sind dir gefolgt. Was wird uns dafür zuteil?»
+19	27	Da antwortete ihm Petrus: «Sieh, wir haben alles zurückgelassen und sind dir gefolgt. Was wird uns dafür zuteil?»
 19	28	Jesus sagte zu ihnen: «Amen, ich sage euch: In der Wiedergeburt, wenn der Menschensohn sich auf den Thron seiner Herrlichkeit setzt, werdet auch ihr, die ihr mir gefolgt seid, auf zwölf Thronen sitzen und die zwölf Stämme Israels richten.
 19	29	Und jeder, der um meines Namens willen Häuser oder Brüder oder Schwestern oder Vater oder Mutter oder Frau oder Kinder oder Felder zurückgelassen hat, wird das Hundertfache empfangen und ewiges Leben erben.
 19	30	Viele Erste aber werden Letzte sein und Letzte Erste.»
@@ -661,7 +661,7 @@
 20	15	Darf ich mit dem, was mein ist, nicht tun, was ich will? Oder ist dein Auge böse, weil ich gut bin?›
 20	16	So werden die Letzten Erste sein und die Ersten Letzte.»
 20	17	Als Jesus nach Jerusalem hinaufzog, nahm er die zwölf Jünger beiseite und sagte unterwegs zu ihnen:
-20	18	«Siehe, wir ziehen hinauf nach Jerusalem, und der Menschensohn wird den Hohepriestern und Schriftgelehrten ausgeliefert werden. Sie werden ihn zum Tod verurteilen
+20	18	«Seht, wir ziehen hinauf nach Jerusalem, und der Menschensohn wird den Hohepriestern und Schriftgelehrten ausgeliefert werden. Sie werden ihn zum Tod verurteilen
 20	19	und den Völkern ausliefern, damit sie ihn verspotten und geisseln und kreuzigen; und am dritten Tag wird er auferweckt werden.»
 20	20	Da trat die Mutter der Söhne des Zebedäus mit ihren Söhnen zu ihm herzu, warf sich vor ihm nieder und bat ihn um etwas.
 20	21	Er fragte sie: «Was willst du?» Sie sagt zu ihm: «Bestimme, dass meine beiden Söhne hier in deinem Königreich sitzen, der eine zu deiner Rechten und der andere zu deiner Linken.»
@@ -802,11 +802,11 @@
 23	31	So stellt ihr euch selbst das Zeugnis aus, dass ihr Söhne derer seid, die die Propheten ermordet haben.
 23	32	Und ihr — macht das Mass eurer Väter voll!
 23	33	Ihr Schlangen, ihr Otternbrut! Wie wollt ihr dem Gericht der Gehenna entrinnen?
-23	34	Darum, siehe: Ich sende zu euch Propheten, Weise und Schriftgelehrte. Einige von ihnen werdet ihr töten und kreuzigen, andere in euren Synagogen geisseln und von Stadt zu Stadt verfolgen,
+23	34	Darum, seht: Ich sende zu euch Propheten, Weise und Schriftgelehrte. Einige von ihnen werdet ihr töten und kreuzigen, andere in euren Synagogen geisseln und von Stadt zu Stadt verfolgen,
 23	35	damit alles gerechte Blut über euch kommt, das auf der Erde vergossen wird, vom Blut Abels, des Gerechten, bis zum Blut des Zacharias, des Sohnes des Barachias, den ihr zwischen Tempel und Altar ermordet habt.
 23	36	Amen, ich sage euch: Das alles wird über dieses Geschlecht kommen.
 23	37	Jerusalem, Jerusalem, die du die Propheten tötest und steinigst, die zu dir gesandt sind — wie oft habe ich deine Kinder sammeln wollen, wie eine Henne ihre Küken unter die Flügel sammelt, und ihr habt nicht gewollt!
-23	38	Siehe, euer Haus wird euch verödet überlassen.
+23	38	Seht, euer Haus wird euch verödet überlassen.
 23	39	Denn ich sage euch: Von nun an werdet ihr mich nicht mehr sehen, bis ihr sagt: ‹Gesegnet sei, der kommt im Namen des HERRN!›»
 24	1	Jesus verliess den Tempel und ging fort. Da traten seine Jünger herzu, um ihm die Bauten des Tempels zu zeigen.
 24	2	Er aber antwortete ihnen: «Seht ihr dies alles? Amen, ich sage euch: Hier wird kein Stein auf dem anderen bleiben, der nicht abgebrochen wird.»
@@ -830,14 +830,14 @@
 24	20	Betet, dass ihr nicht im Winter fliehen müsst und nicht am Sabbat.
 24	21	Denn dann wird grosse Bedrängnis herrschen, wie es keine gegeben hat vom Anfang der Welt bis heute und wie es auch keine mehr geben wird.
 24	22	Wären jene Tage nicht verkürzt worden, so wäre kein Mensch gerettet worden; um der Erwählten willen aber werden jene Tage verkürzt werden.
-24	23	Wenn dann jemand zu euch sagt: ‹Siehe, hier ist der Christus!› oder ‹Hier!›, so glaubt es nicht.
+24	23	Wenn dann jemand zu euch sagt: ‹Seht, hier ist der Christus!› oder ‹Hier!›, so glaubt es nicht.
 24	24	Denn falsche Christusse und falsche Propheten werden auftreten und grosse Zeichen und Wunder tun, um, wenn möglich, sogar die Erwählten irrezuführen.
-24	25	Siehe, ich habe es euch vorausgesagt.
-24	26	Wenn man euch also sagt: ‹Siehe, er ist in der Wüste!›, so geht nicht hinaus; ‹Siehe, in den Kammern!›, so glaubt es nicht.
+24	25	Seht, ich habe es euch vorausgesagt.
+24	26	Wenn man euch also sagt: ‹Seht, er ist in der Wüste!›, so geht nicht hinaus; ‹Seht, in den Kammern!›, so glaubt es nicht.
 24	27	Denn wie der Blitz im Osten hervorbricht und bis zum Westen zu sehen ist, so wird die Ankunft des Menschensohnes sein.
 24	28	Wo immer das Aas liegt, dort werden sich die Adler sammeln.
 24	29	Sogleich nach der Bedrängnis jener Tage wird die Sonne finster werden und der Mond nicht mehr scheinen, die Sterne werden vom Himmel fallen und die Kräfte der Himmel wanken.
-24	30	Dann wird am Himmel das Zeichen des Menschensohnes erscheinen, und dann werden alle Stämme der Erde wehklagen; sie werden den Menschensohn auf den Wolken des Himmels kommen sehen, mit Macht und grosser Herrlichkeit.
+24	30	Dann wird am Himmel das Zeichen des Menschensohnes erscheinen, und dann werden alle Stämme der Erde wehklagen; sie werden den Menschensohn auf den Wolken des Himmels kommen sehen, mit Kraft und grosser Herrlichkeit.
 24	31	Er wird seine Engel mit einer grossen Trompete aussenden, und sie werden seine Erwählten sammeln aus den vier Winden, von einem Ende des Himmels bis zum andern.
 24	32	Lernt vom Feigenbaum das Gleichnis: Sobald sein Zweig zart wird und Blätter treibt, erkennt ihr, dass der Sommer nahe ist.
 24	33	So auch ihr: Wenn ihr dies alles seht, erkennt ihr, dass es nahe ist, vor der Tür.
@@ -864,7 +864,7 @@
 25	3	Die törichten nahmen ihre Fackeln, aber kein Öl mit;
 25	4	die klugen dagegen nahmen zu ihren Fackeln Öl in Gefässen mit.
 25	5	Als der Bräutigam auf sich warten liess, nickten sie alle ein und schliefen.
-25	6	Um Mitternacht erhob sich ein Geschrei: ‹Siehe, der Bräutigam! Geht hinaus, ihm entgegen!›
+25	6	Um Mitternacht erhob sich ein Geschrei: ‹Seht, der Bräutigam! Geht hinaus, ihm entgegen!›
 25	7	Da standen alle diese jungen Frauen auf und machten ihre Fackeln zurecht.
 25	8	Die törichten baten die klugen: ‹Gebt uns von eurem Öl, unsere Fackeln gehen aus!›
 25	9	Die klugen aber antworteten: ‹Es würde sonst für uns und für euch nicht reichen. Geht lieber zu den Händlern und kauft euch selbst welches!›
@@ -949,8 +949,8 @@
 26	42	Zum zweiten Mal ging er weg und betete: «Mein Vater, wenn dies nicht vorübergehen kann, ohne dass ich es trinke — dein Wille geschehe.»
 26	43	Als er zurückkam, fand er sie wieder schlafend; die Augen waren ihnen schwer geworden.
 26	44	Er liess sie, ging wieder weg und betete zum dritten Mal, wieder mit denselben Worten.
-26	45	Dann kommt er zu den Jüngern und sagt zu ihnen: «Schlaft ihr weiter und ruht euch aus? Siehe, die Stunde ist nahe gekommen, und der Menschensohn wird in die Hände der Sünder ausgeliefert.
-26	46	Steht auf, lasst uns gehen! Siehe, der mich ausliefert, ist nahe gekommen.»
+26	45	Dann kommt er zu den Jüngern und sagt zu ihnen: «Schlaft ihr weiter und ruht euch aus? Seht, die Stunde ist nahe gekommen, und der Menschensohn wird in die Hände der Sünder ausgeliefert.
+26	46	Steht auf, lasst uns gehen! Seht, der mich ausliefert, ist nahe gekommen.»
 26	47	Noch während er redete, siehe, da kam Judas, einer der Zwölf, und mit ihm eine grosse Menge mit Schwertern und Knüppeln, geschickt von den Hohepriestern und Ältesten des Volkes.
 26	48	Der ihn auslieferte, hatte ihnen ein Zeichen gegeben: «Wen ich küsse, der ist es; ergreift ihn!»
 26	49	Sogleich trat er zu Jesus herzu, sagte: «Sei gegrüsst, Rabbi!», und küsste ihn.
@@ -959,7 +959,7 @@
 26	52	Da sagt Jesus zu ihm: «Steck dein Schwert an seinen Platz zurück! Denn alle, die zum Schwert greifen, werden durch das Schwert umkommen.
 26	53	Oder meinst du, ich könnte meinen Vater nicht bitten, und er würde mir jetzt mehr als zwölf Legionen Engel zur Seite stellen?
 26	54	Wie aber sollten sich dann die Schriften erfüllen, nach denen es so geschehen muss?»
-26	55	In jener Stunde sagte Jesus zu der Menge: «Wie gegen einen Räuber seid ihr mit Schwertern und Knüppeln ausgezogen, um mich festzunehmen? Täglich sass ich im Tempel und lehrte, und ihr habt mich nicht ergriffen.
+26	55	In jener Stunde sagte Jesus zu der Menge: «Wie gegen einen Räuber seid ihr mit Schwertern und Knüppeln ausgezogen, um mich festzunehmen? Tag für Tag sass ich im Tempel und lehrte, und ihr habt mich nicht ergriffen.
 26	56	Das alles aber ist geschehen, damit sich die Schriften der Propheten erfüllten.» Da verliessen ihn die Jünger alle und flohen.
 26	57	Die Jesus ergriffen hatten, führten ihn ab zu Kajaphas, dem Hohepriester; dort waren die Schriftgelehrten und die Ältesten versammelt.
 26	58	Petrus aber folgte ihm von ferne bis zum Hof des Hohepriesters, ging hinein und sass bei den Dienern, um das Ende zu sehen.
@@ -1052,7 +1052,7 @@
 28	4	Aus Furcht vor ihm erbebten die Wächter und wurden wie Tote.
 28	5	Der Engel aber ergriff das Wort und sagte zu den Frauen: «Fürchtet ihr euch nicht! Denn ich weiss: Ihr sucht Jesus, den Gekreuzigten.
 28	6	Er ist nicht hier; er ist auferweckt worden, wie er gesagt hat. Kommt, seht die Stelle, wo er lag!
-28	7	Dann geht schnell zu seinen Jüngern und sagt ihnen: ‹Er ist von den Toten auferweckt worden, und siehe: Er geht euch nach Galiläa voraus, dort werdet ihr ihn sehen.› Nun habe ich es euch gesagt.»
+28	7	Dann geht schnell zu seinen Jüngern und sagt ihnen: ‹Er ist von den Toten auferweckt worden, und seht: Er geht euch nach Galiläa voraus, dort werdet ihr ihn sehen.› Nun habe ich es euch gesagt.»
 28	8	Schnell verliessen sie das Grab, voll Furcht und grosser Freude, und liefen, um es seinen Jüngern zu berichten.
 28	9	Und siehe, da begegnete ihnen Jesus und sagte: «Seid gegrüsst!» Sie traten herzu, umfassten seine Füsse und warfen sich vor ihm nieder.
 28	10	Da sagt Jesus zu ihnen: «Fürchtet euch nicht! Geht und berichtet meinen Brüdern, sie sollen nach Galiläa aufbrechen; dort werden sie mich sehen.»
@@ -1065,4 +1065,4 @@
 28	17	Als sie ihn sahen, warfen sie sich nieder; einige aber schwankten.
 28	18	Da trat Jesus herzu und sprach zu ihnen: «Gegeben ist mir alle Vollmacht im Himmel und auf der Erde.
 28	19	Darum geht und macht alle Völker zu Jüngern, indem ihr sie tauft auf den Namen des Vaters und des Sohnes und des Heiligen Geistes
-28	20	und sie lehrt, alles zu halten, was ich euch geboten habe. Und siehe, ich bin mit euch alle Tage bis zur Vollendung der Weltzeit.»
+28	20	und sie lehrt, alles zu halten, was ich euch geboten habe. Und seht, ich bin mit euch alle Tage bis zur Vollendung der Weltzeit.»
