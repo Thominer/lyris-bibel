@@ -10,9 +10,17 @@ function schreib(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
 function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
 function wert(n){var i=document.querySelector('input.e[name="'+n+'"]:checked');return i?i.value:'';}
 function kopf(){R.style.setProperty('--kopf',LEISTE.offsetHeight+'px');}
-function farbe(){var g=getComputedStyle(SEITE).getPropertyValue('--grund').trim();if(!g)return;R.style.background=g;
+function farbe(){var p=el('i');p.style.color='var(--grund)';p.style.display='none';SEITE.appendChild(p);
+ var g=getComputedStyle(p).color,z=(g.match(/[\d.]+/g)||[]).map(Number);p.remove();if(z.length<3)return;
+ if(/^color\(/.test(g))z=z.map(function(v){return v*255;});
+ g='#'+z.slice(0,3).map(function(v){return ('0'+Math.round(v).toString(16)).slice(-2);}).join('');R.style.background=g;
  document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){m.removeAttribute('media');m.content=g;});}
+// Helligkeit je Modus (seit 04.12.2026): jeder Hintergrund merkt sich seine eigene Stufe
+var HELL='lyb-helligkeit';
 document.addEventListener('change',function(ev){var t=ev.target;if(!t.classList||!t.classList.contains('e'))return;
+ var hm=lies(HELL)||{};
+ if(t.name==='h'){hm[wert('t')]=t.id;schreib(HELL,hm);}
+ if(t.name==='t'){var hh=$(hm[t.value]||'e-h-0');if(hh)hh.checked=true;}
  var o={};document.querySelectorAll('input.e:checked').forEach(function(x){o[x.name]=x.id;});schreib(KEY,o);
  if(t.name==='b')vollbild(t.value==='ein');farbe();kopf();rand();halte();});
 var VB=document.fullscreenEnabled||document.webkitFullscreenEnabled;if(VB)R.classList.add('vollbild-ok');
