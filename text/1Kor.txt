@@ -1,94 +1,94 @@
-1	1	Paulus, berufener Apostel Christi Jesu durch Gottes Willen, und Sosthenes, der Bruder,
-1	2	an die Gemeinde Gottes — Geheiligte in Christus Jesus —, die in Korinth ist, berufene Heilige, samt allen, die den Namen unseres Herrn Jesus Christus anrufen an jedem Ort, ihrem und unserem:
+1	1	Paulus, berufen zum Apostel Christi Jesu durch Gottes Willen, und Sosthenes, der Bruder,
+1	2	an die Gemeinde Gottes — geheiligt in Christus Jesus —, die in Korinth ist, zu Heiligen berufen, zusammen mit allen, die an jedem Ort den Namen unseres Herrn Jesus Christus anrufen, bei ihnen wie bei uns:
 1	3	Gnade euch und Friede von Gott, unserem Vater, und dem Herrn Jesus Christus.
-1	4	Ich danke meinem Gott allezeit für euch wegen der Gnade Gottes, die euch in Christus Jesus gegeben worden ist,
-1	5	weil ihr in allem reich gemacht worden seid in ihm, in allem Wort und allem Wissen,
-1	6	wie das Zeugnis Christi unter euch bestätigt worden ist,
-1	7	sodass es euch an keiner Gnadengabe fehlt, während ihr der Offenbarung unseres Herrn Jesus Christus entgegenseht;
-1	8	der wird euch auch festigen bis ans Ende als Unanklagbare am Tag unseres Herrn Jesus Christus.
-1	9	Treu ist Gott, durch den ihr gerufen worden seid zur Teilhabe an seinem Sohn Jesus Christus, unserem Herrn.
-1	10	Ich bitte euch aber, Brüder und Schwestern, durch den Namen unseres Herrn Jesus Christus, dass ihr alle dasselbe sagt und keine Risse unter euch sind, sondern dass ihr zurechtgebracht seid in demselben Sinn und in derselben Meinung.
-1	11	Denn mir ist über euch eröffnet worden, meine Brüder und Schwestern, von den Leuten der Chloë, dass es Zwietracht unter euch gibt.
-1	12	Ich sage aber dies: Jeder von euch sagt: «Ich bin des Paulus», «Ich aber des Apollos», «Ich aber des Kephas», «Ich aber Christi».
-1	13	Ist Christus gespalten? Ist etwa Paulus für euch gekreuzigt worden, oder seid ihr auf den Namen des Paulus getauft worden?
+1	4	Allezeit danke ich meinem Gott euretwegen für die Gnade Gottes, die euch in Christus Jesus gegeben ist:
+1	5	In ihm seid ihr in allem reich gemacht worden, an Wort und Erkenntnis jeder Art,
+1	6	so wie sich das Zeugnis Christi bei euch gefestigt hat.
+1	7	So fehlt es euch an keiner Gnadengabe, während ihr auf die Offenbarung unseres Herrn Jesus Christus wartet.
+1	8	Er wird euch auch festigen bis ans Ende, sodass euch am Tag unseres Herrn Jesus Christus niemand anklagen kann.
+1	9	Treu ist Gott, der euch berufen hat zur Teilhabe an seinem Sohn Jesus Christus, unserem Herrn.
+1	10	Ich bitte euch aber, Brüder und Schwestern, beim Namen unseres Herrn Jesus Christus: Sprecht alle mit einer Stimme, und es sollen keine Risse unter euch sein; seid vielmehr wieder zusammengefügt, eines Sinnes und einer Meinung.
+1	11	Die Leute der Chloë haben mir nämlich über euch berichtet, meine Brüder und Schwestern, dass Zwietracht unter euch herrscht.
+1	12	Ich meine dies: Jeder von euch sagt: «Ich gehöre zu Paulus», «Ich aber zu Apollos», «Ich aber zu Kephas», «Ich aber zu Christus».
+1	13	Ist Christus denn zerteilt? Ist etwa Paulus für euch gekreuzigt worden? Oder seid ihr auf den Namen des Paulus getauft worden?
 1	14	Ich danke, dass ich keinen von euch getauft habe ausser Krispus und Gaius,
-1	15	damit niemand sagt, ihr seiet auf meinen Namen getauft worden.
-1	16	Getauft habe ich aber auch das Haus des Stephanas; im Übrigen weiss ich nicht, ob ich irgendeinen anderen getauft habe.
-1	17	Denn nicht zu taufen hat Christus mich gesandt, sondern das Evangelium zu verkünden — nicht in Weisheit des Wortes, damit das Kreuz Christi nicht leer gemacht werde.
-1	18	Denn das Wort des Kreuzes ist denen, die umkommen, eine Torheit, uns aber, die gerettet werden, ist es Kraft Gottes.
-1	19	Denn es steht geschrieben: «Vertilgen werde ich die Weisheit der Weisen, und die Einsicht der Verständigen werde ich verwerfen.»
-1	20	Wo ist ein Weiser? Wo ein Schriftgelehrter? Wo ein Debattierer dieser Weltzeit? Hat Gott nicht die Weisheit der Welt töricht gemacht?
-1	21	Denn da die Welt in der Weisheit Gottes durch die Weisheit Gott nicht erkannte, hatte Gott Wohlgefallen daran, durch die Torheit des Rufs die zu retten, die glauben.
-1	22	Da ja Juden Zeichen erbitten und Griechen Weisheit suchen,
-1	23	rufen wir dagegen Christus als Gekreuzigten aus, für Juden ein Strauchelstein, für Völker eine Torheit,
-1	24	für die Berufenen selbst aber, Juden wie Griechen, Christus als Kraft Gottes und Weisheit Gottes.
+1	15	damit keiner sagen kann, ihr wärt auf meinen Namen getauft worden.
+1	16	Getauft habe ich allerdings auch das Haus des Stephanas; darüber hinaus weiss ich nicht, ob ich sonst noch jemanden getauft habe.
+1	17	Denn Christus hat mich nicht gesandt, um zu taufen, sondern um das Evangelium zu verkünden — und das nicht mit Wortweisheit, damit das Kreuz Christi nicht entleert werde.
+1	18	Denn das Wort vom Kreuz ist für die, die zugrunde gehen, Torheit; für uns aber, die gerettet werden, ist es Kraft Gottes.
+1	19	Es steht nämlich geschrieben: «Zugrunde richten werde ich die Weisheit der Weisen, die Einsicht der Verständigen werde ich verwerfen.»
+1	20	Wo bleibt da der Weise? Wo der Schriftgelehrte? Wo der Wortfechter dieser Weltzeit? Hat Gott nicht die Weisheit der Welt zur Torheit gemacht?
+1	21	Denn da die Welt in der Weisheit Gottes durch die Weisheit Gott nicht erkannte, gefiel es Gott, durch die Torheit der Botschaft die zu retten, die glauben.
+1	22	Juden verlangen ja Zeichen, und Griechen suchen Weisheit;
+1	23	wir aber rufen Christus als den Gekreuzigten aus: für Juden ein Strauchelstein, für die Völker eine Torheit,
+1	24	für die aber, die berufen sind, Juden wie Griechen, Christus als Kraft Gottes und Weisheit Gottes.
 1	25	Denn das Törichte Gottes ist weiser als die Menschen, und das Schwache Gottes stärker als die Menschen.
-1	26	Denn schaut auf eure Berufung, Brüder und Schwestern: nicht viele Weise nach dem Fleisch, nicht viele Einflussreiche, nicht viele von edler Herkunft;
-1	27	sondern das Törichte der Welt hat Gott erwählt, um die Weisen zu beschämen, und das Schwache der Welt hat Gott erwählt, um das Starke zu beschämen,
-1	28	und das Herkunftslose der Welt und das Verachtete hat Gott erwählt, das, was nicht ist, um das, was ist, unwirksam zu machen,
-1	29	damit sich kein Fleisch vor Gott rühme.
-1	30	Aus ihm aber seid ihr in Christus Jesus, der uns zur Weisheit geworden ist von Gott her, zur Gerechtigkeit und Heiligung und Erlösung,
-1	31	damit es geschehe, wie geschrieben steht: «Wer sich rühmt, möge sich im HERRN rühmen.»
-2	1	Und ich, als ich zu euch kam, Brüder und Schwestern, kam nicht mit einem Vorrang an Wort oder Weisheit, indem ich euch das Zeugnis Gottes verkündete.
-2	2	Denn ich befand, unter euch nichts zu wissen ausser Jesus Christus, und diesen als Gekreuzigten.
-2	3	Und ich war in Schwachheit und in Furcht und in vielem Zittern bei euch,
-2	4	und mein Wort und mein Ruf kamen nicht mit Überzeugungskraft der Weisheit, sondern mit dem Nachweis von Geist und Kraft,
-2	5	damit euer Glaube nicht in Weisheit von Menschen sei, sondern in Kraft Gottes.
-2	6	Weisheit aber reden wir unter den Vollkommenen, Weisheit aber nicht dieser Weltzeit, auch nicht der Herrscher dieser Weltzeit, die unwirksam gemacht werden;
-2	7	sondern wir reden Gottes Weisheit im Geheimnis, die verborgen ist, die Gott vor den Weltzeiten zu unserer Herrlichkeit vorherbestimmt hat,
-2	8	die keiner der Herrscher dieser Weltzeit erkannt hat — denn hätten sie sie erkannt, so hätten sie den Herrn der Herrlichkeit nicht gekreuzigt —,
-2	9	sondern wie geschrieben steht: «Was ein Auge nicht sah und ein Ohr nicht hörte und was nicht heraufstieg in das Herz eines Menschen: alles, was Gott denen bereitet hat, die ihn lieben.»
-2	10	Denn uns hat Gott es durch den Geist offenbart; der Geist nämlich erforscht alles, auch die Tiefen Gottes.
-2	11	Denn wer von den Menschen kennt, was des Menschen ist, ausser dem Geist des Menschen, der in ihm ist? So hat auch, was Gottes ist, niemand erkannt ausser dem Geist Gottes.
-2	12	Wir aber haben nicht den Geist der Welt empfangen, sondern den Geist, der aus Gott ist, damit wir wissen, was Gott uns geschenkt hat;
-2	13	das reden wir auch, nicht in Worten, gelehrt von menschlicher Weisheit, sondern in Worten, gelehrt vom Geist, indem wir Geistliches mit Geistlichem vergleichen.
-2	14	Ein seelischer Mensch aber nimmt nicht auf, was des Geistes Gottes ist; denn es ist ihm eine Torheit, und er kann es nicht erkennen, weil es geistlich untersucht wird.
-2	15	Der geistliche Mensch aber untersucht alles, er selbst aber wird von niemandem untersucht.
-2	16	Denn «wer hat den Sinn des HERRN erkannt, dass er ihn unterweisen wird?» Wir aber haben den Sinn Christi.
-3	1	Und ich, Brüder und Schwestern, konnte zu euch nicht reden wie zu geistlichen Menschen, sondern wie zu fleischernen, wie zu Unmündigen in Christus.
-3	2	Milch gab ich euch zu trinken, nicht Speise; denn ihr konntet es noch nicht. Aber auch jetzt noch könnt ihr es nicht,
-3	3	denn noch seid ihr fleischlich. Denn wo unter euch Eifersucht und Zwietracht ist, seid ihr nicht fleischlich und geht nach Menschenart?
-3	4	Denn wenn jemand sagt: «Ich bin des Paulus», ein anderer aber: «Ich des Apollos», seid ihr nicht Menschen?
-3	5	Was ist nun Apollos? Was aber ist Paulus? Diener, durch die ihr zum Glauben gekommen seid, und jeder so, wie der Herr es ihm gegeben hat.
+1	26	Seht doch auf eure Berufung, Brüder und Schwestern: Nicht viele Weise nach dem Fleisch sind darunter, nicht viele Einflussreiche, nicht viele Hochgeborene.
+1	27	Nein, das Törichte der Welt hat Gott erwählt, um die Weisen zu beschämen; das Schwache der Welt hat Gott erwählt, um das Starke zu beschämen;
+1	28	das Niedriggeborene der Welt und das Verachtete hat Gott erwählt, das, was nicht ist, um das, was ist, zunichtezumachen,
+1	29	damit sich kein Mensch vor Gott rühmen kann.
+1	30	Aus ihm aber seid ihr in Christus Jesus, der uns von Gott her zur Weisheit geworden ist, zur Gerechtigkeit, Heiligung und Erlösung,
+1	31	damit es so sei, wie geschrieben steht: «Wer sich rühmt, der rühme sich im HERRN.»
+2	1	Auch ich, Brüder und Schwestern, kam zu euch und verkündete euch das Zeugnis Gottes, doch nicht mit überragendem Wort oder überragender Weisheit.
+2	2	Denn ich war entschlossen, bei euch von nichts anderem zu wissen als von Jesus Christus, und zwar vom Gekreuzigten.
+2	3	Ich selbst war bei euch schwach, voll Furcht und Zittern.
+2	4	Mein Wort und meine Botschaft wirkten nicht durch die Überzeugungskraft der Weisheit, sondern durch den Erweis von Geist und Kraft,
+2	5	damit euer Glaube nicht auf der Weisheit von Menschen beruhe, sondern auf der Kraft Gottes.
+2	6	Und doch reden wir Weisheit, unter den Vollkommenen; aber nicht die Weisheit dieser Weltzeit, auch nicht die der Herrscher dieser Weltzeit, die zunichtewerden.
+2	7	Wir reden vielmehr Gottes Weisheit im Geheimnis, die verborgene Weisheit, die Gott vor den Weltzeiten zu unserer Herrlichkeit vorherbestimmt hat.
+2	8	Keiner der Herrscher dieser Weltzeit hat sie erkannt; denn sonst hätten sie den Herrn der Herrlichkeit nicht gekreuzigt.
+2	9	Doch es ist, wie geschrieben steht: «Was kein Auge sah und kein Ohr hörte, was in keines Menschen Herz aufstieg: alles, was Gott denen bereitet hat, die ihn lieben.»
+2	10	Denn uns hat Gott es durch den Geist offenbart; der Geist erforscht ja alles, auch die Tiefen Gottes.
+2	11	Wer von den Menschen weiss denn, was im Menschen ist, wenn nicht der Geist des Menschen, der in ihm ist? So hat auch niemand erkannt, was in Gott ist, ausser dem Geist Gottes.
+2	12	Wir aber haben nicht den Geist der Welt empfangen, sondern den Geist, der aus Gott kommt, damit wir wissen, was Gott uns geschenkt hat.
+2	13	Davon reden wir auch, nicht in Worten, die menschliche Weisheit lehrt, sondern in Worten, die der Geist lehrt, indem wir Geistliches mit Geistlichem verbinden.
+2	14	Der seelische Mensch aber nimmt nicht an, was vom Geist Gottes kommt; denn ihm ist es Torheit, und er kann es nicht erkennen, weil es geistlich zu beurteilen ist.
+2	15	Der geistliche Mensch dagegen beurteilt alles, er selbst aber wird von niemandem beurteilt.
+2	16	Denn «wer hat den Sinn des HERRN erkannt, dass er ihn unterweisen könnte?» Wir aber haben den Sinn Christi.
+3	1	Und ich, Brüder und Schwestern, konnte zu euch nicht reden wie zu geistlichen Menschen, sondern wie zu Menschen aus Fleisch, wie zu kleinen Kindern in Christus.
+3	2	Milch gab ich euch zu trinken, keine feste Speise; denn die konntet ihr noch nicht vertragen. Doch selbst jetzt könnt ihr es noch nicht,
+3	3	denn ihr seid noch immer fleischlich. Wo unter euch Eifersucht und Zwietracht herrschen, seid ihr da nicht fleischlich und lebt nach Menschenart?
+3	4	Sagt der eine: «Ich gehöre zu Paulus», der andere: «Ich zu Apollos» — seid ihr da nicht bloss Menschen?
+3	5	Was ist denn Apollos? Und was ist Paulus? Diener, durch die ihr zum Glauben gekommen seid, jeder so, wie es ihm der Herr gegeben hat.
 3	6	Ich habe gepflanzt, Apollos hat begossen, Gott aber liess wachsen.
-3	7	So ist weder der Pflanzende etwas noch der Begiessende, sondern Gott, der wachsen lässt.
-3	8	Der Pflanzende aber und der Begiessende sind eins; jeder aber wird seinen eigenen Lohn empfangen nach seiner eigenen Mühe.
-3	9	Denn Gottes Mitwirkende sind wir; Gottes Ackerfeld, Gottes Bau seid ihr.
-3	10	Nach der Gnade Gottes, die mir gegeben worden ist, habe ich wie ein weiser Baumeister einen Grund gelegt; ein anderer aber baut darauf auf. Jeder aber möge zusehen, wie er darauf aufbaut.
-3	11	Denn einen anderen Grund kann niemand legen ausser dem, der liegt, und das ist Jesus Christus.
-3	12	Wenn aber jemand auf den Grund aufbaut — Gold, Silber, kostbare Steine, Holz, Gras, Stoppeln —,
-3	13	so wird das Werk eines jeden offenbar werden; denn der Tag wird es eröffnen, weil er im Feuer offenbart wird, und eines jeden Werk, wie es beschaffen ist, wird das Feuer selbst prüfen.
-3	14	Wenn jemandes Werk bleibt, das er darauf aufgebaut hat, wird er Lohn empfangen;
-3	15	wenn jemandes Werk verbrennt, wird er einbüssen; er selbst aber wird gerettet werden, so jedoch wie durch Feuer.
+3	7	Darum zählt weder, wer pflanzt, noch wer begiesst, sondern Gott, der wachsen lässt.
+3	8	Wer pflanzt und wer begiesst, sind eins; doch jeder wird seinen eigenen Lohn empfangen, nach seiner eigenen Mühe.
+3	9	Denn Gottes Mitarbeiter sind wir; Gottes Ackerfeld, Gottes Bau seid ihr.
+3	10	Nach der Gnade, die Gott mir gegeben hat, habe ich wie ein weiser Baumeister den Grund gelegt; ein anderer baut darauf weiter. Jeder aber sehe zu, wie er weiterbaut.
+3	11	Denn einen anderen Grund kann niemand legen als den, der schon liegt: Jesus Christus.
+3	12	Baut nun einer auf dem Grund weiter, mit Gold, Silber, kostbaren Steinen, Holz, Heu oder Stroh,
+3	13	so wird das Werk eines jeden offenbar werden. Der Tag wird es nämlich aufdecken, weil er im Feuer offenbart wird, und das Feuer selbst wird prüfen, was das Werk eines jeden taugt.
+3	14	Bleibt das Werk bestehen, das einer darauf gebaut hat, so wird er Lohn empfangen.
+3	15	Verbrennt einem das Werk, so wird er Verlust erleiden; er selbst wird zwar gerettet werden, doch so wie durch Feuer.
 3	16	Wisst ihr nicht, dass ihr Gottes Tempel seid und der Geist Gottes in euch wohnt?
-3	17	Wenn jemand den Tempel Gottes verdirbt, verderben wird ihn Gott; denn der Tempel Gottes ist heilig, und das seid ihr.
-3	18	Niemand möge sich selbst betrügen. Wenn jemand unter euch meint, weise zu sein in dieser Weltzeit, möge er töricht werden, damit er weise werde.
-3	19	Denn die Weisheit dieser Welt ist Torheit bei Gott. Denn es steht geschrieben: «Der die Weisen umklammert in ihrer Verschlagenheit»,
-3	20	und wieder: «Der HERR kennt die Überlegungen der Weisen: dass sie nichtig sind.»
-3	21	So möge sich niemand in Menschen rühmen; denn alles ist euer,
-3	22	sei es Paulus, sei es Apollos, sei es Kephas, sei es Welt, sei es Leben, sei es Tod, sei es Gegenwärtiges, sei es Kommendes: alles ist euer,
-3	23	ihr aber seid Christi, Christus aber ist Gottes.
-4	1	So möge man uns rechnen: als Diener Christi und Haushalter der Geheimnisse Gottes.
-4	2	Bei den Haushaltern sucht man hier im Übrigen, dass jemand treu befunden wird.
-4	3	Mir aber gilt es als das Geringste, dass ich von euch untersucht werde oder von einem menschlichen Tag; ja, ich untersuche nicht einmal mich selbst.
-4	4	Denn ich weiss nichts gegen mich, aber dadurch bin ich nicht gerecht gesprochen; der mich aber untersucht, ist der Herr.
-4	5	So richtet nichts vor der Zeit, bis der Herr kommt, der auch das Verborgene der Finsternis erleuchten und die Ratschlüsse der Herzen offenbar machen wird; und dann wird jedem die Anerkennung von Gott zuteil werden.
-4	6	Dies aber, Brüder und Schwestern, habe ich um euretwillen auf mich und Apollos übertragen, damit ihr an uns lernt: «Nicht über das hinaus, was geschrieben steht», damit ihr euch nicht aufblast, einer für den einen gegen den anderen.
-4	7	Denn wer unterscheidet dich? Was aber hast du, das du nicht empfangen hast? Hast du es aber doch empfangen, warum rühmst du dich, als hättest du es nicht empfangen?
-4	8	Schon seid ihr satt geworden, schon seid ihr reich geworden, ohne uns seid ihr Könige geworden; ja, wärt ihr doch Könige geworden, damit auch wir mit euch Könige wären!
-4	9	Denn ich meine, Gott hat uns, die Apostel, als die Letzten ausgestellt, wie Todgeweihte; weil wir der Welt zum Theater geworden sind, Engeln wie Menschen.
-4	10	Wir sind töricht um Christi willen, ihr aber klug in Christus; wir schwach, ihr aber stark; ihr herrlich, wir aber ohne Ehre.
-4	11	Bis zu dieser Stunde hungern wir und dürsten und gehen nackt und werden mit Fäusten geschlagen und sind heimatlos
-4	12	und mühen uns, indem wir mit unseren eigenen Händen arbeiten; verunglimpft, segnen wir; verfolgt, ertragen wir;
-4	13	herabgesetzt, bitten wir; wie Kehricht der Welt sind wir geworden, der Abschaum aller, bis jetzt.
-4	14	Nicht um euch zu beschämen, schreibe ich dies, sondern um euch als meine geliebten Kinder zu ermahnen.
-4	15	Denn wenn ihr auch zehntausend Kinderführer in Christus hättet, so doch nicht viele Väter; denn in Christus Jesus habe ich euch durch das Evangelium gezeugt.
+3	17	Wer den Tempel Gottes verdirbt, den wird Gott verderben; denn der Tempel Gottes ist heilig, und das seid ihr.
+3	18	Niemand täusche sich selbst. Hält sich einer unter euch für weise in dieser Weltzeit, der werde töricht, damit er weise wird.
+3	19	Denn die Weisheit dieser Welt ist Torheit vor Gott. Es steht nämlich geschrieben: «Er fängt die Weisen in ihrer Verschlagenheit»,
+3	20	und wieder: «Der HERR kennt die Überlegungen der Weisen: Sie sind nichtig.»
+3	21	Darum rühme sich niemand eines Menschen. Denn alles gehört euch:
+3	22	ob Paulus, ob Apollos, ob Kephas, ob Welt, ob Leben, ob Tod, ob Gegenwärtiges, ob Kommendes — alles gehört euch,
+3	23	ihr aber gehört Christus, Christus aber gehört Gott.
+4	1	So soll man uns ansehen: als Diener Christi und Haushalter der Geheimnisse Gottes.
+4	2	Hier nun verlangt man von Haushaltern, dass sie treu befunden werden.
+4	3	Mir aber bedeutet es sehr wenig, dass ich von euch beurteilt werde oder von einem menschlichen Gerichtstag; ja, ich beurteile nicht einmal mich selbst.
+4	4	Zwar bin ich mir keiner Schuld bewusst, doch damit bin ich nicht gerecht gesprochen; der mich beurteilt, ist der Herr.
+4	5	Richtet also nichts vor der Zeit, bis der Herr kommt. Er wird auch ans Licht bringen, was in der Finsternis verborgen ist, und die Absichten der Herzen offenlegen; und dann wird jeder von Gott seine Anerkennung erhalten.
+4	6	Das alles, Brüder und Schwestern, habe ich um euretwillen auf mich und Apollos übertragen, damit ihr an uns den Satz lernt: «Nicht über das hinaus, was geschrieben steht», und damit sich keiner von euch für den einen und gegen den anderen aufbläst.
+4	7	Wer zeichnet dich denn vor anderen aus? Was hast du, das du nicht empfangen hast? Und wenn du es empfangen hast, warum rühmst du dich dann, als hättest du es nicht empfangen?
+4	8	Schon seid ihr satt, schon seid ihr reich, ohne uns seid ihr Könige geworden. Ja, wärt ihr doch wirklich Könige geworden, damit auch wir mit euch Könige wären!
+4	9	Mir scheint nämlich, Gott hat uns Apostel als die Letzten vorgeführt, wie Todgeweihte; denn ein Schauspiel sind wir geworden für die Welt, für Engel wie für Menschen.
+4	10	Wir sind töricht um Christi willen, ihr aber klug in Christus; wir schwach, ihr aber stark; ihr geehrt, wir aber verachtet.
+4	11	Bis zu dieser Stunde hungern und dürsten wir, gehen in Lumpen, werden mit Fäusten geschlagen und ziehen heimatlos umher;
+4	12	wir arbeiten uns müde mit unseren eigenen Händen. Beschimpft man uns, so segnen wir; verfolgt man uns, so ertragen wir es;
+4	13	verleumdet man uns, so reden wir ihnen freundlich zu. Wie Kehricht der Welt sind wir geworden, der Abschaum aller, bis heute.
+4	14	Nicht um euch zu beschämen, schreibe ich das, sondern um euch als meine geliebten Kinder zu ermahnen.
+4	15	Denn hättet ihr auch zehntausend Kinderführer in Christus, so doch nicht viele Väter; denn ich bin es, der euch in Christus Jesus durch das Evangelium gezeugt hat.
 4	16	Ich bitte euch nun: Werdet meine Nachahmer!
-4	17	Darum habe ich euch Timotheus geschickt, der mein geliebtes und treues Kind im Herrn ist; er wird euch an meine Wege in Christus Jesus erinnern, wie ich überall in jeder Gemeinde lehre.
-4	18	Als ob ich aber nicht zu euch käme, haben sich einige aufgeblasen;
-4	19	ich werde aber bald zu euch kommen, wenn der Herr will, und werde nicht das Wort der Aufgeblasenen erkennen, sondern die Kraft;
-4	20	denn das Königreich Gottes ist nicht in Wort, sondern in Kraft.
-4	21	Was wollt ihr? Dass ich mit dem Stab zu euch komme oder in Liebe und im Geist der Sanftmut?
+4	17	Eben darum habe ich Timotheus zu euch geschickt, mein geliebtes und treues Kind im Herrn. Er wird euch an meine Wege in Christus Jesus erinnern, so wie ich sie überall in jeder Gemeinde lehre.
+4	18	Manche aber haben sich aufgeblasen, als käme ich nicht zu euch.
+4	19	Ich werde aber bald zu euch kommen, so der Herr will, und dann werde ich bei den Aufgeblasenen nicht nach dem Wort fragen, sondern nach der Kraft.
+4	20	Denn das Königreich Gottes besteht nicht im Wort, sondern in der Kraft.
+4	21	Was wollt ihr? Soll ich mit der Rute zu euch kommen oder in Liebe und im Geist der Sanftmut?
 5	1	Überhaupt hört man von Unzucht unter euch, und von solcher Unzucht, wie es sie nicht einmal unter den Völkern gibt: sodass jemand die Frau des Vaters hat.
 5	2	Und ihr seid aufgeblasen und habt nicht vielmehr getrauert, damit der aus eurer Mitte weggenommen werde, der dieses Werk getan hat?
 5	3	Denn ich, abwesend dem Leib nach, zugegen aber dem Geist nach, habe den, der dies so bewirkt hat, schon gerichtet, als wäre ich zugegen:
