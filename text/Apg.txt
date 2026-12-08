@@ -355,7 +355,7 @@
 10	20	Steh auf, steig hinunter und geh mit ihnen, ohne Bedenken; denn ich habe sie gesandt.»
 10	21	Petrus stieg zu den Männern hinunter und sagte: «Seht, ich bin es, den ihr sucht. Was führt euch her?»
 10	22	Sie antworteten: «Der Hauptmann Kornelius, ein gerechter Mann, der Gott fürchtet und beim ganzen Volk der Juden in gutem Ruf steht, hat von einem heiligen Engel die Weisung erhalten, dich in sein Haus holen zu lassen und deine Worte zu hören.»
-10	23	Da bat Petrus sie herein und beherbergte sie. Am nächsten Tag brach er auf und zog mit ihnen; auch einige Brüder und Schwestern aus Joppe gingen mit ihm.
+10	23	Da bat Petrus sie herein und beherbergte sie. Am nächsten Tag brach er auf und zog mit ihnen; auch einige Brüder aus Joppe gingen mit ihm.
 10	24	Am Tag darauf kam er nach Cäsarea. Kornelius erwartete sie schon und hatte seine Verwandten und seine engsten Freunde zusammengerufen.
 10	25	Als Petrus eintrat, ging Kornelius ihm entgegen, fiel ihm zu Füssen und warf sich vor ihm nieder.
 10	26	Petrus aber richtete ihn auf und sagte: «Steh auf! Auch ich bin nur ein Mensch.»
@@ -392,7 +392,7 @@
 11	9	Ein zweites Mal antwortete die Stimme aus dem Himmel: ‹Was Gott rein gemacht hat, das nenne du nicht gemein!›
 11	10	Das geschah dreimal, und alles wurde wieder in den Himmel hinaufgezogen.
 11	11	Und siehe, im selben Augenblick standen drei Männer vor dem Haus, in dem wir waren; sie waren aus Cäsarea zu mir gesandt.
-11	12	Der Geist sagte mir, ich solle mit ihnen gehen, ohne einen Unterschied zu machen. Mit mir kamen auch diese sechs Brüder und Schwestern, und wir kehrten im Haus des Mannes ein.
+11	12	Der Geist sagte mir, ich solle mit ihnen gehen, ohne einen Unterschied zu machen. Mit mir kamen auch diese sechs Brüder, und wir kehrten im Haus des Mannes ein.
 11	13	Er berichtete uns, wie er in seinem Haus den Engel gesehen hatte, der dastand und sprach: ‹Sende nach Joppe und lass Simon mit dem Beinamen Petrus holen.
 11	14	Er wird dir Worte sagen, durch die du gerettet wirst, du und dein ganzes Haus.›
 11	15	Als ich aber zu reden begann, fiel der Heilige Geist auf sie, wie am Anfang auch auf uns.
@@ -445,7 +445,7 @@
 13	7	Er hielt sich beim Prokonsul Sergius Paulus auf, einem verständigen Mann. Dieser liess Barnabas und Saulus zu sich rufen und wünschte das Wort Gottes zu hören.
 13	8	Doch Elymas, der Magier — so wird sein Name nämlich übersetzt —, trat ihnen entgegen und suchte den Prokonsul vom Glauben abzubringen.
 13	9	Saulus aber, der auch Paulus heisst, blickte ihn, von heiligem Geist erfüllt, unverwandt an
-13	10	und sprach: «Du, voll aller Arglist und Skrupellosigkeit, der du zum Teufel gehörst, du Feind aller Gerechtigkeit! Wirst du nicht aufhören, die geraden Wege des Herrn zu verdrehen?
+13	10	und sprach: «Du, voll aller Arglist und Skrupellosigkeit, du Sohn des Teufels, du Feind aller Gerechtigkeit! Wirst du nicht aufhören, die geraden Wege des Herrn zu verdrehen?
 13	11	Jetzt aber, sieh: Die Hand des Herrn kommt über dich. Du wirst blind sein und die Sonne eine Zeit lang nicht sehen.» Im selben Augenblick fielen Nebel und Finsternis über ihn; er irrte umher und suchte jemanden, der ihn an der Hand führte.
 13	12	Als der Prokonsul sah, was geschehen war, kam er zum Glauben, überwältigt von der Lehre des Herrn.
 13	13	Von Paphos aus stachen Paulus und seine Begleiter in See und kamen nach Perge in Pamphylien. Johannes aber verliess sie und kehrte nach Jerusalem zurück.

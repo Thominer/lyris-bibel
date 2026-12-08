@@ -1,8 +1,8 @@
-1	1	Wohl dem Menschen, der nicht folgt dem Rat der Frevler und auf dem Weg der Sünder nicht geht und auf dem Sitz der Spötter nicht sitzt,
-1	2	sondern an der Weisung des HERRN sein Gefallen hat und Tag und Nacht über seine Weisung sinnt.
-1	3	Er ist wie ein Baum, eingepflanzt an Wasserläufen, der seine Frucht gibt zu seiner Zeit, und sein Blatt welkt nicht; und alles, was er tut, lässt er gelingen.
-1	4	Nicht so die Frevler, sie sind wie die Spreu, die der Wind verweht.
-1	5	Darum werden die Frevler nicht bestehen im Gericht noch die Sünder in der Gemeinschaft der Gerechten.
+1	1	Wohl dem Menschen, der nicht nach dem Rat der Frevler geht, nicht auf dem Weg der Sünder steht, nicht sitzt, wo die Spötter sitzen,
+1	2	sondern an der Weisung des HERRN sein Gefallen hat und über seine Weisung sinnt bei Tag und Nacht.
+1	3	Er ist wie ein Baum, eingepflanzt an Wasserläufen, der seine Frucht bringt zur rechten Zeit, dessen Laub nicht welkt; was er auch tut, er führt es zum Gelingen.
+1	4	Nicht so die Frevler: sie sind wie Spreu, die der Wind verweht.
+1	5	Darum werden die Frevler im Gericht nicht bestehen noch die Sünder in der Gemeinschaft der Gerechten.
 1	6	Denn der HERR kennt den Weg der Gerechten, aber der Weg der Frevler geht verloren.
 2	1	Warum toben die Völker, sinnen die Völkerschaften auf Nichtiges?
 2	2	Die Könige der Erde treten an, die Herrscher halten Rat miteinander gegen den HERRN und gegen seinen Gesalbten:
@@ -243,13 +243,13 @@
 19	5	Ihre Linie reicht über die ganze Erde, ihre Worte bis ans Ende des Erdkreises. Der Sonne schlug er am Himmel ein Zelt auf,
 19	6	sie tritt hervor wie ein Bräutigam aus dem Brautgemach, voll Wonne läuft sie wie ein Held ihre Bahn.
 19	7	Am einen Ende des Himmels geht sie auf, ihr Umlauf führt bis ans andere, nichts bleibt verborgen vor ihrer Glut.
-19	8	Die Weisung des HERRN ist rechtschaffen, sie holt die Seele heim; das Zeugnis des HERRN ist verlässlich, den Einfältigen macht es weise.
+19	8	Die Weisung des HERRN ist untadelig, sie holt die Seele heim; das Zeugnis des HERRN ist verlässlich, den Einfältigen macht es weise.
 19	9	Die Anordnungen des HERRN sind gerade, sie erfreuen das Herz; das Gebot des HERRN ist lauter, es lässt die Augen leuchten.
 19	10	Die Furcht des HERRN ist rein, sie hat ewig Bestand; die Rechtsentscheide des HERRN sind Wahrheit, gerecht sind sie allesamt.
 19	11	Begehrenswerter sind sie als Gold, als Feingold in Fülle, süsser als Honig, als Seim aus den Waben.
 19	12	Auch deinem Knecht sind sie Mahnung; sie zu halten bringt reichen Lohn.
 19	13	Verirrungen — wer durchschaut sie? Sprich mich frei vom Verborgenen!
-19	14	Auch vor Vermessenen bewahre deinen Knecht, sie sollen nicht über mich herrschen! Dann bin ich rechtschaffen, frei von grossem Verbrechen.
+19	14	Auch vor Vermessenen bewahre deinen Knecht, sie sollen nicht über mich herrschen! Dann bin ich untadelig, frei von grossem Verbrechen.
 19	15	Wohlgefällig seien die Reden meines Mundes, das Sinnen meines Herzens vor deinem Angesicht, HERR, mein Fels und mein Erlöser.
 20	1	Dem Chormeister. Ein Psalm. Von David.
 20	2	Der HERR antworte dir am Tag der Not, der Name des Gottes Jakobs hebe dich in sichere Höhe.
@@ -462,29 +462,29 @@
 33	20	Unsere Seele hält Ausschau nach dem HERRN, er ist unsere Hilfe und unser Schild.
 33	21	An ihm freut sich unser Herz, auf seinen heiligen Namen vertrauen wir.
 33	22	Deine Güte, HERR, sei über uns, wie wir auf dich harren.
-34	1	Von David. Als er vor Abimelech seinen Verstand entstellte und jener ihn vertrieb und er ging.
-34	2	Preisen will ich den HERRN zu jeder Zeit, beständig ist sein Lob in meinem Mund.
-34	3	Des HERRN lobe sich meine Seele; die Elenden sollen es hören und sich freuen.
-34	4	Macht den HERRN gross mit mir, und lasst uns allesamt seinen Namen erheben!
-34	5	Ich fragte nach dem HERRN, und er antwortete mir, und aus all meinen Ängsten befreite er mich.
-34	6	Die auf ihn blicken, werden strahlen, und ihr Angesicht wird nicht erröten.
-34	7	Dieser Elende rief, und der HERR erhörte, und aus all seinen Bedrängnissen rettete er ihn.
-34	8	Der Engel des HERRN lagert rings um die, die ihn fürchten, und reisst sie heraus.
-34	9	Kostet und seht, dass der HERR gut ist! Wohl dem Menschen, der sich bei ihm birgt!
-34	10	Fürchtet den HERRN, ihr seine Heiligen, denn kein Mangel ist bei denen, die ihn fürchten.
-34	11	Junglöwen darben und hungern, doch denen, die nach dem HERRN fragen, fehlt nichts Gutes.
-34	12	Kommt, Kinder, hört mich, die Furcht des HERRN will ich euch lehren.
-34	13	Wer ist der Mensch, der Gefallen hat am Leben, der Tage liebt, um Gutes zu sehen?
-34	14	Bewahre deine Zunge vor Bösem und deine Lippen davor, Arglist zu reden.
+34	1	Von David. Als er vor Abimelech seinen Verstand verstellte und dieser ihn fortjagte und er davonging.
+34	2	Preisen will ich den HERRN allezeit, stets ist sein Lob in meinem Mund.
+34	3	Im HERRN frohlocke meine Seele; hören sollen es die Elenden und sich freuen!
+34	4	Macht mit mir den HERRN gross, erheben wir gemeinsam seinen Namen!
+34	5	Ich suchte den HERRN, und er gab mir Antwort; aus all meinen Ängsten hat er mich befreit.
+34	6	Sie blickten auf ihn und strahlten, ihr Gesicht soll nicht erröten.
+34	7	Dieser Elende rief, und der HERR erhörte; aus all seinen Nöten hat er ihn gerettet.
+34	8	Rings um die, die ihn fürchten, schlägt der Engel des HERRN sein Lager und reisst sie heraus.
+34	9	Kostet und seht, wie gut der HERR ist! Wohl dem, der sich bei ihm birgt!
+34	10	Fürchtet den HERRN, ihr seine Heiligen; wer ihn fürchtet, leidet keinen Mangel.
+34	11	Junglöwen darben und hungern, doch die den HERRN suchen, entbehren nichts Gutes.
+34	12	Kommt, Kinder, hört mir zu: die Furcht des HERRN will ich euch lehren.
+34	13	Wer ist es, der das Leben begehrt, der Tage liebt, um Gutes zu sehen?
+34	14	Hüte deine Zunge vor Bösem, deine Lippen vor arglistiger Rede!
 34	15	Weiche vom Bösen und tu Gutes, suche Frieden und jage ihm nach!
-34	16	Die Augen des HERRN sind den Gerechten zugewandt und seine Ohren ihrem Rufen um Hilfe.
+34	16	Die Augen des HERRN sind den Gerechten zugewandt, seine Ohren ihrem Hilfeschrei.
 34	17	Das Angesicht des HERRN richtet sich gegen die, die Böses tun, um ihr Gedenken von der Erde zu tilgen.
-34	18	Sie schrien, und der HERR erhörte, und aus all ihren Bedrängnissen befreite er sie.
-34	19	Nahe ist der HERR denen, die zerbrochenen Herzens sind, und die im Geist Zerstossenen rettet er.
-34	20	Viele Übel hat der Gerechte, doch aus ihnen allen befreit ihn der HERR.
-34	21	Er behütet alle seine Knochen, nicht einer von ihnen wird zerbrochen.
-34	22	Das Übel bringt den Frevler zu Tode, und die den Gerechten hassen, werden büssen.
-34	23	Der HERR kauft die Seele seiner Knechte los, und nicht büssen werden alle, die sich bei ihm bergen.
+34	18	Sie schrien, und der HERR erhörte; aus all ihren Nöten hat er sie befreit.
+34	19	Nahe ist der HERR denen, die zerbrochenen Herzens sind; wer zerschlagenen Geistes ist, den rettet er.
+34	20	Viel Übel trifft den Gerechten, doch aus allem befreit ihn der HERR.
+34	21	Er wacht über all seine Knochen, nicht einer wird zerbrochen.
+34	22	Den Frevler tötet das Übel; wer den Gerechten hasst, muss büssen.
+34	23	Der HERR kauft die Seele seiner Knechte frei; keiner muss büssen, der sich bei ihm birgt.
 35	1	Von David. Streite, HERR, mit denen, die mit mir streiten, kämpfe gegen die, die gegen mich kämpfen!
 35	2	Ergreif Schild und Langschild, erheb dich mir zu Hilfe!
 35	3	Zück den Speer, versperr meinen Verfolgern den Weg! Sag meiner Seele: «Deine Rettung bin ich!»
@@ -1837,7 +1837,7 @@
 107	14	Aus Finsternis und Todesschatten führte er sie heraus, ihre Fesseln zerriss er.
 107	15	Danken sollen sie dem HERRN für seine Güte, für seine wunderbaren Taten an den Menschen!
 107	16	Türen aus Erz hat er zerbrochen, eiserne Riegel gekappt.
-107	17	Dumme — ihres verbrecherischen Weges, ihrer Schuld wegen wurden sie gebeugt.
+107	17	Toren — ihres verbrecherischen Weges, ihrer Schuld wegen wurden sie gebeugt.
 107	18	Vor jeder Speise ekelte sich ihre Seele, sie rührten an die Tore des Todes.
 107	19	Da schrien sie zum HERRN in ihrer Enge, aus ihren Nöten rettete er sie.
 107	20	Er sandte sein Wort und heilte sie, brachte sie davon aus ihren Fanggruben.
@@ -2248,11 +2248,11 @@
 127	2	Umsonst steht ihr früh auf, setzt euch spät erst nieder, esst das Brot der Mühsal — so gibt er dem, den er liebt, den Schlaf.
 127	3	Seht, Kinder sind ein Erbe vom HERRN, Lohn ist die Frucht des Leibes.
 127	4	Wie Pfeile in der Hand eines Helden, so sind Söhne aus jungen Jahren.
-127	5	Wohl dem Menschen, der seinen Köcher mit ihnen gefüllt hat! Sie werden nicht zuschanden, wenn sie im Tor mit Feinden streiten.
+127	5	Wohl dem Mann, der seinen Köcher mit ihnen gefüllt hat! Sie werden nicht zuschanden, wenn sie im Tor mit Feinden streiten.
 128	1	Ein Lied der Aufstiege. Wohl jedem, der den HERRN fürchtet und auf seinen Wegen geht!
 128	2	Was deine Hände erarbeiten, das wirst du essen; wohl dir, es geht dir gut!
 128	3	Deine Frau ist wie ein fruchtbarer Weinstock im Innern deines Hauses, deine Kinder wie Setzlinge vom Ölbaum rings um deinen Tisch.
-128	4	Sieh, so wird der Mensch gesegnet, der den HERRN fürchtet.
+128	4	Sieh, so wird der Mann gesegnet, der den HERRN fürchtet.
 128	5	Der HERR segne dich aus Zion! Sehen sollst du das Glück Jerusalems alle Tage deines Lebens,
 128	6	sehen sollst du die Kinder deiner Kinder! Friede über Israel!
 129	1	Ein Lied der Aufstiege. Schwer bedrängt haben sie mich von Jugend auf — so spreche doch Israel —,
@@ -2516,7 +2516,7 @@
 149	4	Denn der HERR hat Wohlgefallen an seinem Volk, die Elenden schmückt er mit Rettung.
 149	5	In Herrlichkeit sollen die Getreuen frohlocken, auf ihren Betten jubeln.
 149	6	Gottes Lobpreis in der Kehle und ein zweischneidiges Schwert in der Hand,
-149	7	um Rache zu üben an den Völkern, Zurechtweisungen an den Völkerschaften,
+149	7	um Rache zu üben an den Völkern, Strafgerichte an den Völkerschaften,
 149	8	um ihre Könige in Fesseln zu legen, ihre Würdenträger in eiserne Ketten,
 149	9	um an ihnen das Recht zu vollziehen, wie geschrieben steht. Ehre ist das für alle seine Getreuen. Halleluja!
 150	1	Halleluja! Lobt Gott in seinem Heiligtum, lobt ihn in der Feste seiner Stärke!

@@ -1,48 +1,48 @@
 1	1	Anfang des Evangeliums von Jesus Christus.
-1	2	Wie geschrieben steht bei Jesaja, dem Propheten: «Siehe, ich sende meinen Boten vor deinem Angesicht her, der deinen Weg bereiten wird.
+1	2	Wie beim Propheten Jesaja geschrieben steht: «Siehe, ich sende meinen Boten vor deinem Angesicht her, der deinen Weg bereiten wird.
 1	3	Stimme eines Rufenden in der Wüste: Bereitet den Weg des HERRN, macht gerade seine Pfade!»
-1	4	Johannes der Täufer trat auf in der Wüste und rief eine Taufe der Umkehr aus zur Vergebung der Sünden.
-1	5	Und das ganze Land Judäa und alle Bewohner Jerusalems zogen hinaus zu ihm und liessen sich von ihm taufen im Jordan und bekannten ihre Sünden.
-1	6	Und Johannes war bekleidet mit Kamelhaar und einem ledernen Gürtel um seine Hüften, und er ass Heuschrecken und wilden Honig.
-1	7	Und er rief aus: «Es kommt nach mir, der stärker ist als ich, und ich bin nicht tauglich, mich zu bücken und den Riemen seiner Sandalen zu lösen.
+1	4	Johannes der Täufer trat in der Wüste auf und rief eine Taufe der Umkehr aus zur Vergebung der Sünden.
+1	5	Das ganze Land Judäa und alle Bewohner Jerusalems zogen zu ihm hinaus; sie liessen sich von ihm im Jordan taufen und bekannten dabei ihre Sünden.
+1	6	Johannes war in Kamelhaar gekleidet, trug einen ledernen Gürtel um die Hüften und ass Heuschrecken und wilden Honig.
+1	7	Er rief aus: «Nach mir kommt, der stärker ist als ich, und ich bin nicht tauglich, mich zu bücken und den Riemen seiner Sandalen zu lösen.
 1	8	Ich habe euch mit Wasser getauft, er aber wird euch mit heiligem Geist taufen.»
-1	9	Und es geschah in jenen Tagen: Jesus kam von Nazaret in Galiläa und liess sich von Johannes im Jordan taufen.
+1	9	In jenen Tagen kam Jesus aus Nazaret in Galiläa und liess sich von Johannes im Jordan taufen.
 1	10	Und sogleich, als er aus dem Wasser heraufstieg, sah er die Himmel zerreissen und den Geist wie eine Taube auf ihn herabsteigen.
 1	11	Und eine Stimme kam aus den Himmeln: «Du bist mein geliebter Sohn, an dir habe ich Wohlgefallen.»
 1	12	Und sogleich trieb ihn der Geist hinaus in die Wüste.
-1	13	Und er war in der Wüste vierzig Tage, versucht vom Satan, und er war bei den wilden Tieren, und die Engel dienten ihm.
-1	14	Nachdem aber Johannes ausgeliefert worden war, kam Jesus nach Galiläa und rief das Evangelium Gottes aus
-1	15	und sagte: «Die Zeit ist erfüllt, und das Königreich Gottes ist nahe gekommen. Kehrt um und glaubt an das Evangelium!»
-1	16	Und als er am See von Galiläa entlangging, sah er Simon und Andreas, den Bruder Simons, wie sie die Netze im See auswarfen; denn sie waren Fischer.
-1	17	Und Jesus sagte zu ihnen: «Kommt, mir nach, und ich werde euch zu Menschenfischern machen.»
-1	18	Und sogleich liessen sie die Netze und folgten ihm.
-1	19	Und als er ein wenig weiterging, sah er Jakobus, den Sohn des Zebedäus, und Johannes, seinen Bruder, wie sie im Boot die Netze ausbesserten.
-1	20	Und sogleich rief er sie; und sie liessen ihren Vater Zebedäus im Boot mit den Tagelöhnern und gingen ihm nach.
-1	21	Und sie gingen nach Kafarnaum hinein. Und sogleich am Sabbat lehrte er in der Synagoge.
-1	22	Und sie waren ausser sich über seine Lehre; denn er lehrte sie wie einer, der Vollmacht hat, und nicht wie die Schriftgelehrten.
-1	23	Und sogleich war in ihrer Synagoge ein Mensch mit einem unreinen Geist, und er schrie auf
-1	24	und sagte: «Was haben wir mit dir zu schaffen, Jesus von Nazaret? Bist du gekommen, uns zu vertilgen? Ich weiss, wer du bist: der Heilige Gottes.»
-1	25	Und Jesus fuhr ihn an: «Verstumme und fahre aus von ihm!»
-1	26	Und der unreine Geist zerrte ihn hin und her, rief mit lauter Stimme und fuhr aus von ihm.
-1	27	Und alle waren bestürzt, sodass sie sich untereinander fragten: «Was ist das? Eine neue Lehre mit Vollmacht! Auch den unreinen Geistern befiehlt er, und sie gehorchen ihm.»
-1	28	Und die Kunde von ihm ging sogleich aus überallhin in das ganze Umland von Galiläa.
-1	29	Und sogleich gingen sie aus der Synagoge hinaus und kamen in das Haus des Simon und Andreas, mit Jakobus und Johannes.
-1	30	Die Schwiegermutter Simons aber lag im Fieber, und sogleich sagten sie ihm von ihr.
-1	31	Und er trat herzu, ergriff ihre Hand und liess sie aufstehen; und das Fieber liess sie, und sie diente ihnen.
-1	32	Als es aber Abend geworden und die Sonne untergegangen war, brachten sie alle Kranken und Besessenen zu ihm;
+1	13	Vierzig Tage war er in der Wüste und wurde vom Satan versucht; er war bei den wilden Tieren, und die Engel dienten ihm.
+1	14	Nachdem Johannes ausgeliefert worden war, kam Jesus nach Galiläa und rief das Evangelium Gottes aus:
+1	15	«Die Zeit ist erfüllt, und das Königreich Gottes ist nahe gekommen. Kehrt um und glaubt an das Evangelium!»
+1	16	Als er am See von Galiläa entlangging, sah er Simon und Andreas, den Bruder Simons, wie sie die Netze im See auswarfen; denn sie waren Fischer.
+1	17	Jesus sagte zu ihnen: «Kommt, mir nach, und ich werde euch zu Menschenfischern machen.»
+1	18	Sogleich liessen sie die Netze und folgten ihm.
+1	19	Ein Stück weiter sah er Jakobus, den Sohn des Zebedäus, und seinen Bruder Johannes, wie sie im Boot die Netze ausbesserten.
+1	20	Und sogleich rief er sie; sie liessen ihren Vater Zebedäus mit den Tagelöhnern im Boot und gingen ihm nach.
+1	21	Sie kamen nach Kafarnaum. Und sogleich, am Sabbat, lehrte er in der Synagoge.
+1	22	Sie waren ausser sich über seine Lehre; denn er lehrte sie wie einer, der Vollmacht hat, und nicht wie die Schriftgelehrten.
+1	23	Und sogleich schrie in ihrer Synagoge ein Mensch mit einem unreinen Geist auf:
+1	24	«Was haben wir mit dir zu schaffen, Jesus von Nazaret? Bist du gekommen, uns zu vertilgen? Ich weiss, wer du bist: der Heilige Gottes.»
+1	25	Jesus fuhr ihn an: «Verstumme und fahre aus von ihm!»
+1	26	Da zerrte ihn der unreine Geist hin und her, rief mit lauter Stimme und fuhr aus von ihm.
+1	27	Alle waren bestürzt und fragten einander: «Was ist das? Eine neue Lehre! Mit Vollmacht befiehlt er selbst den unreinen Geistern, und sie gehorchen ihm.»
+1	28	Und die Kunde von ihm drang sogleich hinaus, überallhin in das ganze Umland von Galiläa.
+1	29	Und sogleich verliessen sie die Synagoge und gingen mit Jakobus und Johannes in das Haus des Simon und Andreas.
+1	30	Die Schwiegermutter Simons lag mit Fieber darnieder, und sogleich erzählten sie ihm von ihr.
+1	31	Er trat zu ihr, ergriff ihre Hand und richtete sie auf; da liess sie das Fieber, und sie diente ihnen.
+1	32	Als es Abend geworden und die Sonne untergegangen war, brachte man alle Kranken und Besessenen zu ihm,
 1	33	und die ganze Stadt war vor der Tür versammelt.
-1	34	Und er heilte viele, die an mancherlei Krankheiten litten, und trieb viele Dämonen aus; und er liess die Dämonen nicht reden, denn sie kannten ihn.
-1	35	Und frühmorgens, als es noch finster war, stand er auf, ging hinaus und ging fort an einen einsamen Ort, und dort betete er.
-1	36	Und Simon und die mit ihm waren, eilten ihm nach
-1	37	und fanden ihn und sagten zu ihm: «Alle suchen dich.»
-1	38	Und er sagte zu ihnen: «Lasst uns anderswohin gehen, in die Ortschaften ringsum, damit ich auch dort ausrufe; denn dazu bin ich hinausgegangen.»
-1	39	Und er ging und rief aus in ihren Synagogen in ganz Galiläa und trieb die Dämonen aus.
-1	40	Und es kam ein Aussätziger zu ihm, bat ihn, kniete nieder und sagte zu ihm: «Wenn du willst, kannst du mich rein machen.»
-1	41	Und innerlich bewegt, streckte er seine Hand aus, berührte ihn und sagte zu ihm: «Ich will, werde rein!»
+1	34	Er heilte viele, die an mancherlei Krankheiten litten, und trieb viele Dämonen aus; und er liess die Dämonen nicht reden, denn sie wussten, wer er war.
+1	35	In aller Frühe, noch tief in der Nacht, stand er auf, ging hinaus an einen einsamen Ort und betete dort.
+1	36	Simon und die mit ihm waren, setzten ihm nach,
+1	37	fanden ihn und sagten zu ihm: «Alle suchen dich!»
+1	38	Er sagte zu ihnen: «Lasst uns anderswohin gehen, in die Ortschaften ringsum, damit ich auch dort ausrufe; denn dazu bin ich hinausgegangen.»
+1	39	Und er zog durch ganz Galiläa, rief in ihren Synagogen aus und trieb die Dämonen aus.
+1	40	Ein Aussätziger kam zu ihm und bat ihn kniefällig: «Wenn du willst, kannst du mich rein machen.»
+1	41	Da wurde Jesus zornig, streckte die Hand aus, berührte ihn und sagte zu ihm: «Ich will, werde rein!»
 1	42	Und sogleich wich der Aussatz von ihm, und er wurde rein.
-1	43	Und er herrschte ihn an und trieb ihn sogleich fort
-1	44	und sagte zu ihm: «Sieh zu, dass du niemandem etwas sagst; sondern geh, zeige dich dem Priester und bring für deine Reinigung dar, was Mose angeordnet hat, zum Zeugnis für sie.»
-1	45	Er aber ging hinaus und begann, es überall kundzutun und das Wort zu verbreiten, sodass er nicht mehr öffentlich in eine Stadt hineingehen konnte, sondern draussen an einsamen Orten war; und sie kamen zu ihm von überall her.
+1	43	Dann herrschte er ihn an, trieb ihn sogleich fort
+1	44	und sagte zu ihm: «Sieh zu, dass du niemandem etwas sagst; geh vielmehr hin, zeige dich dem Priester und bring für deine Reinigung dar, was Mose angeordnet hat, zum Zeugnis für sie.»
+1	45	Er aber ging hinaus und begann, es eifrig auszurufen und das Wort zu verbreiten, sodass Jesus nicht mehr öffentlich in eine Stadt gehen konnte, sondern draussen an einsamen Orten blieb; und von überall her kamen sie zu ihm.
 2	1	Nach einigen Tagen kam er wieder nach Kafarnaum, und es sprach sich herum, dass er zu Hause war.
 2	2	Und es versammelten sich so viele, dass nicht einmal vor der Tür mehr Platz war; und er redete zu ihnen das Wort.
 2	3	Da brachte man einen Gelähmten zu ihm, von vieren getragen.
@@ -106,47 +106,47 @@
 3	33	Er antwortete ihnen: «Wer ist meine Mutter, oder wer sind meine Brüder?»
 3	34	Und er sah ringsum die an, die im Kreis um ihn sassen, und sagte: «Seht, meine Mutter und meine Brüder!
 3	35	Denn wer den Willen Gottes tut, der ist mir Bruder und Schwester und Mutter.»
-4	1	Und wieder begann er, am See zu lehren. Und eine sehr grosse Menge versammelte sich bei ihm, sodass er in ein Boot stieg und auf dem See sass, und die ganze Menge war am See auf dem Land.
-4	2	Und er lehrte sie vieles in Gleichnissen und sagte zu ihnen in seiner Lehre:
+4	1	Wieder begann er am See zu lehren. Da versammelte sich eine so grosse Menge bei ihm, dass er in ein Boot stieg und auf dem See sass; die ganze Menge aber war am Ufer, auf dem Land.
+4	2	Er lehrte sie vieles in Gleichnissen und sagte zu ihnen in seiner Lehre:
 4	3	«Hört! Siehe, der Sämann ging hinaus, um zu säen.
-4	4	Und es geschah beim Säen: Das eine fiel an den Weg, und die Vögel kamen und frassen es auf.
-4	5	Und anderes fiel auf das Felsige, wo es nicht viel Erde hatte, und sogleich ging es auf, weil es keine Tiefe der Erde hatte;
-4	6	und als die Sonne aufging, wurde es versengt, und weil es keine Wurzel hatte, verdorrte es.
-4	7	Und anderes fiel in die Dornen, und die Dornen schossen auf und erstickten es, und es gab keine Frucht.
-4	8	Anderes aber fiel in die gute Erde und brachte Frucht, schoss auf und wuchs und trug dreissigfach und sechzigfach und hundertfach.»
+4	4	Beim Säen fiel das eine an den Weg, und die Vögel kamen und frassen es auf.
+4	5	Anderes fiel auf das Felsige, wo es nicht viel Erde hatte, und sogleich ging es auf, weil die Erde nicht tief war;
+4	6	als aber die Sonne aufging, wurde es versengt, und weil es keine Wurzel hatte, verdorrte es.
+4	7	Anderes fiel in die Dornen; die Dornen schossen auf und erstickten es, und es gab keine Frucht.
+4	8	Andere Körner aber fielen in die gute Erde; sie schossen auf und wuchsen, gaben Frucht und trugen teils dreissigfach, teils sechzigfach, teils hundertfach.»
 4	9	Und er sagte: «Wer Ohren hat zu hören, der höre!»
-4	10	Und als er allein war, fragten ihn die um ihn her samt den Zwölf nach den Gleichnissen.
-4	11	Und er sagte zu ihnen: «Euch ist das Geheimnis des Königreichs Gottes gegeben; jenen aber, die draussen sind, geschieht alles in Gleichnissen,
-4	12	damit sie schauend schauen und nicht sehen und hörend hören und nicht verstehen, damit sie nicht etwa umkehren und ihnen vergeben werde.»
-4	13	Und er sagte zu ihnen: «Ihr kennt dieses Gleichnis nicht, und wie werdet ihr alle Gleichnisse erkennen?
+4	10	Als er allein war, fragten ihn die, die um ihn waren, samt den Zwölf nach den Gleichnissen.
+4	11	Er sagte zu ihnen: «Euch ist das Geheimnis des Königreichs Gottes gegeben; denen draussen aber geschieht alles in Gleichnissen,
+4	12	damit sie schauend schauen und doch nicht sehen, hörend hören und doch nicht verstehen, damit sie nicht etwa umkehren und ihnen vergeben wird.»
+4	13	Und er sagte zu ihnen: «Ihr begreift dieses Gleichnis nicht? Wie wollt ihr dann alle Gleichnisse erkennen?
 4	14	Der Sämann sät das Wort.
-4	15	Das aber sind die am Weg, wo das Wort gesät wird: Wenn sie hören, kommt sogleich der Satan und nimmt das Wort fort, das in sie gesät ist.
-4	16	Und das sind ebenso die auf das Felsige Gesäten: Wenn sie das Wort hören, empfangen sie es sogleich mit Freude,
-4	17	und sie haben keine Wurzel in sich, sondern sind nur für eine Zeit; dann, wenn Bedrängnis oder Verfolgung um des Wortes willen entsteht, straucheln sie sogleich.
-4	18	Und andere sind die in die Dornen Gesäten: Das sind die, die das Wort gehört haben,
-4	19	und die Sorgen der Weltzeit und der Betrug des Reichtums und die Begierden nach dem Übrigen dringen ein und ersticken das Wort, und es wird fruchtlos.
-4	20	Und jene sind die auf die gute Erde Gesäten, die das Wort hören und annehmen und Frucht bringen, dreissigfach und sechzigfach und hundertfach.»
-4	21	Und er sagte zu ihnen: «Kommt etwa die Lampe, damit sie unter den Scheffel gestellt werde oder unter das Bett? Nicht, damit sie auf den Leuchter gestellt werde?
-4	22	Denn nichts ist verborgen, es sei denn, damit es offenbar werde, und nichts ist geheim, es sei denn, damit es an den Tag komme.
+4	15	Die am Weg sind die, bei denen das Wort gesät wird: Wenn sie es hören, kommt sogleich der Satan und nimmt das Wort fort, das in sie gesät ist.
+4	16	Ebenso ist es mit denen, die auf das Felsige gesät sind: Wenn sie das Wort hören, empfangen sie es sogleich mit Freude;
+4	17	aber sie haben keine Wurzel in sich, sondern halten nur eine Zeit lang. Kommt dann Bedrängnis oder Verfolgung um des Wortes willen, straucheln sie sogleich.
+4	18	Wieder andere sind in die Dornen gesät: Das sind die, die das Wort gehört haben;
+4	19	doch die Sorgen der Weltzeit, der Trug des Reichtums und die Begierde nach allem anderen dringen ein und ersticken das Wort, und es wird fruchtlos.
+4	20	Auf die gute Erde gesät aber sind die, die das Wort hören, es annehmen und Frucht bringen, teils dreissigfach, teils sechzigfach, teils hundertfach.»
+4	21	Und er sagte zu ihnen: «Kommt etwa die Lampe, damit man sie unter den Scheffel stellt oder unter das Bett? Nicht vielmehr, damit man sie auf den Leuchter stellt?
+4	22	Denn nichts ist verborgen, das nicht offenbar werden soll, und nichts geheim, das nicht an den Tag kommen soll.
 4	23	Wenn jemand Ohren hat zu hören, der höre!»
-4	24	Und er sagte zu ihnen: «Seht zu, was ihr hört! Mit dem Mass, mit dem ihr messt, wird euch gemessen werden, und es wird euch hinzugefügt werden.
+4	24	Und er sagte zu ihnen: «Achtet darauf, was ihr hört! Mit dem Mass, mit dem ihr messt, wird euch gemessen werden, und euch wird noch dazugegeben werden.
 4	25	Denn wer hat, dem wird gegeben werden; und wer nicht hat, dem wird auch, was er hat, genommen werden.»
-4	26	Und er sagte: «So ist das Königreich Gottes, wie wenn ein Mensch die Saat auf die Erde wirft
-4	27	und schläft und aufsteht, Nacht und Tag, und die Saat sprosst und sich streckt, er weiss selbst nicht, wie.
-4	28	Von sich aus bringt die Erde Frucht, zuerst Halm, dann Ähre, dann volles Korn in der Ähre.
-4	29	Wenn aber die Frucht sich darbietet, sendet er sogleich die Sichel, denn die Ernte ist da.»
-4	30	Und er sagte: «Wie sollen wir das Königreich Gottes vergleichen, oder in welches Gleichnis sollen wir es setzen?
-4	31	Wie ein Senfkorn: Wenn es auf die Erde gesät wird, ist es kleiner als alle Samen auf der Erde;
-4	32	und wenn es gesät ist, schiesst es auf und wird grösser als alle Gartenkräuter und macht grosse Zweige, sodass die Vögel des Himmels unter seinem Schatten wohnen können.»
-4	33	Und in vielen solchen Gleichnissen redete er zu ihnen das Wort, wie sie es hören konnten;
-4	34	ohne Gleichnis aber redete er nicht zu ihnen. Für sich allein aber legte er seinen eigenen Jüngern alles aus.
-4	35	Und er sagte zu ihnen an jenem Tag, als es Abend geworden war: «Lasst uns hinüberfahren an das andere Ufer.»
-4	36	Und sie liessen die Menge und nahmen ihn mit, wie er war, im Boot; und andere Boote waren mit ihm.
-4	37	Und es erhob sich ein grosser Sturmwind, und die Wellen schlugen in das Boot, sodass sich das Boot schon füllte.
-4	38	Er aber war im Heck auf dem Kissen und schlief. Und sie weckten ihn und sagten zu ihm: «Lehrer, kümmert es dich nicht, dass wir umkommen?»
-4	39	Und er stand auf, fuhr den Wind an und sagte zu dem See: «Schweig, verstumme!» Und der Wind kam zur Ruhe, und es wurde eine grosse Stille.
-4	40	Und er sagte zu ihnen: «Was seid ihr verzagt? Habt ihr noch keinen Glauben?»
-4	41	Und sie fürchteten sich mit grosser Furcht und sagten zueinander: «Wer ist denn dieser, dass auch der Wind und der See ihm gehorchen?»
+4	26	Und er sagte: «Mit dem Königreich Gottes ist es so, wie wenn ein Mensch die Saat auf die Erde wirft;
+4	27	er schläft und steht auf, Nacht und Tag, und die Saat sprosst und streckt sich, er weiss selbst nicht, wie.
+4	28	Von sich aus bringt die Erde Frucht, zuerst den Halm, dann die Ähre, dann das volle Korn in der Ähre.
+4	29	Wenn aber die Frucht es zulässt, sendet er sogleich die Sichel; denn die Ernte ist da.»
+4	30	Und er sagte: «Womit sollen wir das Königreich Gottes vergleichen, oder in welchem Gleichnis sollen wir es darstellen?
+4	31	Es ist wie ein Senfkorn: Wenn man es in die Erde sät, ist es kleiner als alle Samen auf der Erde;
+4	32	ist es aber gesät, so schiesst es auf und wird grösser als alle Gartenkräuter und treibt so grosse Zweige, dass die Vögel des Himmels in seinem Schatten wohnen können.»
+4	33	In vielen solchen Gleichnissen redete er zu ihnen das Wort, so wie sie es hören konnten;
+4	34	ohne Gleichnis aber redete er nicht zu ihnen. Seinen eigenen Jüngern jedoch legte er alles aus, wenn sie unter sich waren.
+4	35	An jenem Tag, als es Abend geworden war, sagte er zu ihnen: «Lasst uns an das andere Ufer hinüberfahren.»
+4	36	Sie liessen die Menge zurück und nahmen ihn, so wie er war, im Boot mit; auch andere Boote waren bei ihm.
+4	37	Da erhob sich ein grosser Sturmwind, und die Wellen schlugen ins Boot, sodass es sich schon füllte.
+4	38	Er aber lag im Heck auf dem Kissen und schlief. Sie weckten ihn und sagten zu ihm: «Lehrer, kümmert es dich nicht, dass wir umkommen?»
+4	39	Da stand er auf, fuhr den Wind an und sagte zum See: «Schweig! Verstumme!» Und der Wind kam zur Ruhe, und es wurde eine grosse Stille.
+4	40	Er sagte zu ihnen: «Was seid ihr verzagt? Habt ihr noch keinen Glauben?»
+4	41	Sie aber fürchteten sich mit grosser Furcht und sagten zueinander: «Wer ist denn dieser, dass ihm auch der Wind und der See gehorchen?»
 5	1	Sie kamen an das andere Ufer des Sees, in die Gegend der Gerasener.
 5	2	Er stieg aus dem Boot, und sogleich kam ihm aus den Gräbern ein Mensch mit einem unreinen Geist entgegen.
 5	3	Der hauste in den Gräbern, und niemand konnte ihn mehr binden, nicht einmal mit einer Kette.

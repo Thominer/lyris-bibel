@@ -77,37 +77,37 @@
 3	1	Unter den Pharisäern war ein Mensch namens Nikodemus, ein Vorsteher der Juden.
 3	2	Er kam bei Nacht zu Jesus und sagte: «Rabbi, wir wissen, dass du als Lehrer von Gott gekommen bist; denn niemand kann die Zeichen tun, die du tust, wenn Gott nicht mit ihm ist.»
 3	3	Jesus antwortete ihm: «Amen, amen, ich sage dir: Wer nicht von oben geboren wird, kann das Königreich Gottes nicht sehen.»
-3	4	Nikodemus sagt zu ihm: «Wie kann ein Mensch geboren werden, wenn er alt ist? Er kann doch nicht ein zweites Mal in den Leib seiner Mutter hineingehen und geboren werden?»
+3	4	Nikodemus sagt zu ihm: «Wie kann ein Mensch geboren werden, wenn er alt ist? Kann er etwa ein zweites Mal in den Leib seiner Mutter hineingehen und geboren werden?»
 3	5	Jesus antwortete: «Amen, amen, ich sage dir: Wer nicht aus Wasser und Geist geboren wird, kann nicht in das Königreich Gottes hineingehen.
 3	6	Was aus dem Fleisch geboren ist, ist Fleisch; was aus dem Geist geboren ist, ist Geist.
 3	7	Wundere dich nicht, dass ich dir gesagt habe: ‹Ihr müsst von oben geboren werden.›
 3	8	Der Wind weht, wo er will, und seine Stimme hörst du; aber du weisst nicht, woher er kommt und wohin er geht. So ist es mit jedem, der aus dem Geist geboren ist.»
 3	9	Nikodemus antwortete ihm: «Wie kann das geschehen?»
 3	10	Jesus antwortete ihm: «Du bist der Lehrer Israels und verstehst das nicht?
-3	11	Amen, amen, ich sage dir: Was wir wissen, davon reden wir, und was wir gesehen haben, das bezeugen wir; doch unser Zeugnis nehmt ihr nicht an.
+3	11	Amen, amen, ich sage dir: Wir reden, was wir wissen, und bezeugen, was wir gesehen haben; doch unser Zeugnis nehmt ihr nicht an.
 3	12	Wenn ich euch vom Irdischen gesprochen habe und ihr nicht glaubt, wie werdet ihr glauben, wenn ich euch vom Himmlischen spreche?
-3	13	Niemand ist in den Himmel hinaufgestiegen ausser dem, der aus dem Himmel herabgestiegen ist: dem Menschensohn.
+3	13	Niemand ist in den Himmel hinaufgestiegen ausser dem, der vom Himmel herabgestiegen ist: dem Menschensohn.
 3	14	Wie Mose in der Wüste die Schlange erhöht hat, so muss der Menschensohn erhöht werden,
 3	15	damit jeder, der glaubt, in ihm ewiges Leben hat.
 3	16	Denn so hat Gott die Welt geliebt: Er gab den Sohn, den einzigen, damit jeder, der an ihn glaubt, nicht umkommt, sondern ewiges Leben hat.
 3	17	Denn Gott hat den Sohn nicht in die Welt gesandt, damit er die Welt richtet, sondern damit die Welt durch ihn gerettet wird.
 3	18	Wer an ihn glaubt, wird nicht gerichtet; wer aber nicht glaubt, ist schon gerichtet, weil er nicht an den Namen des einzigen Sohnes Gottes geglaubt hat.
 3	19	Dies aber ist das Gericht: Das Licht ist in die Welt gekommen, und die Menschen liebten die Finsternis mehr als das Licht; denn ihre Werke waren böse.
-3	20	Denn jeder, der Übles verübt, hasst das Licht und kommt nicht zum Licht, damit seine Werke nicht überführt werden;
+3	20	Denn jeder, der Übles verübt, hasst das Licht und kommt nicht zum Licht, damit seine Werke nicht aufgedeckt werden;
 3	21	wer aber die Wahrheit tut, kommt zum Licht, damit offenbar wird, dass seine Werke in Gott gewirkt sind.»
 3	22	Danach kamen Jesus und seine Jünger in das Land Judäa. Dort hielt er sich mit ihnen auf und taufte.
-3	23	Aber auch Johannes taufte, in Änon nahe bei Salim, weil es dort viel Wasser gab; und die Leute kamen und liessen sich taufen.
+3	23	Aber auch Johannes taufte in Änon nahe bei Salim, denn dort gab es viel Wasser; und die Leute kamen und liessen sich taufen.
 3	24	Johannes war nämlich noch nicht ins Gefängnis geworfen worden.
-3	25	Da entstand vonseiten der Jünger des Johannes eine Streitfrage mit einem Juden über die Reinigung.
-3	26	Sie kamen zu Johannes und sagten zu ihm: «Rabbi, der jenseits des Jordan bei dir war und für den du Zeugnis abgelegt hast — sieh, der tauft, und alle laufen ihm zu.»
-3	27	Johannes antwortete: «Ein Mensch kann nicht das Geringste empfangen, wenn es ihm nicht aus dem Himmel gegeben ist.
-3	28	Ihr selbst bezeugt mir, dass ich gesagt habe: ‹Ich bin nicht der Christus›, sondern: ‹Ich bin vor jenem her gesandt.›
-3	29	Wer die Braut hat, ist der Bräutigam; der Freund des Bräutigams aber, der da steht und ihn hört, freut sich voll Freude über die Stimme des Bräutigams. Diese meine Freude ist nun erfüllt.
+3	25	Da begannen die Jünger des Johannes mit einem Juden ein Streitgespräch über die Reinigung.
+3	26	Sie kamen zu Johannes und sagten: «Rabbi, der jenseits des Jordan bei dir war und für den du Zeugnis abgelegt hast — sieh, der tauft, und alle laufen ihm zu.»
+3	27	Johannes antwortete: «Ein Mensch kann nicht das Geringste empfangen, wenn es ihm nicht vom Himmel gegeben ist.
+3	28	Ihr selbst seid meine Zeugen, dass ich gesagt habe: ‹Ich bin nicht der Christus›, sondern: ‹Ich bin vor jenem her gesandt.›
+3	29	Wer die Braut hat, ist der Bräutigam; der Freund des Bräutigams aber, der dabeisteht und ihn hört, ist voller Freude über die Stimme des Bräutigams. So ist nun meine Freude erfüllt.
 3	30	Jener muss wachsen, ich aber geringer werden.
-3	31	Der von oben kommt, steht über allen. Wer aus der Erde ist, ist aus der Erde und redet aus der Erde. Der aus dem Himmel kommt, steht über allen.
-3	32	Was er gesehen und gehört hat, das bezeugt er; doch niemand nimmt sein Zeugnis an.
-3	33	Wer sein Zeugnis angenommen hat, hat besiegelt, dass Gott wahrhaftig ist.
-3	34	Denn der, den Gott gesandt hat, redet die Worte Gottes; denn er gibt den Geist ohne Mass.
+3	31	Der von oben kommt, steht über allen. Wer von der Erde ist, ist von der Erde und redet von der Erde her. Der vom Himmel kommt, steht über allen.
+3	32	Was er gesehen und gehört hat, das bezeugt er; doch sein Zeugnis nimmt niemand an.
+3	33	Wer sein Zeugnis angenommen hat, hat mit eigenem Siegel bestätigt, dass Gott wahrhaftig ist.
+3	34	Denn der, den Gott gesandt hat, redet die Worte Gottes; er gibt ja den Geist ohne Mass.
 3	35	Der Vater liebt den Sohn und hat alles in seine Hand gegeben.
 3	36	Wer an den Sohn glaubt, hat ewiges Leben; wer sich aber dem Sohn verweigert, wird das Leben nicht sehen, sondern der Zorn Gottes bleibt auf ihm.»
 4	1	Als Jesus nun erfuhr, die Pharisäer hätten gehört, dass er mehr Jünger gewinne und taufe als Johannes —
