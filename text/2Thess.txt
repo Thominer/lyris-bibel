@@ -1,47 +1,47 @@
-1	1	Paulus und Silvanus und Timotheus an die Gemeinde der Thessalonicher in Gott, unserem Vater, und dem Herrn Jesus Christus:
+1	1	Paulus, Silvanus und Timotheus an die Gemeinde der Thessalonicher in Gott, unserem Vater, und dem Herrn Jesus Christus:
 1	2	Gnade euch und Friede von Gott, dem Vater, und dem Herrn Jesus Christus.
-1	3	Wir haben Gott allezeit für euch zu danken, Brüder und Schwestern, wie es würdig ist, weil euer Glaube ausserordentlich wächst und die Liebe eines jeden einzelnen von euch allen zueinander sich mehrt,
-1	4	sodass wir selbst uns an euch rühmen in den Gemeinden Gottes über euer Ausharren und euren Glauben in allen euren Verfolgungen und den Bedrängnissen, die ihr ertragt —
-1	5	ein Erweis des gerechten Gerichts Gottes, damit ihr des Königreichs Gottes gewürdigt werdet, für das ihr auch leidet;
-1	6	wenn es denn gerecht ist bei Gott, denen, die euch bedrängen, Bedrängnis zu vergelten
-1	7	und euch, den Bedrängten, Erleichterung mit uns, bei der Offenbarung des Herrn Jesus vom Himmel her mit den Engeln seiner Kraft,
-1	8	in einer Feuerflamme, wenn er Rache übt an denen, die Gott nicht kennen, und an denen, die dem Evangelium unseres Herrn Jesus nicht gehorchen.
-1	9	Diese werden Ahndung zahlen: ewige Vernichtung, fort vom Angesicht des Herrn und fort von der Herrlichkeit seiner Stärke,
-1	10	wenn er kommt, um verherrlicht zu werden in seinen Heiligen und bestaunt zu werden in allen, die zum Glauben gekommen sind — weil unserem Zeugnis an euch geglaubt wurde —, an jenem Tag.
-1	11	Dazu beten wir auch allezeit für euch, dass unser Gott euch der Berufung für würdig halte und jedes Wohlgefallen am Gutsein und das Werk des Glaubens in Kraft erfülle,
-1	12	damit der Name unseres Herrn Jesus in euch verherrlicht werde und ihr in ihm, nach der Gnade unseres Gottes und des Herrn Jesus Christus.
-2	1	Wir bitten euch aber, Brüder und Schwestern, was die Ankunft unseres Herrn Jesus Christus betrifft und dass wir zu ihm hin versammelt werden:
-2	2	dass ihr nicht schnell ins Wanken kommt, fort von eurem Sinn, und euch nicht ängstigt, weder durch einen Geist noch durch ein Wort noch durch einen Brief, als wäre es durch uns, als sei der Tag des Herrn eingetreten.
-2	3	Niemand möge euch auf irgendeine Weise betrügen. Denn er kommt nicht, wenn nicht zuerst der Abfall kommt und der Mensch der Gesetzlosigkeit offenbart wird, der dem Untergang gehört,
-2	4	der Widersacher, der sich überhebt über alles, was Gott genannt wird oder was man verehrt, sodass er sich in den Tempel Gottes setzt und sich selbst beglaubigt, dass er Gott ist.
-2	5	Denkt ihr nicht daran, dass ich euch dies sagte, als ich noch bei euch war?
-2	6	Und jetzt wisst ihr, was zurückhält, damit er zu seiner Zeit offenbart werde.
-2	7	Denn das Geheimnis der Gesetzlosigkeit ist schon wirksam; nur ist der da, der jetzt zurückhält, bis er aus der Mitte weg ist.
-2	8	Und dann wird der Gesetzlose offenbart werden, den der Herr Jesus mit dem Geist seines Mundes umbringen und durch das Hervorleuchten seiner Ankunft unwirksam machen wird,
-2	9	dessen Ankunft ist nach der Wirksamkeit des Satans, mit aller Kraft und Zeichen und Wundern der Lüge
-2	10	und mit allem Betrug des Unrechts für die, die umkommen, dafür dass sie die Liebe zur Wahrheit nicht aufgenommen haben, damit sie gerettet würden.
-2	11	Und darum schickt ihnen Gott eine Wirksamkeit des Irrtums, damit sie der Lüge glauben,
-2	12	damit alle gerichtet werden, die der Wahrheit nicht geglaubt, sondern am Unrecht Wohlgefallen gehabt haben.
-2	13	Wir aber haben Gott allezeit für euch zu danken, ihr vom Herrn geliebten Brüder und Schwestern, weil Gott euch als Erstling gewählt hat zur Rettung, in der Heiligung durch den Geist und im Glauben an die Wahrheit.
-2	14	Dazu hat er euch gerufen durch unser Evangelium, damit die Herrlichkeit unseres Herrn Jesus Christus euer Eigentum wird.
-2	15	Also nun, Brüder und Schwestern: Steht und haltet die Überlieferungen fest, die ihr gelehrt worden seid, sei es durch ein Wort, sei es durch einen Brief von uns.
-2	16	Er selbst aber, unser Herr Jesus Christus, und Gott, unser Vater, der uns geliebt und ewigen Trost und gute Hoffnung gegeben hat in Gnade,
+1	3	Wir müssen Gott allezeit für euch danken, Brüder und Schwestern, wie es recht ist; denn euer Glaube wächst über alles Mass, und die Liebe, die jeder Einzelne von euch allen zum anderen hat, wird immer reicher.
+1	4	So rühmen wir selbst uns euer in den Gemeinden Gottes: eures Ausharrens und eures Glaubens in allen Verfolgungen und Bedrängnissen, die ihr ertragt.
+1	5	Darin zeigt sich das gerechte Gericht Gottes: Ihr sollt des Königreichs Gottes für würdig befunden werden, um dessentwillen ihr auch leidet.
+1	6	Gerecht ist es ja bei Gott, denen, die euch bedrängen, mit Bedrängnis zu vergelten
+1	7	und euch, den Bedrängten, mit Ruhe, zusammen mit uns, wenn der Herr Jesus sich offenbart, vom Himmel her mit seinen mächtigen Engeln
+1	8	in Feuerflammen. Dann übt er Rache an denen, die Gott nicht kennen, und an denen, die dem Evangelium unseres Herrn Jesus nicht gehorchen.
+1	9	Sie werden dafür bezahlen mit ewigem Verderben, fern vom Angesicht des Herrn und fern von der Herrlichkeit seiner Stärke,
+1	10	an jenem Tag, wenn er kommt, um in seinen Heiligen verherrlicht und in allen, die zum Glauben gekommen sind, bestaunt zu werden — denn ihr habt unserem Zeugnis geglaubt.
+1	11	Darum beten wir auch allezeit für euch, dass unser Gott euch der Berufung für würdig halte und mit Kraft alles Wohlgefallen am Guten und das Werk des Glaubens erfülle,
+1	12	damit der Name unseres Herrn Jesus in euch verherrlicht wird und ihr in ihm, nach der Gnade unseres Gottes und des Herrn Jesus Christus.
+2	1	Was die Ankunft unseres Herrn Jesus Christus betrifft und dass wir um ihn versammelt werden, bitten wir euch, Brüder und Schwestern:
+2	2	Lasst euch nicht so schnell in eurem Denken ins Wanken bringen oder erschrecken, weder durch einen Geist noch durch ein Wort noch durch einen Brief, als käme es von uns, als sei der Tag des Herrn schon angebrochen.
+2	3	Niemand täusche euch, auf welche Weise auch immer! Denn jener Tag kommt erst, wenn der Abfall gekommen und der Mensch der Gesetzlosigkeit offenbart ist, der Sohn des Verderbens,
+2	4	der Widersacher, der sich über alles erhebt, was Gott genannt oder verehrt wird, sodass er sich in den Tempel Gottes setzt und sich selbst als Gott zur Schau stellt.
+2	5	Erinnert ihr euch nicht? Als ich noch bei euch war, habe ich euch doch davon gesprochen.
+2	6	Und jetzt wisst ihr ja, was ihn zurückhält, damit er zu seiner Zeit offenbart wird.
+2	7	Denn das Geheimnis der Gesetzlosigkeit ist schon am Werk; nur ist der, der jetzt zurückhält, noch da, bis er aus dem Weg ist.
+2	8	Dann wird der Gesetzlose offenbart werden, den der Herr Jesus mit dem Geist seines Mundes töten und durch das Aufleuchten seiner Ankunft zunichtemachen wird.
+2	9	Die Ankunft des Gesetzlosen geschieht in der Wirkmacht des Satans, mit aller Kraft und mit Zeichen und Wundern der Lüge
+2	10	und mit allem Trug des Unrechts bei denen, die zugrunde gehen, weil sie die Liebe zur Wahrheit, die sie retten sollte, nicht angenommen haben.
+2	11	Darum schickt ihnen Gott eine Wirkmacht des Irrtums, damit sie der Lüge glauben,
+2	12	damit alle gerichtet werden, die der Wahrheit nicht glaubten, sondern am Unrecht Gefallen fanden.
+2	13	Wir aber müssen Gott allezeit für euch danken, Brüder und Schwestern, vom Herrn geliebt; denn Gott hat euch als Erstlingsgabe zur Rettung erwählt, indem der Geist euch heiligt und ihr der Wahrheit glaubt.
+2	14	Dazu hat er euch durch unser Evangelium berufen, damit ihr die Herrlichkeit unseres Herrn Jesus Christus erlangt.
+2	15	Also, Brüder und Schwestern: Bleibt standhaft und haltet die Überlieferungen fest, die ihr gelernt habt, ob durch ein Wort, ob durch einen Brief von uns.
+2	16	Er selbst aber, unser Herr Jesus Christus, und Gott, unser Vater, der uns geliebt und uns aus Gnade ewigen Trost und gute Hoffnung geschenkt hat,
 2	17	mögen eure Herzen trösten und festmachen in jedem guten Werk und Wort.
-3	1	Im Übrigen betet, Brüder und Schwestern, für uns, damit das Wort des Herrn laufe und verherrlicht werde wie auch bei euch
-3	2	und damit wir befreit werden von den ungehörigen und bösen Menschen; denn nicht alle haben den Glauben.
-3	3	Treu aber ist der Herr, der wird euch festmachen und vor dem Bösen behüten.
-3	4	Wir vertrauen aber im Herrn auf euch, dass ihr, was wir anweisen, auch tut und tun werdet.
-3	5	Der Herr aber möge eure Herzen lenken in die Liebe Gottes und in das Ausharren Christi.
-3	6	Wir weisen euch aber an, Brüder und Schwestern, im Namen unseres Herrn Jesus Christus, dass ihr jeden Bruder meidet, der ordnungslos geht und nicht nach der Überlieferung, die sie von uns empfangen haben.
-3	7	Denn ihr selbst wisst, wie man uns nachahmen muss: Wir sind unter euch nicht ordnungslos gewesen
-3	8	und haben bei niemandem umsonst Brot gegessen, sondern in Mühe und Mühsal haben wir Nacht und Tag gearbeitet, um keinen von euch zu belasten;
-3	9	nicht dass wir keine Vollmacht hätten, sondern damit wir uns selbst euch als Vorbild gäben, damit ihr uns nachahmt.
-3	10	Denn auch als wir bei euch waren, wiesen wir euch dies an: Wenn jemand nicht arbeiten will, möge er auch nicht essen.
-3	11	Denn wir hören, dass einige unter euch ordnungslos gehen, die nichts arbeiten, sondern Vorwitziges treiben.
-3	12	Solche aber weisen wir an und bitten sie im Herrn Jesus Christus, dass sie still arbeiten und ihr eigenes Brot essen.
+3	1	Zum Schluss, Brüder und Schwestern: Betet für uns, dass das Wort des Herrn läuft und verherrlicht wird, so wie bei euch,
+3	2	und dass wir den ruchlosen und bösen Menschen entrissen werden; denn nicht alle haben den Glauben.
+3	3	Treu aber ist der Herr: Er wird euch festmachen und vor dem Bösen behüten.
+3	4	Im Herrn vertrauen wir auf euch: Was wir gebieten, das tut ihr und werdet es auch tun.
+3	5	Der Herr aber lenke eure Herzen hin zur Liebe Gottes und zum Ausharren Christi.
+3	6	Wir gebieten euch aber, Brüder und Schwestern, im Namen unseres Herrn Jesus Christus: Meidet jeden Bruder, der aus der Ordnung fällt und nicht nach der Überlieferung lebt, die sie von uns empfangen haben.
+3	7	Ihr wisst ja selbst, wie ihr uns nachahmen sollt: Wir sind bei euch nicht aus der Ordnung gefallen
+3	8	und haben bei niemandem Brot gegessen, ohne dafür zu bezahlen, sondern in Mühe und Mühsal Nacht und Tag gearbeitet, um keinem von euch zur Last zu fallen.
+3	9	Nicht, dass wir keine Vollmacht dazu hätten; wir wollten euch vielmehr an uns selbst ein Vorbild geben, damit ihr uns nachahmt.
+3	10	Denn schon als wir bei euch waren, geboten wir euch dies: Wer nicht arbeiten will, soll auch nicht essen.
+3	11	Wir hören nämlich, dass einige unter euch aus der Ordnung fallen: Sie arbeiten nichts, sondern machen sich überall zu schaffen.
+3	12	Solchen gebieten wir und bitten sie im Herrn Jesus Christus: Sie sollen in Ruhe arbeiten und ihr eigenes Brot essen.
 3	13	Ihr aber, Brüder und Schwestern, werdet nicht müde, das Gute zu tun.
-3	14	Wenn aber jemand unserem Wort durch den Brief nicht gehorcht, den kennzeichnet: Lasst euch nicht mit ihm ein, damit er beschämt wird;
-3	15	und haltet ihn nicht für einen Feind, sondern ermahnt ihn als Bruder.
-3	16	Er selbst aber, der Herr des Friedens, möge euch die ganze Zeit auf jede Weise den Frieden geben. Der Herr sei mit euch allen.
-3	17	Der Gruss mit meiner eigenen Hand, von Paulus; das ist ein Zeichen in jedem Brief; so schreibe ich.
+3	14	Wenn aber jemand unserem Wort in diesem Brief nicht gehorcht, so kennzeichnet ihn: Lasst euch nicht mit ihm ein, damit er beschämt wird.
+3	15	Doch haltet ihn nicht für einen Feind, sondern ermahnt ihn als Bruder.
+3	16	Er selbst aber, der Herr des Friedens, gebe euch den Frieden, allezeit und auf jede Weise. Der Herr sei mit euch allen.
+3	17	Den Gruss schreibe ich, Paulus, mit eigener Hand. Das ist das Zeichen in jedem Brief: So schreibe ich.
 3	18	Die Gnade unseres Herrn Jesus Christus sei mit euch allen.
