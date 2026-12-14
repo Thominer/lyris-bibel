@@ -52,7 +52,7 @@
 2	26	Darum freute sich mein Herz, und meine Zunge jauchzte; auch mein Fleisch wird wohnen in Hoffnung.
 2	27	Denn du wirst meine Seele nicht dem Totenreich überlassen, wirst deinen Getreuen die Verwesung nicht sehen lassen.
 2	28	Du hast mir Wege des Lebens gezeigt; mit Freude wirst du mich erfüllen bei deinem Angesicht.›
-2	29	Ihr Männer, Brüder, ich darf frei heraus zu euch über den Stammvater David reden: Er ist gestorben und begraben worden, und sein Grab ist bei uns bis auf den heutigen Tag.
+2	29	Ihr Männer, Brüder, ich darf frei heraus zu euch über den Stammvater David reden: Er ist gestorben und begraben worden, und sein Grab ist bei uns bis zum heutigen Tag.
 2	30	Er war nun ein Prophet und wusste, dass Gott ihm mit einem Eid geschworen hatte, einen von der Frucht seiner Lenden auf seinen Thron zu setzen.
 2	31	So sah er voraus und sprach von der Auferstehung des Christus: Er wurde nicht dem Totenreich überlassen, und sein Fleisch sah die Verwesung nicht.
 2	32	Diesen Jesus hat Gott auferstehen lassen; dessen sind wir alle Zeugen.
@@ -206,7 +206,7 @@
 7	13	Beim zweiten Mal gab sich Josef seinen Brüdern zu erkennen, und der Pharao erfuhr von Josefs Herkunft.
 7	14	Josef sandte nach seinem Vater Jakob und liess ihn mit der ganzen Verwandtschaft kommen, fünfundsiebzig Seelen.
 7	15	So zog Jakob nach Ägypten hinab. Dort starben er und unsere Väter;
-7	16	man brachte sie nach Sichem und legte sie in das Grab, das Abraham den Kindern Hamors in Sichem für Silbergeld abgekauft hatte.
+7	16	man brachte sie nach Sichem und legte sie in das Grab, das Abraham den Söhnen Hamors in Sichem für Silbergeld abgekauft hatte.
 7	17	Als nun die Zeit der Verheissung nahte, die Gott dem Abraham zugesagt hatte, wuchs das Volk in Ägypten und mehrte sich,
 7	18	bis ein anderer König über Ägypten an die Macht kam, der Josef nicht kannte.
 7	19	Er ging mit List gegen unser Volk vor und misshandelte die Väter: Er liess sie ihre Neugeborenen aussetzen, damit sie nicht am Leben blieben.

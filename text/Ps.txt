@@ -68,7 +68,7 @@
 7	8	Die Gemeinschaft der Völker umringe dich, über ihr kehre zurück in die Höhe!
 7	9	Der HERR spricht den Völkern das Urteil. Schaffe mir Recht, HERR, nach meiner Gerechtigkeit, nach der Lauterkeit, die mir eigen ist.
 7	10	Ein Ende finde die Bosheit der Frevler, den Gerechten aber lass feststehen; Herz und Nieren prüft der gerechte Gott.
-7	11	Meinen Schild trägt Gott, er rettet, die redlichen Herzens sind.
+7	11	Meinen Schild trägt Gott, er rettet, die aufrichtigen Herzens sind.
 7	12	Gott ist ein gerechter Richter, ein Gott, der Tag für Tag zürnt.
 7	13	Kehrt einer nicht um, so wetzt er sein Schwert, seinen Bogen hat er gespannt und angelegt;
 7	14	für ihn hat er Waffen des Todes gerüstet, aus seinen Pfeilen arbeitet er Brandpfeile.
@@ -126,12 +126,12 @@
 10	17	Das Begehren der Elenden hast du erhört, HERR; du festigst ihr Herz, leihst ihnen dein Ohr,
 10	18	um der Waise und dem Niedergetretenen Recht zu schaffen, damit der Mensch von der Erde nicht länger Schrecken verbreite.
 11	1	Dem Chormeister. Von David. Beim HERRN berge ich mich. Wie könnt ihr zu meiner Seele sagen: «Flieh, Vogel, auf euren Berg!
-11	2	Schon spannen die Frevler den Bogen, legen ihren Pfeil auf die Sehne, um im Dunkel auf die zu schiessen, die redlichen Herzens sind.
+11	2	Schon spannen die Frevler den Bogen, legen ihren Pfeil auf die Sehne, um im Dunkel auf die zu schiessen, die aufrichtigen Herzens sind.
 11	3	Werden die Grundfesten eingerissen, was hat der Gerechte dann noch ausgerichtet?»
 11	4	Der HERR ist in seinem heiligen Tempel, der HERR — im Himmel ist sein Thron; seine Augen schauen, seine Lider prüfen die Menschen.
 11	5	Der HERR prüft den Gerechten; den Frevler aber und wer Gewalt liebt, den hasst er aus tiefster Seele.
 11	6	Auf die Frevler lässt er Schlingen regnen; Feuer und Schwefel und Glutwind sind der Becher, der ihnen zugemessen ist.
-11	7	Denn gerecht ist der HERR, er liebt gerechte Taten; die Redlichen werden sein Angesicht schauen.
+11	7	Denn gerecht ist der HERR, er liebt gerechte Taten; die Aufrichtigen werden sein Angesicht schauen.
 12	1	Dem Chormeister. Auf der Achten. Ein Psalm. Von David.
 12	2	Rette, HERR! Der Getreue ist dahin, die Verlässlichen sind ausgestorben unter den Menschen.
 12	3	Trug redet jeder mit seinem Nächsten, mit glatten Lippen, mit zweierlei Herz reden sie.
@@ -155,7 +155,7 @@
 14	6	Den Plan des Elenden wollt ihr zuschanden machen, doch der HERR ist seine Zuflucht.
 14	7	Käme doch aus Zion die Rettung Israels! Wenn der HERR das Geschick seines Volkes wendet, dann jauchze Jakob, freue sich Israel!
 15	1	Ein Psalm. Von David. HERR, wer darf in deinem Zelt zu Gast sein, wer auf deinem heiligen Berg wohnen?
-15	2	Wer rechtschaffen seinen Weg geht und Gerechtigkeit übt, wer Wahrheit spricht aus seinem Herzen,
+15	2	Wer untadelig seinen Weg geht und Gerechtigkeit übt, wer Wahrheit spricht aus seinem Herzen,
 15	3	wer mit seiner Zunge nicht umhergeht, dem Nächsten nichts Böses antut, dem, der ihm nahesteht, keine Schmach anhängt;
 15	4	verächtlich ist in seinen Augen der Verworfene, doch die den HERRN fürchten, ehrt er; er schwört, sich Böses zu tun, und bricht den Schwur nicht;
 15	5	sein Geld gibt er nicht auf Zins, nimmt keine Bestechung gegen den Unschuldigen. Wer so handelt, wird niemals wanken.
@@ -208,16 +208,16 @@
 18	21	Der HERR lohnte mir nach meiner Gerechtigkeit, nach der Reinheit meiner Hände vergalt er mir.
 18	22	Ich hielt mich ja an die Wege des HERRN, frevelnd fiel ich nicht ab von meinem Gott.
 18	23	Alle seine Rechtsentscheide habe ich vor Augen, seine Satzungen schiebe ich nicht beiseite.
-18	24	Rechtschaffen war ich vor ihm, ich hütete mich vor meiner Schuld.
+18	24	Untadelig war ich vor ihm, ich hütete mich vor meiner Schuld.
 18	25	So vergalt mir der HERR nach meiner Gerechtigkeit, nach der Reinheit meiner Hände vor seinen Augen.
-18	26	Dem Getreuen zeigst du dich getreu, dem rechtschaffenen Mann rechtschaffen,
+18	26	Dem Getreuen zeigst du dich getreu, dem untadeligen Mann untadelig,
 18	27	dem Reinen zeigst du dich rein, dem Verkehrten aber gewunden.
 18	28	Du rettest das gebeugte Volk, doch Augen, die sich erheben, erniedrigst du.
 18	29	Du lässt meine Lampe leuchten, der HERR, mein Gott, macht meine Finsternis hell.
 18	30	Mit dir stürme ich gegen eine Rotte an, mit meinem Gott springe ich über eine Mauer.
-18	31	Gott — rechtschaffen ist sein Weg, was der HERR spricht, ist geläutert; ein Schild ist er allen, die sich bei ihm bergen.
+18	31	Gott — untadelig ist sein Weg, was der HERR spricht, ist geläutert; ein Schild ist er allen, die sich bei ihm bergen.
 18	32	Wer ist Gott ausser dem HERRN, wer ein Fels, wenn nicht unser Gott?
-18	33	Gott ist es, der mich gürtet mit Heldenkraft, der meinen Weg rechtschaffen macht,
+18	33	Gott ist es, der mich gürtet mit Heldenkraft, der meinen Weg untadelig macht,
 18	34	der meine Füsse den Hirschkühen gleich macht, mich hinstellt auf meine Höhen,
 18	35	der meine Hände den Krieg lehrt, dass meine Arme den ehernen Bogen spannen.
 18	36	Den Schild deiner Rettung gabst du mir, deine Rechte hält mich, deine Zuwendung lässt mich wachsen.
@@ -243,7 +243,7 @@
 19	5	Ihre Linie reicht über die ganze Erde, ihre Worte bis ans Ende des Erdkreises. Der Sonne schlug er am Himmel ein Zelt auf,
 19	6	sie tritt hervor wie ein Bräutigam aus dem Brautgemach, voll Wonne läuft sie wie ein Held ihre Bahn.
 19	7	Am einen Ende des Himmels geht sie auf, ihr Umlauf führt bis ans andere, nichts bleibt verborgen vor ihrer Glut.
-19	8	Die Weisung des HERRN ist untadelig, sie holt die Seele heim; das Zeugnis des HERRN ist verlässlich, den Einfältigen macht es weise.
+19	8	Die Weisung des HERRN ist untadelig, sie holt die Seele heim; das Zeugnis des HERRN ist verlässlich, den Unerfahrenen macht es weise.
 19	9	Die Anordnungen des HERRN sind gerade, sie erfreuen das Herz; das Gebot des HERRN ist lauter, es lässt die Augen leuchten.
 19	10	Die Furcht des HERRN ist rein, sie hat ewig Bestand; die Rechtsentscheide des HERRN sind Wahrheit, gerecht sind sie allesamt.
 19	11	Begehrenswerter sind sie als Gold, als Feingold in Fülle, süsser als Honig, als Seim aus den Waben.
@@ -330,7 +330,7 @@
 25	5	Führe mich in deiner Wahrheit, lehre mich — du bist der Gott meiner Rettung; auf dich hoffe ich den ganzen Tag.
 25	6	Gedenke, HERR, deines Erbarmens und deiner Güte; sie sind von Urzeit her.
 25	7	Der Sünden meiner Jugend und meiner Verbrechen gedenke nicht; gedenke du meiner nach deiner Güte, um deiner Gütigkeit willen, HERR.
-25	8	Gut und redlich ist der HERR; darum weist er Sündern den Weg.
+25	8	Gut und aufrichtig ist der HERR; darum weist er Sündern den Weg.
 25	9	Die Elenden führt er nach dem Recht, die Elenden lehrt er seinen Weg.
 25	10	Alle Pfade des HERRN sind Güte und Treue denen, die seinen Bund und seine Zeugnisse bewahren.
 25	11	Um deines Namens willen, HERR, vergib meine Schuld — sie ist gross.
@@ -369,7 +369,7 @@
 27	10	Vater und Mutter haben mich verlassen, der HERR aber nimmt mich auf.
 27	11	Weise mir, HERR, deinen Weg, leite mich auf geradem Pfad um derer willen, die mir auflauern.
 27	12	Liefere mich nicht aus an die Gier meiner Bedränger, gegen mich sind falsche Zeugen aufgestanden und einer, der Gewalt schnaubt.
-27	13	Hätte ich nicht geglaubt, die Güte des HERRN zu schauen im Land der Lebenden —
+27	13	Hätte ich nicht geglaubt, die Gütigkeit des HERRN zu schauen im Land der Lebenden —
 27	14	Hoffe auf den HERRN! Sei stark, dein Herz fasse Mut, hoffe auf den HERRN!
 28	1	Von David. Zu dir, HERR, rufe ich; mein Fels, bleib mir nicht stumm! Schweigst du, von mir abgewandt, so werde ich denen gleich, die zur Grube fahren.
 28	2	Erhöre mein lautes Flehen, wenn ich zu dir um Hilfe schreie, wenn ich die Hände erhebe zum Innersten deines Heiligtums.
@@ -423,7 +423,7 @@
 31	17	Lass dein Angesicht leuchten über deinem Knecht, rette mich in deiner Güte!
 31	18	HERR, ich rufe dich an: lass mich nicht zuschanden werden! Zuschanden werden sollen die Frevler, stumm hinab ins Totenreich!
 31	19	Verstummen sollen die Lügenlippen, die Vermessenes reden gegen den Gerechten, voll Hochmut und Verachtung.
-31	20	Wie gross ist deine Güte, die du aufgespart hast für die, die dich fürchten, bereitet für die, die sich bei dir bergen, vor aller Augen!
+31	20	Wie gross ist deine Gütigkeit, die du aufgespart hast für die, die dich fürchten, bereitet für die, die sich bei dir bergen, vor aller Augen!
 31	21	Du verbirgst sie im Schutz deines Angesichts vor den Ränken der Menschen; du birgst sie in einer Hütte vor dem Gezänk der Zungen.
 31	22	Gepriesen sei der HERR! Wunderbar hat er mir seine Güte erwiesen in einer belagerten Stadt.
 31	23	Ich aber sagte in meiner Hast: «Abgeschnitten bin ich von deinem Blick!» Doch du hast mein Flehen erhört, als ich zu dir um Hilfe schrie.
@@ -439,8 +439,8 @@
 32	8	Ich will dich Einsicht lehren und dir den Weg weisen, den du gehen sollst; ich will dich beraten, mein Auge auf dir.
 32	9	Seid nicht wie Ross und Maultier ohne Verstand: mit Zaum und Zügel, seinem Schmuck, muss man es bändigen, es kommt dir nicht nahe.
 32	10	Viele Schmerzen hat der Frevler; wer aber auf den HERRN vertraut, den umgibt Güte.
-32	11	Freut euch am HERRN, jauchzt, ihr Gerechten, jubelt, alle, die redlichen Herzens sind!
-33	1	Jubelt über den HERRN, ihr Gerechten, den Redlichen steht das Lob schön an.
+32	11	Freut euch am HERRN, jauchzt, ihr Gerechten, jubelt, alle, die aufrichtigen Herzens sind!
+33	1	Jubelt über den HERRN, ihr Gerechten, den Aufrichtigen steht das Lob schön an.
 33	2	Dankt dem HERRN mit der Leier, lobsingt ihm auf zehnsaitiger Harfe!
 33	3	Singt ihm ein neues Lied, spielt kunstvoll unter Jubelschall!
 33	4	Gerade ist das Wort des HERRN, verlässlich all sein Werk.
@@ -523,7 +523,7 @@
 36	8	Wie kostbar, Gott, ist deine Güte! Die Menschen bergen sich im Schatten deiner Flügel.
 36	9	Sie laben sich am reichen Mahl deines Hauses, aus dem Bach deiner Wonnen tränkst du sie.
 36	10	Bei dir ist die Quelle des Lebens, in deinem Licht sehen wir Licht.
-36	11	Lass deine Güte reichen zu denen, die dich kennen, deine Gerechtigkeit zu denen, die redlichen Herzens sind.
+36	11	Lass deine Güte reichen zu denen, die dich kennen, deine Gerechtigkeit zu denen, die aufrichtigen Herzens sind.
 36	12	Kein hochmütiger Fuss komme über mich, keine Hand der Frevler treibe mich fort!
 36	13	Dort sind sie gestürzt, die Unheil stiften, zu Boden gestossen, und sie können sich nicht erheben.
 37	1	Von David. Entbrenne nicht über die Übeltäter, beneide nicht, die Unrecht üben!
@@ -543,7 +543,7 @@
 37	15	Ihr Schwert fährt ins eigene Herz, ihre Bogen zerbrechen.
 37	16	Besser das Wenige, das der Gerechte hat, als der Überfluss vieler Frevler.
 37	17	Die Arme der Frevler zerbrechen, die Gerechten aber stützt der HERR.
-37	18	Die Tage der Rechtschaffenen kennt der HERR, für immer bleibt ihr Erbe.
+37	18	Die Tage der Untadeligen kennt der HERR, für immer bleibt ihr Erbe.
 37	19	In der Zeit des Unglücks werden sie nicht zuschanden, in Hungertagen werden sie satt.
 37	20	Die Frevler aber kommen um; die Feinde des HERRN sind wie die Pracht der Wiesen: sie schwinden, im Rauch schwinden sie.
 37	21	Der Frevler borgt und zahlt nicht zurück, der Gerechte ist mildtätig und gibt.
@@ -562,7 +562,7 @@
 37	34	Hoffe auf den HERRN und halte dich an seinen Weg, so wird er dich erhöhen, das Land zu erben; du wirst sehen, wie die Frevler abgehauen werden.
 37	35	Ich sah einen Frevler, einen Gewaltherrn, der machte sich breit wie ein üppiger Baum auf heimischem Boden.
 37	36	Doch er verging, und sieh: er war nicht da; ich suchte ihn — er war nicht zu finden.
-37	37	Achte auf den Rechtschaffenen, sieh auf den Redlichen: Der Mensch des Friedens hat Zukunft.
+37	37	Achte auf den Rechtschaffenen, sieh auf den Aufrichtigen: Der Mensch des Friedens hat Zukunft.
 37	38	Die Verbrecher aber werden allesamt vernichtet, die Zukunft der Frevler wird abgehauen.
 37	39	Die Rettung der Gerechten kommt vom HERRN, er ist ihr Bollwerk in der Zeit der Bedrängnis.
 37	40	Der HERR hilft ihnen und lässt sie entrinnen, lässt sie den Frevlern entrinnen und rettet sie, denn sie bergen sich bei ihm.
@@ -601,7 +601,7 @@
 39	10	Verstummt bin ich, ich öffne meinen Mund nicht; du selbst hast es getan.
 39	11	Wende deine Plage von mir ab! Unter dem Angriff deiner Hand vergehe ich.
 39	12	Mit Zurechtweisungen züchtigst du den Menschen für seine Schuld, wie die Motte lässt du zerfallen, was ihm kostbar ist; nur Hauch ist jeder Mensch. Sela
-39	13	Erhöre mein Gebet, HERR, vernimm meinen Hilfeschrei, schweige nicht zu meinen Tränen! Denn ein Fremder bin ich bei dir, ein Beisasse wie alle meine Väter.
+39	13	Erhöre mein Gebet, HERR, vernimm meinen Hilfeschrei, schweige nicht zu meinen Tränen! Denn ein Fremdling bin ich bei dir, ein Beisasse wie alle meine Väter.
 39	14	Blick weg von mir, dass ich aufatme, ehe ich gehe und nicht mehr bin.
 40	1	Dem Chormeister. Von David. Ein Psalm.
 40	2	Gehofft habe ich auf den HERRN; er neigte sich mir zu und erhörte meinen Hilfeschrei.
@@ -748,7 +748,7 @@
 49	12	Im Innern meinen sie, ihre Häuser stünden für immer, ihre Wohnungen von Geschlecht zu Geschlecht; ihre Namen riefen sie über Ländereien aus.
 49	13	Doch der Mensch in seiner Würde bleibt nicht über Nacht, er wird dem Vieh gleich, das verendet.
 49	14	Das ist ihr Weg, ihr eigen ist die Narrheit, die nach ihnen kommen, finden Gefallen an ihren Reden. Sela
-49	15	Wie Schafe hat man sie ins Totenreich gesetzt, der Tod weidet sie, über sie herrschen am Morgen die Redlichen; ihr Gebilde — das Totenreich zehrt es auf, seiner Wohnstatt beraubt.
+49	15	Wie Schafe hat man sie ins Totenreich gesetzt, der Tod weidet sie, über sie herrschen am Morgen die Aufrichtigen; ihr Gebilde — das Totenreich zehrt es auf, seiner Wohnstatt beraubt.
 49	16	Doch Gott wird meine Seele loskaufen aus der Hand des Totenreichs, er wird mich nehmen. Sela
 49	17	Fürchte dich nicht, wenn ein Mann reich wird, wenn die Herrlichkeit seines Hauses wächst;
 49	18	stirbt er, so nimmt er nichts von allem mit, seine Herrlichkeit fährt ihm nicht nach hinab.
@@ -964,12 +964,12 @@
 64	8	Doch Gott schiesst einen Pfeil auf sie, plötzlich; schon sind sie verwundet.
 64	9	Zu Fall gebracht werden sie, ihre Zunge trifft sie selbst; alle, die sie sehen, schütteln den Kopf.
 64	10	Da fürchten sich alle Menschen, sie verkünden Gottes Wirken und begreifen sein Werk.
-64	11	Der Gerechte freut sich am HERRN und birgt sich bei ihm; frohlocken werden alle, die redlichen Herzens sind.
+64	11	Der Gerechte freut sich am HERRN und birgt sich bei ihm; frohlocken werden alle, die aufrichtigen Herzens sind.
 65	1	Dem Chormeister. Ein Psalm. Von David. Ein Lied.
 65	2	Dir ist Stille Lob, Gott, in Zion, dir löst man das Gelübde ein.
 65	3	Du erhörst das Gebet, zu dir kommt alles Fleisch.
 65	4	Die Schuldtaten sind stärker als ich — unsere Verbrechen, du schaffst Sühne für sie.
-65	5	Wohl dem, den du erwählst und in deine Nähe holst: er darf in deinen Höfen wohnen! Satt werden wollen wir an der Güte deines Hauses, deines heiligen Tempels.
+65	5	Wohl dem, den du erwählst und in deine Nähe holst: er darf in deinen Höfen wohnen! Satt werden wollen wir an den Gütern deines Hauses, deines heiligen Tempels.
 65	6	Mit furchtgebietenden Taten antwortest du uns in Gerechtigkeit, Gott, unser Retter, du Zuversicht aller Enden der Erde und des fernen Meeres,
 65	7	der mit seiner Kraft die Berge gründet, mit Macht umgürtet,
 65	8	der das Tosen der Meere stillt, das Tosen ihrer Wogen, das Toben der Völker.
@@ -1386,7 +1386,7 @@
 84	9	HERR, Gott der Heerscharen, hör mein Gebet, Gott Jakobs, vernimm es! Sela
 84	10	Unseren Schild, Gott, sieh an, blick auf das Angesicht deines Gesalbten!
 84	11	Besser ein Tag in deinen Höfen als tausend! Lieber steh ich an der Schwelle im Haus meines Gottes, als in den Zelten des Frevels zu hausen.
-84	12	Der HERR Gott ist Sonne und Schild, Gnade und Herrlichkeit schenkt der HERR; kein Gutes versagt er denen, die rechtschaffen gehen.
+84	12	Der HERR Gott ist Sonne und Schild, Gnade und Herrlichkeit schenkt der HERR; kein Gutes versagt er denen, die untadelig gehen.
 84	13	HERR der Heerscharen, wohl dem Menschen, der auf dich vertraut!
 85	1	Dem Chormeister. Von den Söhnen Korachs. Ein Psalm.
 85	2	Wohlgefallen hattest du, HERR, an deinem Land, das Geschick Jakobs hast du gewendet.
@@ -1546,7 +1546,7 @@
 92	13	Der Gerechte blüht wie die Palme, wächst empor wie eine Zeder auf dem Libanon.
 92	14	Eingepflanzt im Haus des HERRN, blühen sie auf in den Höfen unseres Gottes.
 92	15	Noch im grauen Haar tragen sie Frucht, voller Saft und grün bleiben sie,
-92	16	zu verkünden: Redlich ist der HERR, mein Fels, an ihm ist kein Unrecht.
+92	16	zu verkünden: Aufrichtig ist der HERR, mein Fels, an ihm ist kein Unrecht.
 93	1	Der HERR ist König geworden, in Hoheit hat er sich gekleidet; gekleidet hat sich der HERR, mit Stärke sich gegürtet. Ja, fest steht der Erdkreis, er wankt nicht.
 93	2	Fest steht dein Thron von alters her, seit Urzeit bist du.
 93	3	Erhoben haben die Ströme, HERR, erhoben haben die Ströme ihre Stimme, es erheben die Ströme ihr Branden.
@@ -1566,7 +1566,7 @@
 94	12	Wohl dem Menschen, den du züchtigst, HERR, den du lehrst aus deiner Weisung,
 94	13	dem du Ruhe gibst vor bösen Tagen, bis dem Frevler die Grube gegraben ist.
 94	14	Der HERR gibt sein Volk nicht preis, sein Erbe verlässt er nicht.
-94	15	Zur Gerechtigkeit kehrt das Recht zurück, ihm folgen alle, die redlichen Herzens sind.
+94	15	Zur Gerechtigkeit kehrt das Recht zurück, ihm folgen alle, die aufrichtigen Herzens sind.
 94	16	Wer steht für mich auf gegen die Bösen? Wer stellt sich zu mir gegen die, die Unheil stiften?
 94	17	Hätte der HERR mir nicht geholfen, beinah wohnte meine Seele schon in der Stille.
 94	18	Sagte ich: «Mein Fuss wankt!», so stützte mich, HERR, deine Güte.
@@ -1609,7 +1609,7 @@
 97	8	Zion hörte es und freute sich, die Töchter Judas jauchzten über deine Rechtsentscheide, HERR.
 97	9	Du, HERR, bist der Höchste über die ganze Erde, hoch erhoben bist du über alle Götter.
 97	10	Die ihr den HERRN liebt, hasst das Böse! Er behütet das Leben seiner Getreuen, der Hand der Frevler entreisst er sie.
-97	11	Licht ist gesät für den Gerechten, Freude für die, die redlichen Herzens sind.
+97	11	Licht ist gesät für den Gerechten, Freude für die, die aufrichtigen Herzens sind.
 97	12	Freut euch am HERRN, ihr Gerechten, dankt seinem heiligen Namen!
 98	1	Ein Psalm. Singt dem HERRN ein neues Lied, denn er hat wunderbare Taten getan; seine Rechte schuf ihm Rettung, sein heiliger Arm.
 98	2	Der HERR hat seine Rettung kundgetan, vor den Augen der Völker seine Gerechtigkeit offenbart.
@@ -1635,11 +1635,11 @@
 100	4	Kommt in seine Tore mit Dank, in seine Höfe mit Lobgesang! Dankt ihm, preist seinen Namen!
 100	5	Denn gut ist der HERR, ewig währt seine Güte, bis in alle Geschlechter seine Verlässlichkeit.
 101	1	Von David. Ein Psalm. Güte und Recht will ich besingen, dir, HERR, will ich lobsingen.
-101	2	Einsichtig will ich handeln auf rechtschaffenem Weg — wann kommst du zu mir? Mit rechtschaffenem Herzen will ich wandeln in meinem Haus.
+101	2	Einsichtig will ich handeln auf untadeligem Weg — wann kommst du zu mir? Mit untadeligem Herzen will ich wandeln in meinem Haus.
 101	3	Ich stelle mir nicht vor Augen, was nichtswürdig ist; ich hasse das Treiben derer, die abirren, es soll nicht an mir kleben.
 101	4	Ein verkehrtes Herz weiche von mir; vom Bösen will ich nichts wissen.
 101	5	Wer heimlich seinen Nächsten verleumdet, den rotte ich aus; wer die Augen hoch trägt und sich aufbläht im Herzen, den ertrage ich nicht.
-101	6	Meine Augen schauen auf die Verlässlichen im Land, dass sie bei mir wohnen; wer auf rechtschaffenem Weg geht, der soll mir dienen.
+101	6	Meine Augen schauen auf die Verlässlichen im Land, dass sie bei mir wohnen; wer auf untadeligem Weg geht, der soll mir dienen.
 101	7	In meinem Haus soll nicht wohnen, wer Ränke schmiedet; wer Lügen redet, soll vor meinen Augen nicht bestehen.
 101	8	Morgen für Morgen rotte ich aus alle Frevler im Land, um alle, die Unheil stiften, aus der Stadt des HERRN zu tilgen.
 102	1	Ein Gebet. Von einem Elenden, wenn er verschmachtet und vor dem HERRN seine Klage ausschüttet.
@@ -1862,7 +1862,7 @@
 107	39	Dann schwanden sie dahin und duckten sich unter dem Druck von Unglück und Gram.
 107	40	Verachtung giesst er aus über Edle, lässt sie irren in wegloser Öde.
 107	41	Den Armen aber hebt er empor aus der Niedrigkeit, Sippen macht er wie eine Herde.
-107	42	Die Redlichen sehen es und freuen sich, alles Unrecht schliesst seinen Mund.
+107	42	Die Aufrichtigen sehen es und freuen sich, alles Unrecht schliesst seinen Mund.
 107	43	Wer weise ist, der merke sich dies; bedenken sollen sie die Güte des HERRN.
 108	1	Ein Lied. Ein Psalm. Von David.
 108	2	Fest ist mein Herz, Gott, singen will ich und spielen — auch meine Herrlichkeit!
@@ -1916,7 +1916,7 @@
 110	5	Der Herr ist zu deiner Rechten; am Tag seines Zorns zerschmettert er Könige.
 110	6	Er hält Gericht unter den Völkern — alles voller Leichen; er zerschmettert das Haupt über weitem Land.
 110	7	Er trinkt aus dem Bach am Weg; darum hebt er das Haupt.
-111	1	Halleluja! Danken will ich dem HERRN mit ganzem Herzen im Kreis der Redlichen, in der Gemeinschaft.
+111	1	Halleluja! Danken will ich dem HERRN mit ganzem Herzen im Kreis der Aufrichtigen, in der Gemeinschaft.
 111	2	Gross sind die Werke des HERRN, wer Gefallen an ihnen hat, forscht ihnen nach.
 111	3	Hoheit und Glanz ist sein Tun, seine Gerechtigkeit hat ewig Bestand.
 111	4	Seinen wunderbaren Taten schuf er ein Gedenken; gnädig und barmherzig ist der HERR.
@@ -1927,9 +1927,9 @@
 111	9	Erlösung sandte er seinem Volk, verordnete seinen Bund für immer; heilig und furchtgebietend ist sein Name.
 111	10	Der Anfang der Weisheit ist die Furcht des HERRN, gute Einsicht haben alle, die sie tun. Sein Lob hat ewig Bestand.
 112	1	Halleluja! Wohl dem Menschen, der den HERRN fürchtet, der an seinen Geboten all sein Gefallen hat.
-112	2	Helden im Land werden seine Nachkommen sein, gesegnet wird das Geschlecht der Redlichen.
+112	2	Helden im Land werden seine Nachkommen sein, gesegnet wird das Geschlecht der Aufrichtigen.
 112	3	Wohlstand und Reichtum sind in seinem Haus, seine Gerechtigkeit hat ewig Bestand.
-112	4	In der Finsternis erstrahlt den Redlichen ein Licht — gnädig und barmherzig und gerecht.
+112	4	In der Finsternis erstrahlt den Aufrichtigen ein Licht — gnädig und barmherzig und gerecht.
 112	5	Gut ist der Mensch, der mildtätig ist und leiht; er führt seine Sache nach dem Recht.
 112	6	Niemals wird er wanken, in ewigem Gedenken bleibt der Gerechte.
 112	7	Vor schlimmer Nachricht fürchtet er sich nicht; fest ist sein Herz, voll Vertrauen auf den HERRN.
@@ -1976,7 +1976,7 @@
 116	3	Die Wehen des Todes umfingen mich, die Engen des Totenreichs fanden mich; Not und Gram fand ich.
 116	4	Da rief ich den Namen des HERRN an: «Ach, HERR, bring meine Seele davon!»
 116	5	Gnädig ist der HERR und gerecht, unser Gott ist voll Erbarmen.
-116	6	Der HERR behütet die Einfältigen; ich war schwach, und er hat mich gerettet.
+116	6	Der HERR behütet die Unerfahrenen; ich war schwach, und er hat mich gerettet.
 116	7	Kehr heim, meine Seele, zu deiner Ruhe; der HERR hat dir Gutes getan.
 116	8	Du hast meine Seele dem Tod entrissen, mein Auge den Tränen, meinen Fuss dem Sturz.
 116	9	Ich werde meinen Weg gehen vor dem HERRN in den Landen der Lebenden.
@@ -2021,7 +2021,7 @@
 118	27	Gott ist der HERR, er gab uns Licht. Bindet das Festopfer mit Stricken bis an die Hörner des Altars!
 118	28	Mein Gott bist du, danken will ich dir; mein Gott, erheben will ich dich.
 118	29	Dankt dem HERRN, denn er ist gut, denn ewig währt seine Güte!
-119	1	Wohl denen, deren Weg rechtschaffen ist, die in der Weisung des HERRN gehen!
+119	1	Wohl denen, deren Weg untadelig ist, die in der Weisung des HERRN gehen!
 119	2	Wohl denen, die seine Zeugnisse bewahren, die ihn suchen mit ganzem Herzen,
 119	3	die kein Unrecht verüben, die auf seinen Wegen gehen!
 119	4	Du hast deine Anordnungen erlassen, damit man sie genau bewahrt.
@@ -2100,7 +2100,7 @@
 119	77	Dein Erbarmen komme über mich, dass ich lebe; deine Weisung ist meine Erquickung.
 119	78	Schämen sollen sich die Hochmütigen, die mich mit Lüge krümmen; ich aber sinne über deine Anordnungen nach.
 119	79	Zu mir sollen sich wenden, die dich fürchten und deine Zeugnisse kennen.
-119	80	Rechtschaffen sei mein Herz in deinen Satzungen, dass ich nicht zuschanden werde.
+119	80	Untadelig sei mein Herz in deinen Satzungen, dass ich nicht zuschanden werde.
 119	81	Meine Seele vergeht nach deiner Rettung; auf dein Wort harre ich.
 119	82	Meine Augen vergehen nach deinem Spruch; ich frage: «Wann tröstest du mich?»
 119	83	Ich bin wie ein Schlauch im Rauch geworden; deine Satzungen habe ich nicht vergessen.
@@ -2150,7 +2150,7 @@
 119	127	Darum liebe ich deine Gebote mehr als Gold, mehr als Feingold.
 119	128	Darum halte ich alle Anordnungen in allem für richtig; jeden Pfad der Lüge hasse ich.
 119	129	Wunderbares sind deine Zeugnisse; darum bewahrt meine Seele sie.
-119	130	Tun deine Worte sich auf, so leuchten sie, sie lassen Einfältige verstehen.
+119	130	Tun deine Worte sich auf, so leuchten sie, sie lassen Unerfahrene verstehen.
 119	131	Weit öffnete ich den Mund und lechzte; nach deinen Geboten sehne ich mich.
 119	132	Wende dich mir zu und sei mir gnädig, nach dem Recht derer, die deinen Namen lieben!
 119	133	Lenke meine Schritte durch deinen Spruch; lass kein Unheil über mich herrschen!
@@ -2236,7 +2236,7 @@
 125	1	Ein Lied der Aufstiege. Die auf den HERRN vertrauen, sind wie der Berg Zion, der nicht wankt und für immer bleibt.
 125	2	Jerusalem — Berge rings um die Stadt, und rings um sein Volk der HERR von nun an bis auf ewig.
 125	3	Denn das Zepter des Frevels wird nicht ruhen auf dem Los der Gerechten, damit die Gerechten nicht nach dem Unrecht greifen.
-125	4	Tu Gutes, HERR, den Guten und denen, die redlichen Herzens sind!
+125	4	Tu Gutes, HERR, den Guten und denen, die aufrichtigen Herzens sind!
 125	5	Die aber abbiegen auf ihre krummen Wege, die führt der HERR hinweg mit denen, die Unheil stiften. Friede über Israel!
 126	1	Ein Lied der Aufstiege. Als der HERR Zions Geschick wendete, waren wir wie im Traum.
 126	2	Da füllte sich unser Mund mit Lachen, unsere Zunge mit Jubel. Da sagte man unter den Völkern: «Grosses hat der HERR an ihnen getan!»
@@ -2399,7 +2399,7 @@
 140	11	Kohlen sollen auf sie herabfallen, ins Feuer stürze er sie, in Strudel, dass sie nicht wieder aufstehen.
 140	12	Wer mit der Zunge verleumdet, hat keinen Bestand im Land; den Gewalttäter, den bösen — man hetze ihn nieder, Stoss um Stoss!
 140	13	Ich weiss: Der HERR schafft dem Elenden Recht in seiner Rechtssache, den Armen ihr Recht.
-140	14	Gewiss, die Gerechten werden deinem Namen danken, die Redlichen vor deinem Angesicht wohnen.
+140	14	Gewiss, die Gerechten werden deinem Namen danken, die Aufrichtigen vor deinem Angesicht wohnen.
 141	1	Ein Psalm. Von David. HERR, ich rufe dich — eile zu mir! Vernimm meine Stimme, wenn ich zu dir rufe!
 141	2	Wie Räucherwerk stehe mein Gebet vor dir, meine erhobenen Hände wie das Abendopfer.
 141	3	Stell, HERR, eine Wache vor meinen Mund, hüte die Tür meiner Lippen!
@@ -2451,7 +2451,7 @@
 145	4	Ein Geschlecht rühmt dem andern deine Werke, sie künden von deinen Machttaten.
 145	5	Dem Glanz deiner Hoheit und Herrlichkeit, deinen wunderbaren Taten will ich nachsinnen.
 145	6	Von der Wucht deiner furchtgebietenden Taten sollen sie sprechen, deine Grösse will ich verkünden.
-145	7	Sprudeln lassen sollen sie das Gedenken an deine grosse Güte, jubeln über deine Gerechtigkeit.
+145	7	Sprudeln lassen sollen sie das Gedenken an deine grosse Gütigkeit, jubeln über deine Gerechtigkeit.
 145	8	Gnädig und barmherzig ist der HERR, langmütig und reich an Güte.
 145	9	Gut ist der HERR zu allen, über all seinen Werken waltet sein Erbarmen.
 145	10	Danken sollen dir, HERR, alle deine Werke, deine Getreuen dich preisen.
