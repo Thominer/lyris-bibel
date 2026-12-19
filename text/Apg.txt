@@ -154,7 +154,7 @@
 5	18	Sie legten Hand an die Apostel und setzten sie im öffentlichen Gefängnis fest.
 5	19	Doch in der Nacht öffnete ein Engel des Herrn die Türen des Gefängnisses, führte sie hinaus und sagte:
 5	20	«Geht, tretet im Tempel vor das Volk und sagt ihm alle Worte dieses Lebens!»
-5	21	Als sie das hörten, gingen sie bei Tagesanbruch in den Tempel und lehrten. Der Hohepriester aber und sein Gefolge kamen und riefen den Hohen Rat und die ganze Ältestenschaft der Kinder Israels zusammen und schickten zum Kerker, um sie vorführen zu lassen.
+5	21	Als sie das hörten, gingen sie bei Tagesanbruch in den Tempel und lehrten. Der Hohepriester aber und sein Gefolge kamen und riefen den Hohen Rat und die ganze Ältestenschaft der Israeliten zusammen und schickten zum Kerker, um sie vorführen zu lassen.
 5	22	Doch die Diener, die hinkamen, fanden sie nicht im Gefängnis. Sie kehrten zurück und meldeten:
 5	23	«Den Kerker fanden wir fest verschlossen, und die Wächter standen an den Türen; als wir aber öffneten, fanden wir niemand darin.»
 5	24	Als der Tempelhauptmann und die Hohepriester diesen Bericht hörten, waren sie ihretwegen ratlos und fragten sich, was daraus noch werden würde.
@@ -213,7 +213,7 @@
 7	20	In dieser Zeit wurde Mose geboren, und er war anmutig vor Gott. Drei Monate lang wurde er im Haus seines Vaters aufgezogen;
 7	21	als er dann ausgesetzt wurde, nahm die Tochter des Pharao ihn zu sich und zog ihn als ihren eigenen Sohn auf.
 7	22	Mose wurde in aller Weisheit der Ägypter unterwiesen und war mächtig in seinen Worten und Taten.
-7	23	Als er vierzig Jahre alt wurde, stieg in seinem Herzen der Gedanke auf, nach seinen Brüdern, den Kindern Israels, zu sehen.
+7	23	Als er vierzig Jahre alt wurde, stieg in seinem Herzen der Gedanke auf, nach seinen Brüdern, den Israeliten, zu sehen.
 7	24	Als er sah, wie einem Unrecht angetan wurde, trat er für ihn ein und verschaffte dem Gequälten Recht, indem er den Ägypter niederschlug.
 7	25	Er meinte, die Brüder würden begreifen, dass Gott ihnen durch seine Hand Rettung schenkt; doch sie begriffen es nicht.
 7	26	Am folgenden Tag erschien er bei ihnen, als sie handgemein wurden, und wollte Frieden zwischen ihnen stiften: ‹Männer, ihr seid doch Brüder! Warum tut ihr einander Unrecht?›
@@ -224,10 +224,10 @@
 7	31	Mose sah es und staunte über den Anblick; als er aber herzutrat, um genauer hinzusehen, erklang die Stimme des Herrn:
 7	32	‹Ich bin der Gott deiner Väter, der Gott Abrahams, Isaaks und Jakobs.› Da erzitterte Mose und wagte nicht hinzusehen.
 7	33	Der Herr aber sprach zu ihm: ‹Löse die Sandalen von deinen Füssen; denn der Ort, auf dem du stehst, ist heiliger Boden.
-7	34	Gesehen habe ich das Elend meines Volkes in Ägypten, und sein Seufzen habe ich gehört, und ich bin hinabgestiegen, um sie herauszureissen. Und nun komm, ich will dich nach Ägypten senden.›
+7	34	Wahrhaftig, ich habe das Elend meines Volkes in Ägypten gesehen, und sein Seufzen habe ich gehört, und ich bin hinabgestiegen, um sie herauszureissen. Und nun komm, ich will dich nach Ägypten senden.›
 7	35	Diesen Mose, den sie verleugnet hatten, als sie sagten: ‹Wer hat dich zum Herrscher und Richter eingesetzt?›, diesen hat Gott als Herrscher und als Erlöser gesandt, mit der Hand des Engels, der ihm im Dornbusch erschienen war.
 7	36	Dieser führte sie heraus und tat Wunder und Zeichen in Ägypten, am Roten Meer und in der Wüste, vierzig Jahre lang.
-7	37	Dieser ist der Mose, der zu den Kindern Israels sprach: ‹Einen Propheten wie mich wird euch Gott aus euren Brüdern erstehen lassen.›
+7	37	Dieser ist der Mose, der zu den Israeliten sprach: ‹Einen Propheten wie mich wird euch Gott aus euren Brüdern erstehen lassen.›
 7	38	Dieser ist es, der in der Gemeinde in der Wüste mit dem Engel war, der am Berg Sinai zu ihm redete, und mit unseren Vätern; er empfing lebendige Worte, um sie uns zu geben.
 7	39	Ihm aber wollten unsere Väter nicht gehorchen; sie stiessen ihn von sich und wandten sich in ihren Herzen zurück nach Ägypten.
 7	40	Zu Aaron sagten sie: ‹Mach uns Götter, die vor uns hergehen werden! Denn dieser Mose, der uns aus dem Land Ägypten herausgeführt hat — wir wissen nicht, was ihm geschehen ist.›
@@ -304,7 +304,7 @@
 9	12	und in einem Gesicht hat er gesehen, wie ein Mann namens Hananias hereinkam und ihm die Hände auflegte, damit er wieder sieht.»
 9	13	Hananias antwortete: «Herr, ich habe von vielen über diesen Mann gehört, wie viel Böses er deinen Heiligen in Jerusalem angetan hat.
 9	14	Und hier hat er von den Hohepriestern die Vollmacht, alle zu fesseln, die deinen Namen anrufen.»
-9	15	Der Herr aber sprach zu ihm: «Geh! Denn ihn habe ich mir zum Gefäss erwählt: Er soll meinen Namen vor Völker und Könige und vor die Kinder Israels tragen.
+9	15	Der Herr aber sprach zu ihm: «Geh! Denn ihn habe ich mir zum Gefäss erwählt: Er soll meinen Namen vor Völker und Könige und vor die Israeliten tragen.
 9	16	Ich selbst werde ihm zeigen, wie viel er für meinen Namen leiden muss.»
 9	17	Da ging Hananias hin und kam in das Haus. Er legte ihm die Hände auf und sagte: «Bruder Saul, der Herr hat mich gesandt — Jesus, der dir auf dem Weg hierher erschienen ist —, damit du wieder siehst und von heiligem Geist erfüllt wirst.»
 9	18	Sogleich fiel es ihm wie Schuppen von den Augen, und er sah wieder. Er stand auf und liess sich taufen;
@@ -368,7 +368,7 @@
 10	33	Da habe ich sofort zu dir geschickt, und du hast gut daran getan zu kommen. Nun sind wir alle hier vor Gott versammelt, um alles zu hören, was dir vom Herrn aufgetragen ist.»
 10	34	Da öffnete Petrus den Mund und sprach: «Wahrhaftig, ich begreife, dass Gott nicht auf die Person sieht,
 10	35	sondern dass ihm in jedem Volk willkommen ist, wer ihn fürchtet und Gerechtigkeit übt.
-10	36	Das Wort, das er den Kindern Israels gesandt hat, als er durch Jesus Christus die frohe Botschaft vom Frieden verkündete — er ist Herr über alle —,
+10	36	Das Wort, das er den Israeliten gesandt hat, als er durch Jesus Christus die frohe Botschaft vom Frieden verkündete — er ist Herr über alle —,
 10	37	ihr kennt es: was in ganz Judäa geschehen ist, angefangen in Galiläa nach der Taufe, die Johannes ausgerufen hatte;
 10	38	Jesus von Nazaret, wie Gott ihn gesalbt hat mit heiligem Geist und Kraft. Er zog umher, tat Gutes und heilte alle, die vom Teufel unterdrückt waren, denn Gott war mit ihm.
 10	39	Und wir sind Zeugen all dessen, was er im Land der Juden und in Jerusalem getan hat. Ihn haben sie ans Holz gehängt und umgebracht.

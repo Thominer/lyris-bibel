@@ -31,7 +31,7 @@
 2	11	Wer ein Ohr hat, der höre, was der Geist den Gemeinden sagt. Wer siegt, dem kann der zweite Tod nichts anhaben.
 2	12	Dem Engel der Gemeinde in Pergamon schreib: So spricht der, der das scharfe, zweischneidige Schwert hat:
 2	13	Ich weiss, wo du wohnst: dort, wo der Thron des Satans steht. Und du hältst an meinem Namen fest und hast den Glauben an mich nicht verleugnet, auch nicht in den Tagen, als Antipas, mein treuer Zeuge, bei euch getötet wurde, dort, wo der Satan wohnt.
-2	14	Aber ich habe einiges gegen dich: Du hast dort Leute, die an der Lehre Bileams festhalten; er lehrte Balak, den Kindern Israels einen Strauchelstein in den Weg zu werfen, damit sie Götzenopfer assen und Unzucht trieben.
+2	14	Aber ich habe einiges gegen dich: Du hast dort Leute, die an der Lehre Bileams festhalten; er lehrte Balak, den Israeliten einen Strauchelstein in den Weg zu werfen, damit sie Götzenopfer assen und Unzucht trieben.
 2	15	So hast auch du Leute, die ebenso an der Lehre der Nikolaiten festhalten.
 2	16	Kehr also um! Sonst komme ich bald zu dir und führe Krieg gegen sie mit dem Schwert meines Mundes.
 2	17	Wer ein Ohr hat, der höre, was der Geist den Gemeinden sagt. Wer siegt, dem werde ich vom verborgenen Manna geben, und ich werde ihm einen weissen Stein geben, und auf dem Stein steht ein neuer Name geschrieben, den niemand kennt ausser dem, der ihn empfängt.
@@ -114,7 +114,7 @@
 7	1	Danach sah ich vier Engel an den vier Ecken der Erde stehen; sie hielten die vier Winde der Erde fest, damit kein Wind wehe, weder über die Erde noch über das Meer noch gegen irgendeinen Baum.
 7	2	Und ich sah einen anderen Engel mit dem Siegel des lebendigen Gottes vom Aufgang der Sonne heraufsteigen. Er rief den vier Engeln, denen es gegeben war, der Erde und dem Meer zu schaden, mit lauter Stimme zu:
 7	3	«Schadet weder der Erde noch dem Meer noch den Bäumen, bis wir die Sklaven unseres Gottes an ihren Stirnen versiegelt haben!»
-7	4	Und ich hörte die Zahl der Versiegelten: hundertvierundvierzigtausend, versiegelt aus jedem Stamm der Kinder Israels:
+7	4	Und ich hörte die Zahl der Versiegelten: hundertvierundvierzigtausend, versiegelt aus jedem Stamm der Israeliten:
 7	5	aus dem Stamm Juda zwölftausend versiegelt, aus dem Stamm Ruben zwölftausend, aus dem Stamm Gad zwölftausend,
 7	6	aus dem Stamm Ascher zwölftausend, aus dem Stamm Naftali zwölftausend, aus dem Stamm Manasse zwölftausend,
 7	7	aus dem Stamm Simeon zwölftausend, aus dem Stamm Levi zwölftausend, aus dem Stamm Issachar zwölftausend,
@@ -366,7 +366,7 @@
 21	9	Und einer der sieben Engel mit den sieben Schalen, die voll waren von den sieben letzten Plagen, kam und redete mit mir: «Komm, ich will dir die Braut zeigen, die Frau des Lammes.»
 21	10	Und er trug mich im Geist fort auf einen grossen, hohen Berg und zeigte mir die heilige Stadt Jerusalem, die von Gott aus dem Himmel herabkommt.
 21	11	Sie hat die Herrlichkeit Gottes; ihr Glanz gleicht einem überaus kostbaren Stein, wie einem kristallklaren Jaspis.
-21	12	Sie hat eine grosse, hohe Mauer mit zwölf Toren, an den Toren stehen zwölf Engel, und Namen sind darauf geschrieben, die der zwölf Stämme der Kinder Israels:
+21	12	Sie hat eine grosse, hohe Mauer mit zwölf Toren, an den Toren stehen zwölf Engel, und Namen sind darauf geschrieben, die der zwölf Stämme der Söhne Israels:
 21	13	nach Osten drei Tore, nach Norden drei Tore, nach Süden drei Tore und nach Westen drei Tore.
 21	14	Die Mauer der Stadt hat zwölf Grundsteine, und auf ihnen stehen die zwölf Namen der zwölf Apostel des Lammes.
 21	15	Der mit mir redete, hatte ein goldenes Messrohr, um die Stadt zu messen, ihre Tore und ihre Mauer.
