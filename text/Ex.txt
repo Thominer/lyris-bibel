@@ -286,7 +286,7 @@
 12	2	«Dieser Monat soll euch der Anfang der Monate sein; der erste soll er euch sein unter den Monaten des Jahres.
 12	3	Sagt der ganzen Gemeinschaft Israels: ‹Am Zehnten dieses Monats nehme sich jeder ein Lamm für sein Vaterhaus, ein Lamm für das Haus.
 12	4	Ist aber ein Haus zu klein für ein Lamm, so nehme er eines zusammen mit seinem Nachbarn, der seinem Haus am nächsten wohnt, nach der Zahl der Seelen; rechnet beim Lamm danach, wie viel jeder isst.
-12	5	Ein untadeliges Lamm soll es sein, männlich und einjährig; von den Schafen oder von den Ziegen sollt ihr es nehmen.
+12	5	Ein Lamm ohne Fehl soll es sein, männlich und einjährig; von den Schafen oder von den Ziegen sollt ihr es nehmen.
 12	6	Ihr sollt es verwahren bis zum vierzehnten Tag dieses Monats; dann soll die ganze versammelte Gemeinschaft Israels es schlachten, in der Abenddämmerung.
 12	7	Von dem Blut sollen sie nehmen und es an die beiden Türpfosten und an den Türsturz streichen, an den Häusern, in denen sie es essen.
 12	8	Das Fleisch sollen sie in dieser Nacht essen, am Feuer gebraten, dazu ungesäuerte Brote; mit Bitterkräutern sollen sie es essen.
@@ -301,7 +301,7 @@
 12	17	Haltet das Fest der Ungesäuerten Brote; denn an eben diesem Tag habe ich eure Heerscharen aus dem Land Ägypten herausgeführt. Haltet diesen Tag, Generation um Generation, als ewige Satzung.
 12	18	Im ersten Monat, vom Abend des vierzehnten Tages an, sollt ihr ungesäuerte Brote essen bis zum Abend des einundzwanzigsten Tages des Monats.
 12	19	Sieben Tage lang darf sich in euren Häusern kein Sauerteig finden; denn wer Gesäuertes isst — dieser Mensch soll aus der Gemeinschaft Israels ausgerottet werden, sei er Fremdling oder Einheimischer im Land.
-12	20	Nichts Gesäuertes sollt ihr essen; wo immer ihr wohnt, sollt ihr ungesäuerte Brote essen.›»
+12	20	Nichts Gesäuertes sollt ihr essen; in all euren Wohnsitzen sollt ihr ungesäuerte Brote essen.›»
 12	21	Da rief Mose alle Ältesten Israels zusammen und sagte zu ihnen: «Geht hin, nehmt euch Kleinvieh für eure Sippen und schlachtet das Passalamm!
 12	22	Nehmt ein Büschel Ysop, taucht es in das Blut an der Schwelle und streicht von dem Blut an der Schwelle an den Türsturz und an die beiden Türpfosten. Ihr selbst aber: Keiner von euch soll bis zum Morgen zur Tür seines Hauses hinausgehen.
 12	23	Der HERR wird hindurchziehen, um die Ägypter zu plagen. Sieht er das Blut am Türsturz und an den beiden Türpfosten, so wird der HERR an der Tür vorübergehen und den Verderber nicht in eure Häuser kommen lassen, um zu plagen.
@@ -324,7 +324,7 @@
 12	40	Die Zeit, die die Israeliten in Ägypten gewohnt hatten, betrug vierhundertdreissig Jahre.
 12	41	Am Ende der vierhundertdreissig Jahre, an eben diesem Tag, zogen alle Heerscharen des HERRN aus dem Land Ägypten aus.
 12	42	Eine Nacht des Wachens war es für den HERRN, um sie aus dem Land Ägypten herauszuführen. Diese Nacht gehört dem HERRN, eine Nacht des Wachens für alle Israeliten, Generation um Generation.
-12	43	Der HERR sprach zu Mose und Aaron: «Dies ist die Satzung des Passa: Kein Fremder darf davon essen.
+12	43	Der HERR sprach zu Mose und Aaron: «Dies ist die Satzung des Passa: Kein Ausländer darf davon essen.
 12	44	Jeder Sklave aber, den einer für Silber gekauft hat, darf davon essen, sobald du ihn beschnitten hast.
 12	45	Kein Beisasse und kein Tagelöhner darf davon essen.
 12	46	In einem einzigen Haus soll es gegessen werden; nichts von dem Fleisch darfst du aus dem Haus hinausbringen. Und keinen Knochen an ihm sollt ihr zerbrechen.
@@ -606,7 +606,7 @@
 22	24	Wenn du einem aus meinem Volk Geld leihst, dem Elenden bei dir, so sollst du an ihm nicht wie ein Geldverleiher handeln; ihr sollt ihm keinen Zins auferlegen.
 22	25	Nimmst du je den Mantel deines Nächsten zum Pfand, so sollst du ihn ihm zurückgeben, ehe die Sonne untergeht.
 22	26	Denn er ist seine einzige Decke, der Mantel auf seiner Haut. Worin soll er sonst schlafen? Schreit er zu mir, so werde ich ihn hören; denn ich bin gnädig.
-22	27	Gott sollst du nicht lästern, und einen Fürsten deines Volkes sollst du nicht verfluchen.
+22	27	Gott sollst du nicht verwünschen, und einen Fürsten deines Volkes sollst du nicht verfluchen.
 22	28	Mit der Fülle deiner Ernte und dem Saft deiner Presse sollst du nicht zögern. Den Erstgeborenen deiner Söhne sollst du mir geben.
 22	29	Ebenso sollst du es mit deinen Rindern und deinen Schafen halten: Sieben Tage soll das Junge bei seiner Mutter bleiben; am achten Tag sollst du es mir geben.
 22	30	Heilige Menschen sollt ihr mir sein. Fleisch von einem Tier, das auf dem Feld gerissen wurde, sollt ihr nicht essen; den Hunden sollt ihr es vorwerfen.»
@@ -802,7 +802,7 @@
 28	41	Damit sollst du deinen Bruder Aaron bekleiden und seine Söhne mit ihm. Du sollst sie salben, ihnen die Hand füllen und sie heiligen, und sie sollen mir Priester sein.
 28	42	Mach ihnen auch leinene Beinkleider, um ihre Blösse, das nackte Fleisch, zu bedecken; von den Hüften bis an die Schenkel sollen sie reichen.
 28	43	Aaron und seine Söhne sollen sie am Leib haben, wenn sie in das Zelt der Begegnung hineingehen oder an den Altar treten, um im Heiligen den Dienst zu tun, damit sie nicht Schuld tragen und sterben. Eine ewige Satzung ist das für ihn und für seine Nachkommen nach ihm.»
-29	1	«Dies sollst du an ihnen tun, um sie zu heiligen, damit sie mir Priester sind: Nimm einen Jungstier und zwei untadelige Widder,
+29	1	«Dies sollst du an ihnen tun, um sie zu heiligen, damit sie mir Priester sind: Nimm einen Jungstier und zwei Widder ohne Fehl,
 29	2	dazu ungesäuertes Brot, ungesäuerte Ringbrote, mit Öl vermengt, und ungesäuerte Fladen, mit Öl bestrichen; aus feinem Weizenmehl sollst du sie machen.
 29	3	Du sollst sie in einen Korb legen und sie im Korb darbringen, dazu den Jungstier und die beiden Widder.
 29	4	Aaron und seine Söhne sollst du an den Eingang des Zeltes der Begegnung herantreten lassen und sie mit Wasser waschen.
@@ -813,7 +813,7 @@
 29	9	sie mit dem Gürtel gürten, Aaron und seine Söhne, und ihnen Hauben umwinden. Das Priestertum soll ihnen als ewige Satzung gehören. Du sollst Aaron und seinen Söhnen die Hand füllen.
 29	10	Den Jungstier sollst du vor dem Zelt der Begegnung darbringen, und Aaron und seine Söhne sollen ihre Hände auf den Kopf des Jungstiers stemmen.
 29	11	Du sollst den Jungstier vor dem HERRN schlachten, am Eingang des Zeltes der Begegnung.
-29	12	Vom Blut des Jungstiers sollst du nehmen und es mit deinem Finger an die Hörner des Altars streichen; alles Blut aber sollst du am Fuss des Altars ausgiessen.
+29	12	Vom Blut des Jungstiers sollst du nehmen und es mit deinem Finger an die Hörner des Altars streichen; alles Blut aber sollst du an den Fuss des Altars ausgiessen.
 29	13	Du sollst alles Fett nehmen, das die Eingeweide bedeckt, den Leberlappen, die beiden Nieren und das Fett an ihnen, und es auf dem Altar in Rauch aufgehen lassen.
 29	14	Das Fleisch des Jungstiers aber, seine Haut und seinen Dung sollst du ausserhalb des Lagers im Feuer verbrennen. Ein Sündopfer ist es.
 29	15	Den einen Widder sollst du nehmen, und Aaron und seine Söhne sollen ihre Hände auf den Kopf des Widders stemmen.
@@ -832,7 +832,7 @@
 29	28	Das soll Aaron und seinen Söhnen als ewige Satzung von den Israeliten zustehen; denn es ist ein Hebeopfer, und ein Hebeopfer soll es sein von den Israeliten, von ihren Friedensopfern: ihr Hebeopfer für den HERRN.
 29	29	Die heiligen Kleider Aarons sollen nach ihm seinen Söhnen gehören, damit man sie darin salbt und ihnen darin die Hand füllt.
 29	30	Sieben Tage lang soll sie der Priester anziehen, der von seinen Söhnen an seine Stelle tritt und in das Zelt der Begegnung hineingeht, um im Heiligen den Dienst zu tun.
-29	31	Den Einsetzungswidder sollst du nehmen und sein Fleisch an heiliger Stätte kochen.
+29	31	Den Einsetzungswidder sollst du nehmen und sein Fleisch an heiligem Ort kochen.
 29	32	Aaron und seine Söhne sollen das Fleisch des Widders und das Brot im Korb am Eingang des Zeltes der Begegnung essen.
 29	33	Sie sollen essen, womit Sühne geschaffen wurde, um ihnen die Hand zu füllen und sie zu heiligen; ein Fremder aber darf nicht davon essen, denn es ist heilig.
 29	34	Bleibt vom Fleisch der Einsetzung und vom Brot etwas bis zum Morgen übrig, so sollst du das Übriggebliebene im Feuer verbrennen; man darf es nicht essen, denn es ist heilig.
@@ -999,7 +999,7 @@
 34	35	Dann sahen die Israeliten das Angesicht des Mose, wie die Haut seines Angesichts strahlte; und Mose legte die Decke wieder auf sein Angesicht, bis er hineinging, um mit ihm zu reden.
 35	1	Mose versammelte die ganze Gemeinschaft der Israeliten und sagte zu ihnen: «Dies sind die Worte, die der HERR zu tun geboten hat:
 35	2	Sechs Tage soll man arbeiten, der siebte Tag aber soll euch ein Sabbat sein, ein Ruhetag, heilig dem HERRN. Jeder, der an ihm eine Arbeit tut, soll getötet werden.
-35	3	Am Sabbattag sollt ihr kein Feuer anzünden, wo immer ihr wohnt.»
+35	3	Am Sabbattag sollt ihr in all euren Wohnsitzen kein Feuer anzünden.»
 35	4	Weiter sagte Mose zur ganzen Gemeinschaft der Israeliten: «Dies hat der HERR geboten:
 35	5	‹Sammelt unter euch eine Abgabe für den HERRN. Jeder, der willigen Herzens ist, soll sie bringen, die Abgabe für den HERRN: Gold, Silber und Erz,
 35	6	Blaupurpur, Purpur, Karmesin, feines Leinen und Ziegenhaar,
