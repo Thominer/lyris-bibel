@@ -37,7 +37,14 @@ var DUNKEL=window.matchMedia('(prefers-color-scheme: dark)');if(DUNKEL.addEventL
 
 // Bücher, Kapitel und Verse aus verzeichnis.js
 var BUE=[],NACH={};
-(window.LYB_V||[]).forEach(function(x){var b={abk:x[0],name:x[1],wort:x[2],datei:x[3],kap:x[4],kurz:x[5],g:x[6]||0,t:x[7]||'a'};BUE.push(b);NACH[b.abk]=b;});
+// Fassung (seit 20.12.2026): Lesefassung «l» oder konkordante Fassung «k». Eine Buchseite mit beiden Fassungen
+// legt sie fest; sonst gilt die gespeicherte Wahl, und Verweise auf Buchseiten zeigen in diese Fassung.
+var FASS='lyb-fassung',SEITE_F=R.getAttribute('data-fassung'),MODUS=SEITE_F||lies(FASS)||'l';if(SEITE_F)schreib(FASS,SEITE_F);
+(window.LYB_V||[]).forEach(function(x){var b={abk:x[0],name:x[1],wort:x[2],lese:x[3],konk:x[8]||'',datei:(MODUS==='k'&&x[8])||x[3],kap:x[4],kurz:x[5],g:x[6]||0,t:x[7]||'a'};BUE.push(b);NACH[b.abk]=b;});
+(function(){var m={};BUE.forEach(function(b){if(b.konk){if(MODUS==='k')m[b.lese]=b.konk;else m[b.konk]=b.lese;}});
+ if(!SEITE_F)document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href'),i=h.indexOf('#'),f=i<0?h:h.slice(0,i);
+  if(m[f])a.setAttribute('href',m[f]+(i<0?'':h.slice(i)));});
+ document.querySelectorAll('.fassung a[data-f]').forEach(function(a){if(!SEITE_F&&a.getAttribute('data-f')===MODUS){a.classList.add('an');a.setAttribute('aria-current','true');}});})();
 function kapname(b,k){return b.kap.length>1?(b.wort==='Psalm'?'Psalm '+k:b.name+' '+k):b.name;}
 function verse(b,k){var x=b.kap[k-1],o=[];if(x==null)return o;if(typeof x!=='number')return x.map(String);for(var i=1;i<=x;i++)o.push(String(i));return o;}
 function stelle(b,k,v){return b.kap.length>1?b.kurz+' '+k+(v?','+v:''):b.kurz+(v?' '+v:'');}
@@ -69,6 +76,10 @@ function sichere(){var b=NACH[HIER];if(!b||!ORT.abk)return;var sec=$(ORT.k?ORT.a
   ort:ORT.k?(b.kap.length>1?kapname(b,ORT.k)+(v?','+v:''):b.name+(v?' '+v:'')):b.name};
  schreib(POS,p);schreib(POS+'-'+HIER,p);}
 window.addEventListener('pagehide',sichere);
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('.fassung a[data-f]');if(!a)return;
+ var f=a.getAttribute('data-f'),b=NACH[HIER];ev.preventDefault();if(f===MODUS){location.hash='zu';return;}schreib(FASS,f);
+ if(SEITE_F&&b&&b.konk){var z=f==='k'?b.konk:b.lese;if(ORT.abk){sichere();location.href=z+'?weiter';}else location.href=z;return;}
+ location.replace(location.pathname+location.search.replace(/^\?start$/,''));});
 function weiterlesen(){var p=lies(POS+'-'+HIER),e=p&&$(p.id);if(!e)return;
  var setz=function(){e.scrollIntoView();window.scrollBy(0,e.getBoundingClientRect().top-p.dy);};
  setz();requestAnimationFrame(function(){requestAnimationFrame(setz);});setTimeout(function(){setz();ort();leiste();},260);}
@@ -207,7 +218,8 @@ function suche(q){var lauf=++LAUF,woerter=grund(q).split(/\s+/).filter(Boolean),
  var holen=BUE.map(function(b){return fetch('text/'+b.datei.replace(/\.html$/,'.txt')).then(function(r){if(!r.ok)throw 0;return r.text();});});
  (function naechstes(){if(lauf!==LAUF)return;
   if(i>=BUE.length){S.textContent=(n?n+(n===1?' Vers':' Verse')+' mit «'+q+'»'+(n>gezeigt?'; die ersten '+gezeigt+' stehen hier.':'.'):'Kein Vers mit «'+q+'».')+
-   (fehlt?' '+fehlt+(fehlt===1?' Buch ist':' Bücher sind')+' ohne Verbindung nicht durchsucht.':'');return;}
+   (fehlt?' '+fehlt+(fehlt===1?' Buch ist':' Bücher sind')+' ohne Verbindung nicht durchsucht.':'')+
+   (MODUS==='k'?' Durchsucht ist die konkordante Fassung.':'');return;}
   var b=BUE[i];S.textContent='Durchsuche '+b.name+' …';
   holen[i].then(function(text){if(lauf!==LAUF)return;var liste=null,anz=0;
    text.split('\n').forEach(function(z){if(!z)return;var t=z.split('\t'),g=grund(t[2]);
