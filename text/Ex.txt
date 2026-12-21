@@ -520,13 +520,13 @@
 20	1	Da sprach Gott alle diese Worte:
 20	2	«Ich bin der HERR, dein Gott, der dich aus dem Land Ägypten herausgeführt hat, aus dem Sklavenhaus.
 20	3	Du sollst keine anderen Götter haben vor meinem Angesicht.
-20	4	Du sollst dir kein Schnitzbild machen und kein Abbild von irgendetwas, das droben im Himmel, drunten auf der Erde oder im Wasser unter der Erde ist.
+20	4	Du sollst dir kein Schnitzbild machen und keine Gestalt von irgendetwas, das droben im Himmel, drunten auf der Erde oder im Wasser unter der Erde ist.
 20	5	Du sollst dich nicht vor ihnen niederwerfen und ihnen nicht dienen; denn ich bin der HERR, dein Gott, ein eifersüchtiger Gott, der die Schuld der Väter heimsucht an den Kindern, an der dritten und vierten Generation, bei denen, die mich hassen,
 20	6	der aber Güte erweist an Tausenden, bei denen, die mich lieben und meine Gebote halten.
 20	7	Du sollst den Namen des HERRN, deines Gottes, nicht missbrauchen; denn der HERR lässt den nicht ungestraft, der seinen Namen missbraucht.
 20	8	Gedenke des Sabbattags und heilige ihn.
 20	9	Sechs Tage sollst du arbeiten und all deine Arbeit tun;
-20	10	aber der siebte Tag ist Sabbat für den HERRN, deinen Gott. An ihm sollst du keinerlei Arbeit tun, weder du noch dein Sohn noch deine Tochter, weder dein Sklave noch deine Sklavin, noch dein Vieh, noch der Fremdling, der bei dir in deinen Toren lebt.
+20	10	aber der siebte Tag ist Sabbat für den HERRN, deinen Gott. An ihm sollst du keinerlei Arbeit tun, weder du noch dein Sohn noch deine Tochter, weder dein Sklave noch deine Sklavin, noch dein Vieh, noch der Fremdling, der bei dir in deinen Toren wohnt.
 20	11	Denn in sechs Tagen hat der HERR Himmel und Erde gemacht, das Meer und alles, was darin ist, und er ruhte am siebten Tag. Darum segnete der HERR den Sabbattag und heiligte ihn.
 20	12	Ehre deinen Vater und deine Mutter, damit du lange lebst in dem Land, das der HERR, dein Gott, dir gibt.
 20	13	Du sollst nicht morden.
