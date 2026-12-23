@@ -1436,7 +1436,7 @@
 88	8	Auf mir lastet dein Grimm, mit all deinen Brechern drückst du mich nieder. Sela
 88	9	Meine Bekannten hast du mir fern gerückt, zum Abscheu hast du mich ihnen gemacht; eingesperrt bin ich, ich komme nicht hinaus.
 88	10	Mein Auge wird trüb vor Niedrigkeit; Tag für Tag habe ich dich angerufen, HERR, meine Hände nach dir ausgestreckt.
-88	11	Tust du an den Toten Wunderbares? Erheben sich Totengeister, dir zu danken? Sela
+88	11	Tust du an den Toten Wunderbares? Erheben sich die Schatten, dir zu danken? Sela
 88	12	Erzählt man im Grab von deiner Güte, im Abaddon von deiner Verlässlichkeit?
 88	13	Kennt man in der Finsternis dein Wunderbares, im Land der Vergessenheit deine Gerechtigkeit?
 88	14	Ich aber habe zu dir, HERR, um Hilfe geschrien, am Morgen geht mein Gebet dir entgegen.
