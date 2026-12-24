@@ -371,7 +371,7 @@
 27	12	Liefere mich nicht aus an die Gier meiner Bedränger, gegen mich sind falsche Zeugen aufgestanden und einer, der Gewalt schnaubt.
 27	13	Hätte ich nicht geglaubt, die Gütigkeit des HERRN zu schauen im Land der Lebenden —
 27	14	Hoffe auf den HERRN! Sei stark, dein Herz fasse Mut, hoffe auf den HERRN!
-28	1	Von David. Zu dir, HERR, rufe ich; mein Fels, bleib mir nicht stumm! Schweigst du, von mir abgewandt, so werde ich denen gleich, die zur Grube fahren.
+28	1	Von David. Zu dir, HERR, rufe ich; mein Fels, bleib mir nicht stumm! Schweigst du, von mir abgewandt, so werde ich denen gleich, die zur Grube hinabfahren.
 28	2	Erhöre mein lautes Flehen, wenn ich zu dir um Hilfe schreie, wenn ich die Hände erhebe zum Innersten deines Heiligtums.
 28	3	Reiss mich nicht fort mit den Frevlern, mit denen, die Unheil stiften, die zu ihren Nächsten von Frieden reden und Böses im Herzen tragen.
 28	4	Gib ihnen nach ihrem Wirken, nach ihrem bösen Handeln; nach dem Werk ihrer Hände gib ihnen, lass ihre Vergeltung auf sie zurückfallen!
@@ -1430,7 +1430,7 @@
 88	2	HERR, Gott meiner Rettung, bei Tag habe ich geschrien, bei Nacht vor dir.
 88	3	Mein Gebet dringe vor dein Angesicht, neig dein Ohr meinem Aufschrei!
 88	4	Satt an Leid ist meine Seele, mein Leben hat das Totenreich erreicht.
-88	5	Man rechnet mich zu denen, die zur Grube fahren; ich gleiche einem Mann ohne Kraft,
+88	5	Man rechnet mich zu denen, die zur Grube hinabfahren; ich gleiche einem Mann ohne Kraft,
 88	6	frei unter den Toten, Erschlagenen gleich, die im Grab liegen, an die du nicht mehr denkst, abgeschnitten von deiner Hand.
 88	7	In die unterste Grube hast du mich gelegt, in Finsternis, in die Tiefen.
 88	8	Auf mir lastet dein Grimm, mit all deinen Brechern drückst du mich nieder. Sela
@@ -2424,7 +2424,7 @@
 143	4	So verschmachtet in mir mein Geist, mitten in mir erstarrt mein Herz.
 143	5	Ich gedenke der Tage der Vorzeit, sinne über all dein Wirken, dem Werk deiner Hände denke ich nach.
 143	6	Zu dir breite ich meine Hände aus, meine Seele lechzt nach dir wie erschöpftes Land. Sela
-143	7	Antworte mir schnell, HERR, mein Geist vergeht! Verbirg dein Angesicht nicht vor mir, sonst werde ich denen gleich, die zur Grube fahren.
+143	7	Antworte mir schnell, HERR, mein Geist vergeht! Verbirg dein Angesicht nicht vor mir, sonst werde ich denen gleich, die zur Grube hinabfahren.
 143	8	Lass mich am Morgen deine Güte hören, auf dich vertraue ich! Zeig mir den Weg, den ich gehen soll, zu dir erhebe ich meine Seele.
 143	9	Entreiss mich meinen Feinden, HERR, bei dir suche ich Deckung!
 143	10	Lehre mich zu tun, was du willst, du bist mein Gott! Dein guter Geist leite mich auf geradem Grund.
