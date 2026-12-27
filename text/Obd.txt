@@ -1,21 +1,21 @@
-1	1	Das Gesicht Obadjas. So spricht der Herr, HERR, zu Edom: Eine Kunde haben wir vom HERRN gehört, und ein Abgesandter ist unter die Völker ausgesandt: «Steht auf, und lasst uns gegen es aufstehen zum Krieg!»
-1	2	Siehe, klein habe ich dich gemacht unter den Völkern, verachtet bist du sehr.
-1	3	Der Hochmut deines Herzens hat dich getäuscht, der du wohnst in den Klüften der Klippe, in der Höhe, wo er sitzt, der in seinem Herzen sagt: «Wer bringt mich herab zur Erde?»
-1	4	Wenn du hoch horstest wie der Adler und wenn zwischen Sternen gesetzt ist dein Nest, von dort bringe ich dich herab, Ausspruch des HERRN.
-1	5	Wenn Diebe zu dir kämen, wenn Verheerer der Nacht — wie bist du zugrunde gerichtet! —, würden sie nicht stehlen, was ihnen genug ist? Wenn Weinleser zu dir kämen, würden sie nicht übrig lassen, was nachzupflücken ist?
-1	6	Wie ist Esau aufgespürt, durchsucht, was er aufbewahrt hat!
-1	7	Bis zur Grenzmarke haben dich fortgesandt alle Männer deines Bundes; getäuscht haben dich, bezwungen haben dich die Männer deines Friedens; dein Brot machen sie zur Fussangel unter dir. Keine Einsicht ist in ihm.
-1	8	Werde ich nicht an jenem Tag, Ausspruch des HERRN, die Weisen aus Edom vertilgen und die Einsicht vom Berg Esaus?
-1	9	Und deine Helden verzagen, Teman, damit jeder vom Berg Esaus ausgerottet wird durch das Töten.
-1	10	Wegen der Gewalttat an deinem Bruder Jakob bedeckt dich Scham, und du wirst ausgerottet für immer.
-1	11	Am Tag, da du abseits standest, am Tag, da fremde Leute seinen Wohlstand wegführten und die aus der Fremde in seine Tore kamen und um Jerusalem losten, warst auch du wie einer von ihnen.
-1	12	Und sieh nicht auf den Tag deines Bruders, auf den Tag seines Missgeschicks, und freu dich nicht über die Kinder Judas am Tag ihres Umkommens, und mach deinen Mund nicht gross am Tag der Bedrängnis.
-1	13	Komm nicht in das Tor meines Volkes am Tag ihres Verhängnisses; sieh nicht auch du auf sein Unglück am Tag seines Verhängnisses; und streck die Hand nicht aus nach seinem Wohlstand am Tag seines Verhängnisses.
-1	14	Und stell dich nicht an die Wegkreuzung, um seine Entronnenen auszurotten, und liefere seine Überlebenden nicht aus am Tag der Bedrängnis.
-1	15	Denn nahe ist der Tag des HERRN über alle Völker. Wie du getan hast, so wird dir getan; deine Vergeltung kehrt zurück auf dein Haupt.
-1	16	Denn wie ihr getrunken habt auf meinem heiligen Berg, so trinken alle Völker beständig; und sie trinken und schlucken und werden, als wären sie nie gewesen.
-1	17	Und auf dem Berg Zion wird Entrinnen sein, und er wird heilig sein; und das Haus Jakobs nimmt sein Erbe in Besitz.
-1	18	Und das Haus Jakobs wird ein Feuer und das Haus Josefs eine Flamme und das Haus Esaus zu Stoppeln, und sie brennen in ihnen und fressen sie; und keinen Überlebenden wird es geben vom Haus Esaus, denn der HERR hat geredet.
-1	19	Und der Negeb nimmt den Berg Esaus in Besitz und die Schefela die Philister; und sie nehmen das Feld Efraims in Besitz und das Feld Samarias, und Benjamin Gilead.
-1	20	Und die Verbannten dieses Heeres der Kinder Israels nehmen in Besitz, was den Kanaanitern gehört, bis Sarepta; und die Verbannten Jerusalems, die in Sefarad sind, nehmen die Städte des Negeb in Besitz.
-1	21	Und Retter steigen hinauf auf den Berg Zion, um den Berg Esaus zu richten; und das Königtum wird dem HERRN gehören.
+1	1	Die Schauung Obadjas. So spricht der Herr, HERR, über Edom: Eine Kunde haben wir vom HERRN gehört, ein Bote ist unter die Völker gesandt: «Auf! Lasst uns aufstehen gegen Edom zum Kampf!»
+1	2	Sieh, klein habe ich dich gemacht unter den Völkern, tief verachtet bist du.
+1	3	Der Hochmut deines Herzens hat dich getäuscht, der du in den Felsklüften wohnst, hoch droben deinen Sitz hast und sprichst in deinem Herzen: «Wer holt mich herunter zur Erde?»
+1	4	Baust du dein Nest auch hoch wie der Adler, setzt du es zwischen die Sterne: von dort hole ich dich herunter, spricht der HERR.
+1	5	Kämen Diebe über dich, Plünderer in der Nacht — wie bist du vernichtet! —, stählen sie nicht nur, so viel sie wollten? Kämen Weinleser über dich, liessen sie nicht eine Nachlese übrig?
+1	6	Wie ist Esau durchsucht, aufgestöbert, was er verborgen hielt!
+1	7	Bis an die Grenze haben dich fortgeschickt all deine Verbündeten; getäuscht haben dich und bezwungen deine Vertrauten; dein Brot machen sie zur Fussangel unter dir. Einsicht hat er keine.
+1	8	An jenem Tag, spricht der HERR, vertilge ich da nicht die Weisen aus Edom und die Einsicht aus dem Bergland Esaus?
+1	9	Deine Helden verzagen, Teman, damit jeder im Bergland Esaus ausgerottet wird durch das Morden.
+1	10	Wegen der Gewalttat an deinem Bruder Jakob bedeckt dich Schande, und ausgerottet wirst du für immer.
+1	11	Am Tag, als du abseits standest, am Tag, als Fremde seine Habe fortschleppten und Leute aus der Fremde in seine Tore drangen und um Jerusalem das Los warfen, da warst auch du wie einer von ihnen.
+1	12	Weide dich nicht am Tag deines Bruders, am Tag seines Elends! Freu dich nicht über die Kinder Judas am Tag ihres Untergangs! Tu nicht gross mit deinem Mund am Tag der Not!
+1	13	Dring nicht ins Tor meines Volkes am Tag ihres Verhängnisses! Weide auch du dich nicht an seinem Unglück am Tag seines Verhängnisses! Greif nicht nach seiner Habe am Tag seines Verhängnisses!
+1	14	Stell dich nicht an die Wegkreuzung, um seine Entronnenen auszurotten! Liefere nicht seine Überlebenden aus am Tag der Not!
+1	15	Denn nahe ist der Tag des HERRN über alle Völker. Wie du getan hast, so wird dir getan; deine Vergeltung fällt zurück auf dein Haupt.
+1	16	Denn wie ihr getrunken habt auf meinem heiligen Berg, so werden alle Völker trinken, immerfort; sie trinken und schlucken und werden, als wären sie nie gewesen.
+1	17	Auf dem Berg Zion wird es ein Entrinnen geben, und er wird heilig sein; das Haus Jakobs nimmt sein Erbe in Besitz.
+1	18	Das Haus Jakobs wird zum Feuer, das Haus Josef zur Flamme, das Haus Esaus zu Stoppeln; sie lodern in ihnen und fressen sie, und vom Haus Esaus bleibt kein Überlebender; denn der HERR hat geredet.
+1	19	Die vom Negeb nehmen das Bergland Esaus in Besitz und die von der Schefela die Philister; sie nehmen das Gebiet Efraims in Besitz und das Gebiet Samarias, und Benjamin nimmt Gilead.
+1	20	Die Verbannten dieses Heeres der Israeliten nehmen in Besitz, was den Kanaanitern gehört, bis nach Sarepta; und die Verbannten Jerusalems, die in Sefarad sind, nehmen die Städte des Negeb in Besitz.
+1	21	Retter ziehen hinauf auf den Berg Zion, um das Bergland Esaus zu richten. Und dem HERRN wird das Königtum gehören.
