@@ -1,56 +1,56 @@
-1	1	Die Bürde, die Habakuk, der Prophet, erschaute.
-1	2	Wie lange, HERR, rufe ich um Hilfe, und du hörst nicht? Ich schreie zu dir: «Gewalttat!», und du rettest nicht.
-1	3	Warum lässt du mich Unheil sehen und schaust auf Mühsal? Verheerung und Gewalttat sind vor mir, da ist Rechtsstreit, und Hader hebt sich.
-1	4	Darum erschlafft die Weisung, und für alle Zeit geht das Recht nicht hervor. Denn der Frevler umstellt den Gerechten; darum geht das Recht verzerrt hervor.
-1	5	Seht unter den Völkern und schaut, und staunt, staunt! Denn ein Wirken wirke ich in euren Tagen — ihr werdet es nicht glauben, wenn es erzählt wird.
-1	6	Denn siehe, ich lasse die Chaldäer aufstehen, das bittere und übereilte Volk, das hingeht in die weiten Räume der Erde, um Wohnungen in Besitz zu nehmen, die ihm nicht gehören.
-1	7	Schrecklich und furchtgebietend ist es; von ihm selbst gehen sein Recht und seine Erhabenheit hervor.
-1	8	Und rascher als Leoparden sind seine Rosse und schärfer als die Wölfe des Abends, und seine Reiter stieben heran, und seine Reiter kommen von ferne; sie fliegen wie der Adler, der eilt, um zu fressen.
-1	9	Allesamt kommt es zur Gewalttat; das Ungestüm ihres Angesichts ist ein Ostwind, und es sammelt Weggeführte ein wie Sand.
-1	10	Und es treibt Hohn mit Königen, und Herrscher sind ihm ein Gelächter; es lacht über jede Befestigung, häuft Staub auf und nimmt sie ein.
-1	11	Dann fährt es durch wie der Wind und zieht vorüber und verschuldet sich, es, dessen Kraft sein Gott ist.
-1	12	Bist du nicht von der Vorzeit her, HERR, mein Gott, mein Heiliger? Wir werden nicht sterben. HERR, zum Gericht hast du ihn gesetzt, und, Fels, zum Zurechtweisen hast du ihn gegründet.
-1	13	Zu rein sind deine Augen, um Böses zu sehen, und auf Mühsal schauen kannst du nicht. Warum schaust du auf die Treulosen, schweigst, wenn der Frevler den verschlingt, der gerechter ist als er?
-1	14	Und du machst den Menschen wie die Fische des Meeres, wie das, was sich regt, über das keiner herrscht.
-1	15	Allesamt holt er sie mit der Angel herauf, zerrt sie heran mit seinem Fangnetz und sammelt sie ein in seinem Wurfnetz; darum freut er sich und jauchzt.
-1	16	Darum bringt er seinem Fangnetz Schlachtopfer dar und räuchert seinem Wurfnetz; denn durch sie ist sein Anteil fett und sein Essen wohlgenährt.
-1	17	Soll er darum sein Fangnetz leeren und beständig Völker töten, ohne Mitleid zu haben?
-2	1	Auf meiner Wacht will ich stehen und mich aufstellen auf der Befestigung, und ich will ausspähen, um zu sehen, was er mit mir redet und was ich zurückgeben soll auf meine Zurechtweisung.
-2	2	Und der HERR antwortete mir und sagte: Schreib das Gesicht deutlich auf die Tafeln, damit der rennt, der darin liest.
-2	3	Denn noch gilt das Gesicht der bestimmten Zeit, und es faucht dem Ende zu und lügt nicht. Wenn es sich aufhält, halte Ausschau nach ihm; denn kommen wird es, es wird nicht verweilen.
+1	1	Der Lastspruch, den der Prophet Habakuk schaute.
+1	2	Wie lange, HERR, rufe ich um Hilfe, und du hörst nicht? Ich schreie zu dir: «Gewalt!» — und du rettest nicht.
+1	3	Warum lässt du mich Unheil sehen und siehst der Mühsal zu? Verheerung und Gewalt sind vor mir, Streit kommt auf, und Hader erhebt sich.
+1	4	Darum erlahmt die Weisung, und niemals kommt das Recht heraus. Denn der Frevler umzingelt den Gerechten; darum kommt das Recht verdreht heraus.
+1	5	Seht euch um unter den Völkern, schaut hin und staunt, ja staunt! Denn ein Werk wirke ich in euren Tagen — ihr werdet es nicht glauben, wenn man es erzählt.
+1	6	Denn siehe, ich lasse die Chaldäer aufstehen, das bittere und ungestüme Volk, das in die Weiten der Erde zieht, um Wohnstätten in Besitz zu nehmen, die ihm nicht gehören.
+1	7	Schrecklich ist es und gefürchtet; von ihm selbst kommt sein Recht und seine Hoheit.
+1	8	Schneller als Leoparden seine Rosse, wilder als Abendwölfe; seine Reiter sprengen heran, von ferne kommen seine Reiter; sie fliegen wie der Adler, der zum Frass eilt.
+1	9	Allesamt kommt es zur Gewalt, der Drang ihrer Gesichter: ein Ostwind; Gefangene rafft es zusammen wie Sand.
+1	10	Über Könige spottet es, Herrscher sind ihm ein Gelächter; es lacht über jede Festung, häuft Staub auf und nimmt sie ein.
+1	11	Dann fegt es dahin wie der Wind und zieht vorüber und macht sich schuldig — es, dessen Kraft sein Gott ist.
+1	12	Bist du nicht von der Vorzeit her, HERR, mein Gott, mein Heiliger? Wir werden nicht sterben. HERR, zum Gericht hast du ihn bestellt, du Fels, zum Strafen ihn bestimmt.
+1	13	Zu rein sind deine Augen, um Böses anzusehen, der Mühsal zusehen kannst du nicht. Warum siehst du den Treulosen zu, schweigst, wenn der Frevler den verschlingt, der gerechter ist als er?
+1	14	Du machst die Menschen den Fischen im Meer gleich, dem Getier, das sich regt und keinen Herrscher hat.
+1	15	Allesamt holt er sie mit der Angel herauf, zerrt sie fort in seinem Schleppnetz, rafft sie zusammen in seinem Wurfnetz; darum freut er sich und jubelt.
+1	16	Darum opfert er seinem Schleppnetz und räuchert seinem Wurfnetz; denn durch sie ist sein Anteil fett und seine Speise üppig.
+1	17	Soll er darum sein Schleppnetz leeren und immerfort Völker morden ohne Mitleid?
+2	1	Auf meiner Wacht will ich stehen und mich auf den Wall stellen; ich will ausspähen, um zu sehen, was er zu mir redet und was ich erwidern soll, wenn er mich zurechtweist.
+2	2	Da antwortete mir der HERR: Schreib die Schauung auf, deutlich auf die Tafeln, damit man sie im Laufen lesen kann.
+2	3	Denn noch gilt die Schauung der festgesetzten Zeit, sie eilt dem Ende zu und lügt nicht. Wenn sie zögert, so warte auf sie; denn sie kommt gewiss, sie säumt nicht.
 2	4	Siehe, vermessen, nicht redlich ist seine Seele in ihm; der Gerechte aber wird durch seine Verlässlichkeit leben.
-2	5	Und ja, der Wein ist treulos; ein anmassender Mann, und er weilt nicht, er, der seine Kehle weit macht wie das Totenreich und wie der Tod ist und nicht satt wird und zu sich versammelt alle Völker und zu sich zusammenschart alle Völker.
-2	6	Werden nicht diese alle über ihn ein Gleichnis anheben und eine Anspielung, Rätsel auf ihn? Und man wird sagen: Wehe dem, der mehrt, was nicht ihm gehört — wie lange? — und der Pfandgut schwer auf sich lädt!
-2	7	Werden nicht plötzlich aufstehen, die dich beissen, und aufwachen, die dich schlottern lassen? Und du wirst von ihnen geplündert werden.
-2	8	Weil du viele Völker erbeutet hast, wird dich der ganze Rest der Völker erbeuten, wegen des Blutes von Menschen und der Gewalttat am Land, an der Stadt und an allen, die in ihr wohnen.
-2	9	Wehe dem, der bösen Gewinn macht für sein Haus, um in der Höhe sein Nest zu setzen, um der Hand des Bösen entrissen zu werden!
-2	10	Scham hast du für dein Haus beraten: viele Völker wegzuschneiden; und du sündigst an deiner Seele.
-2	11	Denn der Stein wird aus der Wand schreien, und der Sparren aus dem Holz wird ihm antworten.
-2	12	Wehe dem, der eine Stadt mit Blut baut und eine Siedlung mit Unrecht feststehen lässt!
-2	13	Siehe, ist es nicht vom HERRN der Heerscharen, dass Völker sich erschöpfen für das Feuer und Völkerschaften für Leeres matt werden?
-2	14	Denn die Erde wird voll werden vom Erkennen der Herrlichkeit des HERRN, wie die Wasser das Meer bedecken.
-2	15	Wehe dem, der seinem Nächsten zu trinken gibt, der dein Gift beimengt, ja, ihn betrunken macht, um auf ihre Blösse zu schauen!
-2	16	Satt bist du geworden an Unehre statt an Herrlichkeit; trink auch du und zeig dich als Unbeschnittener! Es wendet sich um zu dir der Becher der Rechten des HERRN, und Unehre über Unehre auf deine Herrlichkeit!
-2	17	Denn die Gewalttat am Libanon wird dich bedecken, und die Verheerung des Viehs wird es zersplittern, wegen des Blutes von Menschen und der Gewalttat am Land, an der Stadt und an allen, die in ihr wohnen.
-2	18	Was nützt ein Schnitzbild, dass der, der es bildete, es zurechtgehauen hat, ein Gussbild und einer, der in Falschheit unterweist, dass, wer bildet, auf sein Gebildetes vertraut, indem er stumme Nichtse macht?
-2	19	Wehe dem, der zum Holz sagt: «Wach auf!», «Erwache!» zum schweigenden Stein! Das soll unterweisen? Siehe, es ist gefasst in Gold und Silber, und keinerlei Atem ist in seinem Innern.
-2	20	Der HERR aber ist in seinem heiligen Tempel. Still vor seinem Angesicht, ganze Erde!
+2	5	Ja, der Wein ist treulos; ein anmassender Mann kommt nicht zur Ruhe, er, der seinen Schlund aufsperrt wie das Totenreich und unersättlich ist wie der Tod, der alle Völker an sich rafft und alle Völker um sich schart.
+2	6	Werden nicht sie alle ein Spottlied auf ihn anstimmen, mit Anspielung und Rätseln gegen ihn? Man wird sagen: Wehe dem, der anhäuft, was ihm nicht gehört — wie lange noch? — und Pfänder schwer auf sich lädt!
+2	7	Werden nicht plötzlich aufstehen, die dich beissen, aufwachen, die dich erschüttern? Dann wirst du ihnen zur Beute.
+2	8	Weil du viele Völker ausgeplündert hast, wird der ganze Rest der Völker dich ausplündern, wegen des Bluts der Menschen und der Gewalt am Land, an der Stadt und an allen, die darin wohnen.
+2	9	Wehe dem, der für sein Haus bösen Gewinn macht, um hoch droben sein Nest zu setzen, um der Hand des Unheils zu entrinnen!
+2	10	Schmach hast du deinem Haus ersonnen: viele Völker auszurotten; und du versündigst dich an deinem Leben.
+2	11	Denn der Stein schreit aus der Mauer, und der Sparren im Gebälk gibt ihm Antwort.
+2	12	Wehe dem, der eine Stadt mit Blut baut und sie mit Unrecht gründet!
+2	13	Siehe, kommt das nicht vom HERRN der Heerscharen, dass Völker sich erschöpfen für das Feuer und Völkerschaften für nichts matt werden?
+2	14	Denn die Erde wird voll werden von der Erkenntnis der Herrlichkeit des HERRN, wie die Wasser das Meer bedecken.
+2	15	Wehe dem, der seinem Nächsten zu trinken gibt, deine Glut beimischt, ja ihn trunken macht, um auf ihre Blösse zu schauen!
+2	16	Satt bist du an Schande statt an Herrlichkeit; trink auch du und entblösse dich als Unbeschnittener! Reihum kommt an dich der Becher in der Rechten des HERRN, und Schande über Schande auf deine Herrlichkeit!
+2	17	Denn die Gewalt am Libanon wird dich bedecken und die Verheerung der Tiere sie zerschmettern, wegen des Bluts der Menschen und der Gewalt am Land, an der Stadt und an allen, die darin wohnen.
+2	18	Was nützt ein Schnitzbild, dass sein Bildner es geschnitzt hat, ein gegossenes Bild, ein Lehrer der Lüge, dass der Bildner auf sein Gebilde vertraut und stumme Nichtse macht?
+2	19	Wehe dem, der zum Holz sagt: «Wach auf!», «Erwache!» zum schweigenden Stein! Der soll lehren? Siehe, in Gold und Silber ist er gefasst, und kein Atem ist in seinem Innern.
+2	20	Der HERR aber ist in seinem heiligen Tempel: Still vor ihm, ganze Erde!
 3	1	Ein Gebet. Von Habakuk, dem Propheten. Auf Schigjonot.
-3	2	HERR, ich habe die Kunde von dir gehört, ich fürchte mich. HERR, dein Wirken — inmitten der Jahre erhalte es am Leben, inmitten der Jahre tu es kund; in der Erregung gedenke des Erbarmens!
-3	3	Gott kam von Teman, der Heilige vom Bergland Paran. Sela Seine Hoheit bedeckte den Himmel, und von seinem Lob war die Erde voll.
-3	4	Und ein Schein war da wie das Licht, Strahlen hatte er von seiner Hand her, und dort war die Verborgenheit seiner Stärke.
-3	5	Vor ihm her ging die Pest, und der Funke zog aus, ihm auf dem Fuss.
-3	6	Er stand und erschütterte die Erde, er sah und liess die Völker auffahren; da zersprangen die ewigen Berge, es kauerten die Hügel der Urzeit — ihm gehören die Züge der Urzeit.
-3	7	Unter Unheil sah ich die Zelte Kuschans, es erregten sich die Zeltbahnen des Landes Midian.
-3	8	Ist der HERR gegen die Ströme entbrannt, war gegen die Ströme dein Zorn, gegen das Meer dein Rasen, dass du auf deinen Rossen rittest, auf deinen Wagen der Rettung?
-3	9	In Blösse wurde dein Bogen entblösst — Eide sind die Stäbe der Rede. Sela Zu Strömen spaltetest du die Erde.
-3	10	Es sahen dich die Berge und wanden sich, ein Wolkenbruch von Wassern zog vorüber; die Urflut liess ihre Stimme ertönen, hoch hob sie ihre Hände.
-3	11	Sonne, Mond blieben stehen in der Wohnstatt; beim Licht deiner Pfeile gingen sie einher, beim Schein des Blitzes deines Speers.
-3	12	In Entrüstung bist du über die Erde geschritten, im Zorn hast du die Völker gedroschen.
-3	13	Du zogst aus zur Rettung deines Volkes, zur Rettung deines Gesalbten; du hast das Haupt vom Haus des Frevlers niedergestreckt, den Grund blossgelegt bis an den Hals. Sela
-3	14	Du hast mit seinen Stäben das Haupt seiner Krieger durchstochen; sie stürmten heran, mich zu zerstreuen; ihr Frohlocken war, als gälte es, den Elenden im Verborgenen zu fressen.
-3	15	Du tratst durchs Meer mit deinen Rossen, durch das Wallen vieler Wasser.
-3	16	Ich hörte es, und mein Leib erregte sich, beim Klang gellten meine Lippen; Fäulnis kommt in meine Knochen, und wo ich stehe, errege ich mich — dass ich ruhen soll am Tag der Bedrängnis, wenn er heraufkommt über das Volk, das uns überfällt.
-3	17	Denn der Feigenbaum wird nicht blühen, und kein Ertrag ist an den Weinstöcken; zur Täuschung wird das Werk des Ölbaums, und die Gefilde bringen keine Speise hervor; weggeschnitten aus der Hürde sind die Schafe, und keine Rinder sind in den Ställen.
-3	18	Ich aber will frohlocken im HERRN, will jauchzen über den Gott meiner Rettung.
-3	19	GOTT, der Herr, ist meine Tapferkeit; er macht meine Füsse wie die der Hirschkühe und lässt mich auf meinen Bergrücken schreiten. Dem Chormeister. Mit meinem Saitenspiel.
+3	2	HERR, ich habe die Kunde von dir gehört, ich fürchte mich. HERR, dein Werk — belebe es inmitten der Jahre, inmitten der Jahre mach es kund; im Zorn gedenke des Erbarmens!
+3	3	Gott kam von Teman, der Heilige vom Bergland Paran. Sela Seine Hoheit bedeckte den Himmel, die Erde war voll von seinem Lob.
+3	4	Ein Glanz war da wie das Licht, Strahlen gingen aus von seiner Hand, und dort lag seine Stärke verborgen.
+3	5	Vor ihm her ging die Pest, die Seuche folgte ihm auf dem Fuss.
+3	6	Er trat hin und erschütterte die Erde, er blickte hin und scheuchte die Völker auf; da zerbarsten die ewigen Berge, die uralten Hügel sanken nieder — uralt sind seine Bahnen.
+3	7	Ich sah die Zelte Kuschans im Unheil, die Zeltdecken im Land Midian bebten.
+3	8	Entbrannte der HERR gegen die Ströme, galt den Strömen dein Zorn, dem Meer dein Wüten, dass du daherfuhrst auf deinen Rossen, auf deinen Wagen der Rettung?
+3	9	Nackt und bloss war dein Bogen — Eide sind die Stäbe der Rede. Sela Zu Strömen spaltetest du die Erde.
+3	10	Die Berge sahen dich und wanden sich, ein Wolkenbruch von Wassern zog vorüber; die Urflut erhob ihre Stimme, reckte ihre Hände empor.
+3	11	Sonne und Mond blieben stehen in ihrer Wohnstatt; beim Licht deiner Pfeile zogen sie dahin, beim Glanz deines blitzenden Speers.
+3	12	Im Grimm bist du über die Erde geschritten, im Zorn hast du die Völker gedroschen.
+3	13	Du zogst aus zur Rettung deines Volkes, zur Rettung deines Gesalbten; du zerschmettertest das Haupt vom Haus des Frevlers, legtest den Grund bloss bis an den Hals. Sela
+3	14	Mit seinen Stäben durchbohrtest du das Haupt seiner Krieger, die heranstürmten, mich zu zerstreuen; ihr Frohlocken war, als könnten sie den Elenden im Versteck fressen.
+3	15	Du stampftest mit deinen Rossen durchs Meer, durch das Schäumen der grossen Wasser.
+3	16	Ich hörte es, und mein Leib bebte, beim Schall zitterten meine Lippen; Fäulnis dringt in meine Knochen, wo ich stehe, bebe ich — dass ich ruhen soll am Tag der Not, der heraufzieht über das Volk, das uns überfällt.
+3	17	Denn der Feigenbaum blüht nicht, die Reben bleiben ohne Frucht; der Ertrag des Ölbaums trügt, die Äcker bringen keine Nahrung hervor; aus dem Pferch sind die Schafe weggerafft, in den Ställen ist kein Rind.
+3	18	Ich aber will frohlocken im HERRN, will jubeln über den Gott meiner Rettung.
+3	19	GOTT, der Herr, ist meine Heldenkraft; er macht meine Füsse den Hirschkühen gleich und lässt mich schreiten auf meinen Höhen. Dem Chormeister. Mit meinem Saitenspiel.
