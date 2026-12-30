@@ -1,722 +1,722 @@
 0	1	Vieles und Grosses ist uns durch das Gesetz und die Propheten
-0	2	und durch die anderen, die auf sie gefolgt sind, gegeben worden;
-0	3	dafür muss man Israel anerkennen, für seine Erziehung und Weisheit.
-0	4	Und nicht nur die Lesenden selbst müssen zu Erfahrenen werden,
-0	5	sondern auch denen ausserhalb müssen die Freunde des Lernens verwendbar sein können,
-0	6	redend und schreibend.
-0	7	Mein Grossvater Jesus, der sich selbst in höherem Mass
-0	8	der Lesung des Gesetzes
-0	9	und der Propheten
-0	10	und der anderen väterlichen Bücher gegeben
-0	11	und sich darin eine beträchtliche Gewöhnung gesichert hatte,
-0	12	wurde auch selbst dahin geführt, etwas von dem abzufassen, was zu Erziehung und Weisheit gehört,
-0	13	damit die Freunde des Lernens, wenn sie auch in diesem bewandert sind,
-0	14	noch viel mehr hinzufügen durch die Lebensweise im Gesetz.
-0	15	Ihr seid also gebeten,
-0	16	mit Wohlwollen und Achthaben
-0	17	die Lesung zu halten
-0	18	und zu verzeihen,
-0	19	wo es scheinen mag, dass wir
-0	20	bei manchem, worauf in der Übersetzung Hingabe verwandt worden ist, in einigen der Ausdrücke ohne Kraft sind.
+0	2	und durch die anderen, die auf sie folgten, gegeben worden;
+0	3	dafür ist Israel um seiner Erziehung und Weisheit willen zu rühmen.
+0	4	Und nicht nur die Leser selbst sollen kundig werden,
+0	5	sondern die Lernbegierigen sollen auch denen draussen nützen können,
+0	6	im Reden wie im Schreiben.
+0	7	Mein Grossvater Jesus hatte sich ganz besonders
+0	8	dem Lesen des Gesetzes,
+0	9	der Propheten
+0	10	und der anderen Bücher der Väter gewidmet
+0	11	und darin grosse Vertrautheit erworben;
+0	12	so drängte es auch ihn, selbst etwas über Erziehung und Weisheit zu verfassen,
+0	13	damit die Lernbegierigen sich auch dies zu eigen machen
+0	14	und durch ein Leben nach dem Gesetz noch viel weiter vorankommen.
+0	15	So seid ihr denn gebeten,
+0	16	mit Wohlwollen und Aufmerksamkeit
+0	17	zu lesen
+0	18	und Nachsicht zu üben,
+0	19	wo wir etwa
+0	20	bei manchem, worauf wir beim Übersetzen viel Mühe verwandt haben, in einzelnen Ausdrücken kraftlos erscheinen.
 0	21	Denn es hat nicht die gleiche Kraft,
-0	22	was in sich selbst auf Hebräisch gesagt ist, wenn es in eine andere Sprache hinübergeführt wird.
-0	23	Nicht nur dies aber,
-0	24	sondern auch das Gesetz selbst und die Weissagungen
+0	22	was ursprünglich hebräisch gesagt ist, wenn es in eine andere Sprache übertragen wird.
+0	23	Und nicht nur hier ist es so:
+0	24	Auch das Gesetz selbst, die Prophetenbücher
 0	25	und die übrigen Bücher
-0	26	haben keine kleine Verschiedenheit, wenn sie in sich selbst gesagt werden.
-0	27	Denn im achtunddreissigsten Jahr unter dem König Euergetes
-0	28	kam ich nach Ägypten und verweilte dort,
-0	29	und ich fand ein Exemplar von nicht kleiner Erziehung.
-0	30	Da erachtete ich es als höchst nötig, auch selbst einigen Fleiss und einige Hingabe aufzubringen, um dieses Buch zu übersetzen;
-0	31	und ich brachte viel Schlaflosigkeit und Erfahrung auf
-0	32	in dem Abstand der Zeit,
-0	33	um das Buch bis an die Grenze zu führen und herauszugeben,
-0	34	auch für die, die in der Fremdlingschaft Freunde des Lernens sein wollen,
-0	35	die ihren Charakter zuvor zurüsten,
-0	36	ihr Leben im Gesetz zu führen.
-1	1	Alle Weisheit ist vom Herrn, und bei ihm ist sie für immer.
-1	2	Den Sand der Meere und die Tropfen des Regens und die Tage der Ewigkeit, wer wird sie zählen?
-1	3	Die Höhe des Himmels und die Breite der Erde und den Abgrund und die Weisheit, wer wird ihnen nachspüren?
-1	4	Früher als alles ist die Weisheit geschaffen und die Einsicht der Klugheit von Ewigkeit her.
-1	6	Die Wurzel der Weisheit, wem wurde sie offenbart, und ihre Gewitztheit, wer hat sie erkannt?
-1	8	Einer ist weise, sehr furchtbar, der auf seinem Thron sitzt.
-1	9	Der Herr selbst hat sie geschaffen und hat sie gesehen und gezählt und hat sie ausgegossen über alle seine Werke,
-1	10	bei allem Fleisch nach seinem Geben, und er hat die, die ihn lieben, mit ihr versorgt.
-1	11	Die Furcht des Herrn ist Ansehen und Ruhm und Fröhlichkeit und ein Kranz des Jauchzens.
-1	12	Die Furcht des Herrn erfreut das Herz und gibt Fröhlichkeit und Freude und Länge der Tage.
-1	13	Dem, der den Herrn fürchtet, wird es zuletzt gut gehen, und am Tag seines Todes wird er gesegnet werden.
-1	14	Der Anfang der Weisheit ist, den Herrn zu fürchten, und mit den Treuen wurde sie im Mutterschoss mitgeschaffen.
-1	15	Bei den Menschen hat sie genistet, ein Grund der Ewigkeit, und ihren Nachkommen wird sie anvertraut werden.
-1	16	Die Sättigung der Weisheit ist, den Herrn zu fürchten, und sie macht sie betrunken von ihren Früchten.
-1	17	Ihr ganzes Haus wird sie mit Begehrtem füllen und die Speicher mit ihrem Ertrag.
-1	18	Der Kranz der Weisheit ist die Furcht des Herrn; sie lässt Frieden und Gesundheit, die heil macht, wieder aufblühen.
-1	19	Und er hat sie gesehen und gezählt; Erfahrung und Wissen der Einsicht hat er herabregnen lassen, und das Ansehen derer, die sie festhalten, hat er erhöht.
-1	20	Die Wurzel der Weisheit ist, den Herrn zu fürchten, und ihre Zweige sind Länge der Tage.
-1	22	Ungerechtes Aufbrausen kann nicht gerecht gesprochen werden; denn der Ausschlag seines Aufbrausens ist sein Fall.
-1	23	Eine Zeit lang hält sich der Langmütige, und später spriesst ihm Fröhlichkeit auf.
-1	24	Eine Zeit lang verbirgt er seine Worte, und die Lippen vieler werden seine Einsicht erzählen.
-1	25	In den Schätzen der Weisheit sind Gleichnisse der Erfahrung, ein Gräuel aber ist dem Sünder die Gottesverehrung.
-1	26	Begehrst du Weisheit, so bewahre die Gebote, und der Herr wird dich mit ihr versorgen.
-1	27	Denn Weisheit und Erziehung ist die Furcht des Herrn, und sein Wohlgefallen sind Glaube und Sanftmut.
-1	28	Sei der Furcht des Herrn nicht ungehorsam, und tritt nicht zu ihm herzu mit geteiltem Herzen.
-1	29	Heuchle nicht im Mund der Menschen, und hab acht auf deine Lippen.
-1	30	Erhöhe dich nicht selbst, damit du nicht fällst und Unehre über deine Seele bringst, und der Herr wird dein Verborgenes offenbaren und dich mitten in der Versammlung niederwerfen, weil du nicht zur Furcht des Herrn herzugetreten bist und dein Herz voll Arglist ist.
-2	1	Kind, wenn du herzutrittst, dem Herrn zu dienen, bereite deine Seele für die Versuchung.
-2	2	Begradige dein Herz und bleib standhaft, und eile nicht in der Zeit der Trübsal.
-2	3	Hange ihm an und fall nicht ab, damit du zuletzt wächst.
-2	4	Alles, was über dich gebracht wird, nimm auf, und in den Wechselfällen deiner Niedrigkeit sei langmütig.
-2	5	Denn im Feuer wird Gold geprüft und Menschen, die willkommen sind, im Glutofen der Niedrigkeit.
-2	6	Glaube ihm, und er wird sich deiner annehmen; begradige deine Wege und hoffe auf ihn.
-2	7	Die ihr den Herrn fürchtet, wartet auf seine Güte, und weicht nicht ab, damit ihr nicht fallt.
-2	8	Die ihr den Herrn fürchtet, glaubt ihm, und euer Lohn wird nicht ausbleiben.
-2	9	Die ihr den Herrn fürchtet, hofft auf Gutes und auf ewige Fröhlichkeit und Güte.
-2	10	Blickt die alten Geschlechter an und seht: Wer hat dem Herrn geglaubt und ist zuschanden geworden? Oder wer ist in seiner Furcht geblieben und wurde verlassen? Oder wer hat ihn angerufen, und er hat über ihn hinweggesehen?
-2	11	Denn barmherzig und gnädig ist der Herr, und er vergibt Sünden und rettet in der Zeit der Bedrängnis.
-2	12	Wehe den verzagten Herzen und den schlaffen Händen und dem Sünder, der zwei Pfade betritt!
-2	13	Wehe dem schlaffen Herzen, denn es glaubt nicht; darum wird es nicht geschirmt werden.
-2	14	Wehe euch, die ihr das Ausharren verloren habt! Und was werdet ihr tun, wenn der Herr besucht?
-2	15	Die den Herrn fürchten, werden seinen Worten nicht ungehorsam sein, und die ihn lieben, werden seine Wege bewahren.
-2	16	Die den Herrn fürchten, werden sein Wohlgefallen suchen, und die ihn lieben, werden mit dem Gesetz gefüllt werden.
-2	17	Die den Herrn fürchten, werden ihre Herzen bereiten und vor ihm ihre Seelen beugen.
-2	18	Wir wollen fallen in die Hände des Herrn und nicht in die Hände der Menschen; denn wie seine Grösse ist, so ist auch seine Güte.
-3	1	Hört auf mich, den Vater, Kinder, und tut so, damit ihr gerettet werdet.
-3	2	Denn der Herr hat den Vater über die Kinder verherrlicht und das Recht der Mutter über die Söhne fest werden lassen.
+0	26	lauten in der Ursprache nicht wenig anders.
+0	27	Als ich nämlich im achtunddreissigsten Jahr unter König Euergetes
+0	28	nach Ägypten kam und mich dort eine Zeit lang aufhielt,
+0	29	fand ich eine Abschrift, die nicht wenig Erziehung enthält.
+0	30	Da hielt ich es für dringend geboten, auch meinerseits etwas Eifer und Mühe daranzusetzen, dieses Buch zu übersetzen.
+0	31	Viele durchwachte Nächte und viel Sachverstand habe ich
+0	32	in all der Zeit aufgewandt,
+0	33	um das Buch zu vollenden und herauszugeben,
+0	34	auch für die in der Fremde, die lernen wollen
+0	35	und ihre Sitten zuvor darauf einrichten,
+0	36	nach dem Gesetz zu leben.
+1	1	Alle Weisheit kommt vom Herrn, bei ihm ist sie für immer.
+1	2	Den Sand der Meere, die Tropfen des Regens, die Tage der Ewigkeit — wer kann sie zählen?
+1	3	Die Höhe des Himmels, die Breite der Erde, den Abgrund und die Weisheit — wer kann sie ergründen?
+1	4	Vor allem, was ist, wurde die Weisheit geschaffen, kluge Einsicht von Ewigkeit her.
+1	6	Die Wurzel der Weisheit, wem wurde sie offenbart? Ihre Künste, wer hat sie erkannt?
+1	8	Einer ist weise und sehr zu fürchten, er sitzt auf seinem Thron.
+1	9	Der Herr selbst hat sie geschaffen, hat sie gesehen und gezählt und über all seine Werke ausgegossen,
+1	10	bei allem Fleisch nach dem Mass seiner Gabe, und denen, die ihn lieben, hat er sie reich geschenkt.
+1	11	Die Furcht des Herrn ist Ehre und Ruhm, ist Fröhlichkeit und ein Kranz des Jubels.
+1	12	Die Furcht des Herrn erfreut das Herz, sie gibt Fröhlichkeit, Freude und Länge der Tage.
+1	13	Wer den Herrn fürchtet, dem wird es am Ende gut gehen, am Tag seines Todes wird er gesegnet.
+1	14	Der Anfang der Weisheit ist, den Herrn zu fürchten; mit den Treuen wurde sie schon im Mutterschoss geschaffen.
+1	15	Bei den Menschen hat sie ihr Nest gebaut, einen ewigen Grund, und ihren Nachkommen wird sie anvertraut.
+1	16	Die Fülle der Weisheit ist, den Herrn zu fürchten; sie berauscht sie mit ihren Früchten.
+1	17	Das ganze Haus füllt sie ihnen mit Köstlichem, die Speicher mit ihrem Ertrag.
+1	18	Der Kranz der Weisheit ist die Furcht des Herrn, sie lässt Frieden aufblühen und Gesundheit, die heilt.
+1	19	Er hat sie gesehen und gezählt, hat Erfahrung und einsichtiges Wissen herabregnen lassen und die Ehre derer erhöht, die an ihr festhalten.
+1	20	Die Wurzel der Weisheit ist, den Herrn zu fürchten, ihre Zweige sind Länge der Tage.
+1	22	Wer ungerecht aufbraust, kann nicht gerecht gesprochen werden, denn das Gewicht seines Aufbrausens bringt ihn zu Fall.
+1	23	Eine Zeit lang hält der Langmütige aus, dann spriesst ihm Fröhlichkeit auf.
+1	24	Eine Zeit lang behält er seine Worte für sich, dann erzählen die Lippen vieler von seiner Einsicht.
+1	25	In den Schatzkammern der Weisheit liegen Sprüche voll Erfahrung, doch dem Sünder ist die Ehrfurcht vor Gott ein Gräuel.
+1	26	Verlangst du nach Weisheit, so halte die Gebote, und der Herr wird sie dir reich schenken.
+1	27	Denn die Furcht des Herrn ist Weisheit und Erziehung, an Glauben und Sanftmut hat er Wohlgefallen.
+1	28	Widersetze dich nicht der Furcht des Herrn, komm nicht mit geteiltem Herzen zu ihm!
+1	29	Heuchle nicht, wenn du mit Menschen redest, gib acht auf deine Lippen!
+1	30	Erhöhe dich nicht selbst, sonst fällst du und bringst Schande über dich; der Herr wird aufdecken, was du verbirgst, und dich mitten in der Versammlung niederwerfen, weil du nicht zur Furcht des Herrn gekommen bist und dein Herz voll Arglist ist.
+2	1	Kind, trittst du in den Dienst des Herrn, so mach deine Seele bereit für die Prüfung.
+2	2	Richte dein Herz gerade und bleib standhaft, überstürze nichts zur Zeit der Trübsal.
+2	3	Halte fest an ihm und fall nicht ab, damit du am Ende gedeihst.
+2	4	Was immer über dich kommt, nimm es an, in den Wechselfällen deiner Niedrigkeit hab Geduld.
+2	5	Denn im Feuer wird das Gold geprüft, die Menschen, die ihm gefallen, im Glutofen der Niedrigkeit.
+2	6	Glaube ihm, so nimmt er sich deiner an; richte deine Wege gerade und hoffe auf ihn.
+2	7	Die ihr den Herrn fürchtet, wartet auf seine Güte, weicht nicht ab, sonst fallt ihr!
+2	8	Die ihr den Herrn fürchtet, glaubt ihm, so bleibt euer Lohn nicht aus.
+2	9	Die ihr den Herrn fürchtet, hofft auf Gutes, auf ewige Fröhlichkeit und Güte.
+2	10	Blickt auf die Geschlechter von einst und seht: Wer glaubte dem Herrn und wurde zuschanden? Wer blieb in seiner Furcht und wurde verlassen? Wer rief ihn an und wurde von ihm übergangen?
+2	11	Denn barmherzig und gnädig ist der Herr, er vergibt Sünden und rettet zur Zeit der Bedrängnis.
+2	12	Wehe den verzagten Herzen, den schlaffen Händen, dem Sünder, der auf zwei Pfaden geht!
+2	13	Wehe dem schlaffen Herzen, denn es glaubt nicht; darum findet es keinen Schutz.
+2	14	Wehe euch, die ihr das Ausharren verloren habt! Was wollt ihr tun, wenn der Herr zur Heimsuchung kommt?
+2	15	Die den Herrn fürchten, widersetzen sich seinen Worten nicht, und die ihn lieben, halten sich an seine Wege.
+2	16	Die den Herrn fürchten, suchen, was ihm gefällt, und die ihn lieben, sättigen sich am Gesetz.
+2	17	Die den Herrn fürchten, machen ihre Herzen bereit und demütigen sich vor ihm.
+2	18	Lasst uns in die Hände des Herrn fallen und nicht in die Hände der Menschen; denn wie seine Grösse, so auch seine Güte.
+3	1	Kinder, hört auf mich, euren Vater, handelt danach, damit ihr gerettet werdet!
+3	2	Denn der Herr hat den Vater bei den Kindern zu Ehren gebracht und der Mutter ihr Recht an den Söhnen gefestigt.
 3	3	Wer den Vater ehrt, schafft Sühne für Sünden,
-3	4	und wie einer, der Schätze anhäuft, ist, wer seine Mutter verherrlicht.
-3	5	Wer den Vater ehrt, wird durch Kinder fröhlich werden, und am Tag seines Gebets wird er erhört werden.
-3	6	Wer den Vater verherrlicht, wird seine Tage verlängern, und wer auf den Herrn hört, wird seine Mutter ausruhen lassen,
-3	7	und wie Gebietern wird er als Sklave denen dienen, die ihn gezeugt und geboren haben.
-3	8	In Werk und Wort ehre deinen Vater, damit Segen von ihm über dich komme.
-3	9	Denn der Segen des Vaters macht die Häuser der Kinder fest, der Fluch der Mutter aber entwurzelt die Grundmauern.
-3	10	Verherrliche dich nicht in der Unehre deines Vaters; denn die Unehre des Vaters ist dir kein Ansehen.
-3	11	Denn das Ansehen eines Menschen kommt aus der Ehre seines Vaters, und eine Schmach für die Kinder ist eine Mutter ohne Ansehen.
-3	12	Kind, nimm dich deines Vaters an in seinem Alter, und betrübe ihn nicht in seinem Leben.
-3	13	Und wenn es ihm auch an Einsicht mangelt, verzeih, und entehre ihn nicht in all deiner Stärke.
-3	14	Denn das Almosen am Vater wird nicht vergessen werden, und anstelle von Sünden wird es dir hinzugebaut werden.
-3	15	Am Tag deiner Bedrängnis wird man sich an dich erinnern; wie schönes Wetter auf Reif, so werden sich deine Sünden auflösen.
-3	16	Wie ein Lästerer ist, wer den Vater verlässt, und verflucht vom Herrn, wer seine Mutter zum Zorn reizt.
-3	17	Kind, in Sanftmut führe deine Werke durch, und von einem willkommenen Menschen wirst du geliebt werden.
-3	18	Je grösser du bist, desto mehr erniedrige dich selbst, und vor dem Herrn wirst du Gnade finden.
-3	20	Denn gross ist die Mächtigkeit des Herrn, und von den Niedrigen wird er verherrlicht.
-3	21	Was zu schwierig für dich ist, suche nicht, und was zu stark für dich ist, dem forsche nicht nach.
-3	22	Was dir angeordnet ist, das überdenke; denn du hast keinen Bedarf an dem Verborgenen.
-3	23	In dem, was über deine Werke hinausgeht, treibe nichts Vorwitziges; denn mehr als die Einsicht der Menschen ist dir gezeigt worden.
-3	24	Denn viele hat ihre Annahme irregeführt, und eine böse Vermutung hat ihr Denken ausgleiten lassen.
-3	26	Ein hartes Herz wird zuletzt Böses erleiden, und wer die Gefahr liebt, wird in ihr umkommen.
-3	27	Ein hartes Herz wird von Mühen beschwert werden, und der Sünder wird Sünde zu Sünden hinzufügen.
-3	28	Für die Trübsal des Hochmütigen gibt es nichts, das heil macht; denn ein Gewächs der Schlechtigkeit ist in ihm verwurzelt.
-3	29	Das Herz des Verständigen wird ein Gleichnis überdenken, und das Ohr eines Hörers ist die Begierde des Weisen.
-3	30	Wasser wird ein flammendes Feuer löschen, und Almosen wird Sühne schaffen für Sünden.
-3	31	Wer Gnade vergilt, gedenkt dessen, was danach kommt, und zur Zeit seines Falls wird er Rückhalt finden.
-4	1	Kind, enthalte dem Armen das Leben nicht vor, und lass notleidende Augen nicht warten.
-4	2	Eine hungernde Seele betrübe nicht, und reize einen Mann in seiner Ratlosigkeit nicht zum Zorn.
-4	3	Ein zum Zorn gereiztes Herz verwirre nicht noch mehr, und lass das Geben für den, der seiner bedarf, nicht auf sich warten.
-4	4	Einen bedrängten Bittsteller weise nicht zurück, und wende dein Angesicht nicht ab vom Armen.
-4	5	Vom Flehenden wende das Auge nicht ab, und gib einem Menschen keinen Raum, dich zu verfluchen.
-4	6	Denn verflucht er dich in der Bitterkeit seiner Seele, so wird der, der ihn gemacht hat, sein Flehen erhören.
-4	7	Mach dich der Versammlung liebenswert, und vor einem Grossen erniedrige dein Haupt.
-4	8	Neige dem Armen dein Ohr und antworte ihm Friedliches in Sanftmut.
-4	9	Reiss den, der Unrecht leidet, heraus aus der Hand dessen, der Unrecht tut, und werde nicht kleinmütig, wenn du richtest.
-4	10	Werde den Waisen wie ein Vater und an Stelle eines Mannes ihrer Mutter, und du wirst sein wie ein Sohn des Höchsten, und er wird dich mehr lieben als deine Mutter.
-4	11	Die Weisheit hat ihre Söhne erhöht, und sie fasst die, die sie suchen.
-4	12	Wer sie liebt, liebt das Leben, und die in der Frühe zu ihr kommen, werden mit Fröhlichkeit gefüllt werden.
-4	13	Wer sie festhält, wird Ansehen erben, und wo er hineingeht, segnet der Herr.
-4	14	Die ihr dienen, werden dem Heiligen Dienst tun, und die sie lieben, liebt der Herr.
-4	15	Wer ihr gehorcht, wird Völker richten, und wer auf sie achthat, wird vertrauend wohnen.
-4	16	Wenn er glaubt, wird er sie erben, und seine Geschlechter werden in Besitznahme sein.
-4	17	Denn auf gewundenen Wegen wird sie zuerst mit ihm gehen, Furcht und Verzagtheit wird sie über ihn bringen und ihn quälen mit ihrer Erziehung, bis sie seiner Seele glaubt, und sie wird ihn versuchen mit ihren Satzungen.
-4	18	Und wieder wird sie auf geradem Weg zu ihm zurückkommen und ihn fröhlich machen und ihm ihr Verborgenes offenbaren.
-4	19	Wenn er sich verirrt, wird sie ihn verlassen und ihn in die Hände seines Falls ausliefern.
-4	20	Bewahre die Zeit und hüte dich vor Bösem, und schäme dich nicht um deiner Seele willen.
-4	21	Denn es gibt eine Scham, die Sünde bringt, und es gibt eine Scham, die Ansehen und Gnade ist.
-4	22	Nimm kein Angesicht an gegen deine Seele, und scheue dich nicht zu deinem Fall.
-4	23	Hindere kein Wort zur Zeit des Bedarfs.
-4	24	Denn am Wort wird Weisheit erkannt und Erziehung am Wort der Zunge.
-4	25	Widersprich nicht der Wahrheit, und über deine Unerzogenheit sei beschämt.
-4	26	Schäme dich nicht, deine Sünden zu bekennen, und tu der Strömung des Stromes nicht Gewalt an.
-4	27	Und breite dich nicht unter einem törichten Menschen aus, und nimm das Angesicht eines Mächtigen nicht an.
-4	28	Bis zum Tod kämpfe für die Wahrheit, und der Herr Gott wird für dich Krieg führen.
-4	29	Werde nicht kühn mit deiner Zunge und dumpf und schlaff in deinen Werken.
-4	30	Sei nicht wie ein Löwe in deinem Haus und launisch unter deinen Hausknechten.
-4	31	Deine Hand sei nicht ausgestreckt zum Nehmen und beim Zurückgeben zusammengezogen.
-5	1	Richte dein Augenmerk nicht auf dein Geld, und sag nicht: «Ich habe, was genügt.»
-5	2	Folge nicht deiner Seele und deiner Stärke, in den Begierden deines Herzens zu gehen.
-5	3	Und sag nicht: «Wer wird Mächtiger sein über mich?» Denn der Herr wird gewiss rächen.
-5	4	Sag nicht: «Ich habe gesündigt, und was ist mir geschehen?» Denn der Herr ist langmütig.
-5	5	Was die Sühnung angeht, sei nicht furchtlos, dass du Sünde zu Sünden hinzufügst.
-5	6	Und sag nicht: «Sein Erbarmen ist gross, für die Schar meiner Sünden wird er Sühne schaffen»; denn Güte und Zorn sind bei ihm, und auf den Sündern wird sein Grimm ruhen.
-5	7	Warte nicht, zum Herrn umzukehren, und schieb es nicht Tag für Tag auf; denn plötzlich wird der Zorn des Herrn herauskommen, und zur Zeit der Rache wirst du umkommen.
-5	8	Richte dein Augenmerk nicht auf ungerechtes Geld; denn es wird dir nichts nützen am Tag der Trübsal.
-5	9	Worfle nicht bei jedem Wind, und geh nicht auf jeder Fährte: So ist der doppelzüngige Sünder.
-5	10	Sei festgemacht in deiner Einsicht, und eines sei dein Wort.
-5	11	Sei schnell in deinem Hören, und in Langmut sprich die Antwort.
-5	12	Hast du Einsicht, so antworte deinem Nächsten; wenn aber nicht, sei deine Hand auf deinem Mund.
-5	13	Ansehen und Unehre liegen in der Rede, und die Zunge des Menschen ist sein Fall.
-5	14	Lass dich nicht Zuträger nennen, und lauere mit deiner Zunge niemandem auf; denn auf dem Dieb liegt Scham und böse Blossstellung auf dem Doppelzüngigen.
-5	15	Im Grossen und im Kleinen versieh dich nicht, und werde nicht statt eines Freundes ein Feind; denn ein böser Name wird Scham und Schmach erben: So ist der doppelzüngige Sünder.
-6	2	Wirf dich nicht auf im Rat deiner Seele, damit deine Seele nicht geplündert wird wie ein Stier.
-6	3	Deine Blätter wirst du auffressen und deine Früchte verlieren und wirst dich stehen lassen wie ein verdorrtes Holz.
-6	4	Eine böse Seele vertilgt den, der sie erworben hat, und macht ihn zur Schadenfreude der Feinde.
-6	5	Eine süsse Kehle mehrt einem die Freunde, und eine wohlredende Zunge mehrt die gute Anrede.
-6	6	Die mit dir in Frieden leben, sollen viele sein, deine Ratgeber aber einer von tausend.
-6	7	Erwirbst du einen Freund, so erwirb ihn in der Versuchung, und glaube ihm nicht schnell.
-6	8	Denn es gibt einen Freund zu seiner Zeit, und er bleibt nicht am Tag deiner Bedrängnis.
-6	9	Und es gibt einen Freund, der sich zur Feindschaft umwandelt und den Streit zu deiner Schmach offenbaren wird.
-6	10	Und es gibt einen Freund, einen Teilhaber an den Tischen, und er bleibt nicht am Tag deiner Bedrängnis.
-6	11	Bei dem, was du an Gutem hast, wird er sein wie du, und gegenüber deinen Hausknechten wird er frei heraus reden.
-6	12	Wenn du erniedrigt wirst, wird er gegen dich sein und sich vor deinem Angesicht verbergen.
-6	13	Von deinen Feinden trenne dich, und vor deinen Freunden nimm dich in Acht.
-6	14	Ein treuer Freund ist ein starker Schirm; wer ihn gefunden hat, hat einen Schatz gefunden.
-6	15	Für einen treuen Freund gibt es keinen Gegenwert, und für seine Schönheit gibt es kein Gewicht.
-6	16	Ein treuer Freund ist ein Heilmittel des Lebens, und die den Herrn fürchten, werden ihn finden.
-6	17	Wer den Herrn fürchtet, wird seine Freundschaft begradigen; denn wie er ist, so ist auch sein Nächster.
-6	18	Kind, von deiner Jugend an wähle dir Erziehung aus, und bis ins graue Haar wirst du Weisheit finden.
-6	19	Wie der Pflüger und der Sämann tritt zu ihr herzu und warte auf ihre guten Früchte; denn bei ihrer Bearbeitung wirst du dich wenig mühen, und schnell wirst du von ihrem Ertrag essen.
-6	20	Sehr rau ist sie für die Unerzogenen, und einer, dem es an Herz fehlt, bleibt nicht in ihr.
-6	21	Wie ein starker Prüfstein wird sie auf ihm liegen, und er wird nicht lange verweilen, bis er sie von sich wirft.
-6	22	Denn die Weisheit ist nach ihrem Namen, und vielen ist sie nicht offenbar.
-6	23	Höre, Kind, und nimm meine Meinung auf, und weise meinen Rat nicht zurück.
-6	24	Und steck deine Füsse in ihre Fussfesseln und deinen Hals in ihren Halsring.
-6	25	Halte deine Schulter hin und trage sie, und empfinde keinen Ekel vor ihren Fesseln.
-6	26	Mit deiner ganzen Seele tritt zu ihr herzu, und mit deiner ganzen Kraft bewahre ihre Wege.
-6	27	Spüre nach und suche, und du wirst sie erkennen, und bist du Herr über sie geworden, so lass nicht von ihr.
-6	28	Denn zuletzt wirst du ihre Rast finden, und sie wird dir in Fröhlichkeit umschlagen.
-6	29	Und dir werden die Fussfesseln zu einem Schirm der Stärke und ihre Halsringe zu einem Gewand der Herrlichkeit.
-6	30	Denn ein goldener Schmuck ist auf ihr, und ihre Fesseln sind eine Kordel aus Blaupurpur.
-6	31	Als Gewand der Herrlichkeit wirst du sie anziehen, und als Kranz des Jauchzens wirst du sie dir aufsetzen.
-6	32	Wenn du willst, Kind, wirst du erzogen werden, und wenn du deine Seele hingibst, wirst du gewitzt sein.
-6	33	Wenn du es liebst zu hören, wirst du aufnehmen, und wenn du dein Ohr neigst, wirst du weise sein.
-6	34	In der Schar der Älteren stelle dich hin, und wer weise ist, dem hange an.
-6	35	Wolle jede göttliche Erzählung anhören, und Bildreden der Einsicht sollen dir nicht entfliehen.
-6	36	Siehst du einen Verständigen, so komm in der Frühe zu ihm, und die Stufen seiner Türen soll dein Fuss abnutzen.
-6	37	Überdenke die Satzungen des Herrn, und über seine Gebote sinne die ganze Zeit; er selbst wird dein Herz festmachen, und die Begierde nach der Weisheit wird dir gegeben werden.
-7	1	Tu nichts Böses, und Böses wird dich nicht erfassen.
-7	2	Weiche von Ungerechtem, und es wird von dir abweichen.
-7	3	Sohn, säe nicht auf die Furchen des Unrechts, und du wirst es nicht siebenfach ernten.
-7	4	Suche nicht vom Herrn Herrschaft und nicht vom König einen Sitz des Ansehens.
-7	5	Sprich dich nicht selbst gerecht vor dem Herrn, und vor dem König gib dich nicht weise.
-7	6	Suche nicht, Richter zu werden; du könntest nicht stark genug sein, Unrecht zu entfernen, damit du nicht etwa Ehrfurcht hast vor dem Angesicht eines Mächtigen und einen Strauchelstein in deine Geradheit legst.
-7	7	Sündige nicht gegen die Schar der Stadt, und wirf dich nicht selbst nieder in der Menge.
-7	8	Binde nicht zweimal eine Sünde; denn bei der einen wirst du nicht unschuldig sein.
-7	9	Sag nicht: «Auf die Schar meiner Gaben wird er sehen, und wenn ich Gott, dem Höchsten, darbringe, wird er es aufnehmen.»
-7	10	Werde nicht kleinmütig in deinem Gebet, und sieh nicht daran vorbei, Almosen zu tun.
-7	11	Lache keinen Menschen aus, der in der Bitterkeit seiner Seele ist; denn es gibt einen, der erniedrigt und erhöht.
-7	12	Pflüge keine Lüge gegen deinen Bruder, und tu dem Freund nicht Ähnliches.
-7	13	Wolle keinerlei Lüge lügen; denn das Beständige an ihr führt nicht zum Guten.
-7	14	Schwatze nicht in der Schar der Älteren, und wiederhole kein Wort in deinem Gebet.
-7	15	Hasse nicht das mühevolle Arbeiten und den Ackerbau, vom Höchsten geschaffen.
-7	16	Rechne dich nicht zur Schar der Sünder hinzu; gedenke, dass der Zorn nicht verweilen wird.
-7	17	Erniedrige deine Seele sehr; denn die Rache am Gottlosen ist Feuer und Wurm.
-7	18	Vertausche keinen Freund um der Einkünfte willen und keinen ehrlichen Bruder gegen Gold aus Ofir.
-7	19	Irre nicht ab von einer weisen und guten Frau; denn ihre Gnade geht über das Gold.
-7	20	Tu einem Hausknecht nichts Böses, der in Wahrheit arbeitet, noch einem Tagelöhner, der seine Seele hingibt.
-7	21	Einen verständigen Hausknecht soll deine Seele lieben; beraube ihn nicht der Freiheit.
-7	22	Hast du Vieh, so sieh nach ihm, und ist es dir verwendbar, so soll es bei dir bleiben.
-7	23	Hast du Kinder, so erziehe sie und beuge ihren Hals von Jugend an.
-7	24	Hast du Töchter, so hab acht auf ihren Leib, und mach dein Angesicht ihnen gegenüber nicht heiter.
-7	25	Traue eine Tochter an, und du wirst ein grosses Werk vollbracht haben, und einem verständigen Mann schenke sie.
-7	26	Hast du eine Frau nach deiner Seele, so wirf sie nicht hinaus, und einer Gehassten vertraue dich nicht an.
-7	27	Mit deinem ganzen Herzen verherrliche deinen Vater, und die Wehen der Mutter vergiss nicht.
-7	28	Gedenke, dass du durch sie geboren wurdest; und was wirst du ihnen vergelten, wie sie dir?
-7	29	Mit deiner ganzen Seele hab Ehrfurcht vor dem Herrn, und seine Priester bestaune.
-7	30	Mit ganzer Kraft liebe den, der dich gemacht hat, und seine Diensttuenden verlass nicht.
-7	31	Fürchte den Herrn und verherrliche den Priester, und gib ihm den Anteil, wie dir geboten ist: den Erstling und das Schuldopfer, das Geben des Arms und das Schlachtopfer der Heiligung und den Erstling der heiligen Dinge.
-7	32	Und dem Armen strecke deine Hand aus, damit dein Segen vollkommen werde.
-7	33	Die Gnade einer Gabe ist vor allem, was lebt, und auch dem Toten enthalte die Gnade nicht vor.
-7	34	Fehle nicht bei den Weinenden, und mit den Trauernden traure.
-7	35	Zögere nicht, einen kranken Menschen zu besuchen; denn durch solches wirst du geliebt werden.
-7	36	In all deinen Worten gedenke deiner letzten Dinge, und für immer wirst du nicht sündigen.
-8	1	Ficht nicht mit einem mächtigen Menschen, damit du nicht etwa in seine Hände fällst.
-8	2	Zanke nicht mit einem reichen Menschen, damit er nicht etwa gegen dein Gewicht aufkommt; denn viele hat das Gold vertilgt, und Herzen von Königen hat es zum Weichen gebracht.
-8	3	Ficht nicht mit einem Menschen der Zunge, und lege kein Holz nach auf sein Feuer.
-8	4	Spiele nicht mit einem Unerzogenen, damit deine Vorfahren nicht entehrt werden.
-8	5	Beschimpfe nicht einen Menschen, der sich von der Sünde abwendet; gedenke, dass wir alle unter Rügen stehen.
-8	6	Entehre nicht einen Menschen in seinem Alter; denn auch von uns werden manche alt.
-8	7	Sei nicht schadenfroh über einen Toten; gedenke, dass wir alle sterben.
-8	8	Sieh nicht vorbei an der Schilderung der Weisen, und in ihren Bildreden bewege dich; denn von ihnen wirst du Erziehung lernen und den Grossen Dienst zu tun.
-8	9	Irre nicht ab von der Schilderung der Greise; denn auch sie haben von ihren Vätern gelernt; denn von ihnen wirst du Einsicht lernen und zu der Zeit, da es nötig ist, Antwort zu geben.
-8	10	Bring die Kohlen eines Sünders nicht zum Brennen, damit du nicht niedergebrannt wirst im Feuer seiner Flamme.
-8	11	Steh nicht auf vor dem Angesicht eines Übermütigen, damit er sich nicht wie eine Lauer vor deinen Mund setzt.
-8	12	Leihe nicht einem Menschen, der stärker ist als du; und wenn du leihst, sei wie einer, der es verloren hat.
-8	13	Bürge nicht über deine Kraft; und wenn du bürgst, sei bedacht wie einer, der bezahlen wird.
-8	14	Führe keinen Rechtshandel mit einem Richter; denn nach seinem Ansehen wird man für ihn richten.
-8	15	Mit einem Verwegenen geh nicht auf dem Weg, damit er dich nicht beschwert; denn er wird nach seinem Willen handeln, und durch seine Torheit wirst du mit umkommen.
-8	16	Mit einem Aufbrausenden fang keinen Streit an, und geh mit ihm nicht durch die Wüste; denn wie nichts ist Blut in seinen Augen, und wo keine Hilfe ist, wird er dich niederwerfen.
-8	17	Mit einem Törichten berate dich nicht; denn er wird ein Wort nicht für sich behalten können.
-8	18	Vor einem Fremden tu nichts Verborgenes; denn du weisst nicht, was er gebären wird.
-8	19	Lege nicht jedem Menschen dein Herz offen, und er soll dir keinen Dank zurückbringen.
-9	1	Sei nicht eifersüchtig auf die Frau deines Schosses, und lehre nicht gegen dich selbst eine böse Erziehung.
-9	2	Gib einer Frau nicht deine Seele hin, dass sie auf deine Stärke aufsteige.
-9	3	Begegne nicht einer Frau, die als Dirne lebt, damit du nicht etwa in ihre Fallen fällst.
-9	4	Mit einer, die in die Saiten greift, sei nicht beständig zusammen, damit du nicht etwa gefangen wirst durch das, was sie unternimmt.
-9	5	Auf eine Jungfrau merke nicht, damit du nicht etwa strauchelst an ihren Bussen.
-9	6	Gib den Huren nicht deine Seele hin, damit du dein Erbe nicht verlierst.
-9	7	Sieh dich nicht ringsum um in den Gassen der Stadt, und an ihren einsamen Orten irre nicht umher.
-9	8	Wende das Auge ab von einer Frau von schöner Gestalt, und merke nicht auf fremde Schönheit. Durch die Schönheit einer Frau sind viele irregeführt worden, und daraus wird Liebe angesteckt wie Feuer.
-9	9	Bei einer verheirateten Frau sitze überhaupt nicht, und schlemme nicht mit ihr beim Wein, damit deine Seele nicht etwa zu ihr abbiegt und du mit deinem Geist in den Untergang ausgleitest.
-9	10	Verlass nicht einen alten Freund, denn der frische ist ihm nicht gleich. Ein neuer Freund ist junger Wein: ist er gealtert, wirst du ihn mit Fröhlichkeit trinken.
-9	11	Eifere nicht um das Ansehen des Sünders, denn du weisst nicht, was sein Umsturz sein wird.
-9	12	Hab kein Wohlgefallen am Wohlgefallen der Gottlosen; gedenke, dass sie bis zum Totenreich nicht gerecht gesprochen werden.
-9	13	Sei weit entfernt von einem Menschen, der Vollmacht hat zu morden, und du wirst die Furcht des Todes nicht argwöhnen. Und wenn du herzutrittst, verschulde dich nicht, damit er dir nicht das Leben wegnimmt. Erkenne, dass du mitten unter Fallen ausschreitest und auf den Brüstungen der Stadt umhergehst.
-9	14	Nach deiner Stärke fasse die Nächsten ins Auge, und mit Weisen berate dich.
-9	15	Mit Verständigen sei deine Überlegung, und jede deiner Erzählungen sei im Gesetz des Höchsten.
-9	16	Gerechte Männer sollen deine Mahlgenossen sein, und in der Furcht des Herrn sei dein Ruhm.
-9	17	An der Hand der Handwerker wird ein Werk anerkannt, und der Führende des Volkes als Weiser an seinem Wort.
-9	18	Furchtbar in seiner Stadt ist ein Mann der Zunge, und wer voreilig ist in seinem Wort, wird gehasst werden.
-10	1	Ein weiser Richter wird sein Volk erziehen, und die Herrschaft eines Verständigen wird wohlgeordnet sein.
-10	2	Wie der Richter des Volkes, so auch seine Diensttuenden, und wie der Führende der Stadt, so alle, die sie bewohnen.
-10	3	Ein unerzogener König wird sein Volk vertilgen, und eine Stadt wird besiedelt durch die Einsicht der Mächtigen.
-10	4	In der Hand des Herrn ist die Gewalt über die Erde, und einen, der verwendbar ist, lässt er zu gegebener Zeit über ihr erstehen.
-10	5	In der Hand des Herrn ist es, dass einem Mann sein Weg gelingt, und auf das Angesicht eines Schriftgelehrten legt er seine Herrlichkeit.
-10	6	Wegen jeder Unrechtstat trag dem Nächsten nichts nach, und verübe nichts mit Werken des Übermuts.
-10	7	Hassenswert vor dem Herrn und vor den Menschen ist der Hochmut, und bei beiden ist das Unrecht ein Vergehen.
-10	8	Ein Königreich wird von Volk zu Volk hinübergeführt um des Unrechts und des Übermuts und des Geldes willen.
-10	9	Warum ist Erde und Asche hochmütig? Denn im Leben habe ich sein Inneres hingeworfen.
-10	10	Über ein langes Kranksein macht sich der Arzt lustig, und heute König, und morgen geht es mit ihm zu Ende.
-10	11	Denn wenn ein Mensch stirbt, wird er Kriechtiere und Tiere und Würmer erben.
-10	12	Der Anfang des Hochmuts eines Menschen ist, vom Herrn abzufallen, und von dem, der ihn gemacht hat, ist sein Herz abgefallen.
-10	13	Denn der Anfang des Hochmuts ist die Sünde, und wer sie festhält, lässt Gräuel herabregnen. Darum hat der Herr die Trübsale unerhört gemacht und sie umgestossen bis ans Ende.
-10	14	Die Throne der Herrscher hat der Herr gestürzt und an ihrer Stelle Sanfte gesetzt.
-10	15	Die Wurzeln der Völker hat der Herr ausgerauft und an ihrer Stelle Niedrige gepflanzt.
-10	16	Die Länder der Völker hat der Herr umgestossen und sie vertilgt bis auf den Grund der Erde.
-10	17	Er hat einige von ihnen entfernt und sie vertilgt und ihrem Gedenken auf der Erde ein Ende gemacht.
-10	18	Nicht für die Menschen ist der Hochmut geschaffen noch die Glut des Zorns für die von Frauen Geborenen.
-10	19	Welche Nachkommen stehen in Ehren? Die Nachkommen des Menschen. Welche Nachkommen stehen in Ehren? Die den Herrn fürchten. Welche Nachkommen sind ohne Ehre? Die Nachkommen des Menschen. Welche Nachkommen sind ohne Ehre? Die die Gebote übertreten.
-10	20	Mitten unter Brüdern steht ihr Führender in Ehren, und in seinen Augen die, die den Herrn fürchten.
-10	22	Der Reiche und der Herrliche und der Arme, ihr Ruhm ist die Furcht des Herrn.
-10	23	Es ist nicht recht, einen verständigen Armen zu entehren, und es kommt nicht zu, einen sündigen Mann zu verherrlichen.
-10	24	Ein Grosser und ein Richter und ein Mächtiger wird verherrlicht werden, und keiner von ihnen ist grösser als der, der den Herrn fürchtet.
-10	25	Einem weisen Hausknecht werden Freie Dienst tun, und ein erfahrener Mann wird nicht murren.
-10	26	Gib dich nicht weise, wenn es gilt, dein Werk zu tun, und verherrliche dich nicht in der Zeit deiner Enge.
-10	27	Besser ist, wer arbeitet und an allem Überfluss hat, als wer umhergeht und sich verherrlicht und dem es an Brot fehlt.
-10	28	Kind, in Sanftmut verherrliche deine Seele, und gib ihr Ehre nach ihrer Würdigkeit.
-10	29	Wer gegen seine Seele sündigt, wer wird ihn gerecht sprechen? Und wer wird den verherrlichen, der sein Leben entehrt?
-10	30	Ein Armer wird verherrlicht um seiner Erfahrung willen, und ein Reicher wird verherrlicht um seines Reichtums willen.
-10	31	Wer in Armut verherrlicht ist, und im Reichtum erst, auf wie viele Weisen! Und wer im Reichtum ohne Ansehen ist, und in Armut erst, auf wie viele Weisen!
-11	1	Die Weisheit des Niedrigen wird sein Haupt erhöhen und ihn mitten unter die Grossen setzen.
-11	2	Lobe keinen Mann um seiner Schönheit willen, und verabscheue keinen Menschen darum, wie er anzusehen ist.
-11	3	Klein unter den Vögeln ist die Biene, und der Anfang der Süssigkeiten ist ihre Frucht.
-11	4	Der Gewandung der Kleider rühme dich nicht, und am Tag des Ansehens wirf dich nicht auf; denn wunderbar sind die Werke des Herrn, und verborgen sind seine Werke den Menschen.
-11	5	Viele Tyrannen haben sich auf den Erdboden gesetzt, der Unvermutete aber hat die Krone getragen.
-11	6	Viele Mächtige sind sehr entehrt worden, und Herrliche sind in die Hände anderer ausgeliefert worden.
-11	7	Bevor du nachgeforscht hast, tadle nicht; begreife zuerst, und dann fahr an.
-11	8	Bevor du gehört hast, antworte nicht, und mitten in die Worte misch dich nicht ein.
-11	9	Um eine Sache, an der du keinen Bedarf hast, zanke nicht, und beim Gericht der Sünder sitze nicht bei.
-11	10	Kind, nicht um vieles sollen sich deine Taten drehen; mehrst du sie, wirst du nicht unschuldig gesprochen werden, und verfolgst du es, wirst du es nicht erfassen, und du wirst nicht entfliehen, wenn du dich davonmachst.
-11	11	Es gibt einen, der sich müht und sich abarbeitet und eilt, und umso mehr fehlt es ihm.
-11	12	Es gibt einen Dumpfen, der der Handreichung bedarf, dem es an Stärke fehlt und der an Armut Überfluss hat; und die Augen des Herrn sahen ihn an zum Guten, und er richtete ihn auf aus seiner Niedrigkeit
-11	13	und erhöhte sein Haupt, und viele staunten über ihn.
-11	14	Gutes und Schlimmes, Leben und Tod, Armut und Reichtum sind vom Herrn.
-11	17	Das Geben des Herrn bleibt bei den Gottesfürchtigen, und sein Wohlgefallen wird für immer gelingen.
-11	18	Es gibt einen, der reich wird durch sein Achthaben und seine Knauserei, und das ist der Anteil seines Lohnes,
-11	19	indem er sagt: «Ich habe Rast gefunden, und jetzt werde ich essen von dem, was ich an Gutem habe», und er weiss nicht, welche Zeit vorübergehen wird, und er wird es anderen zurücklassen und sterben.
-11	20	Steh in deinem Bund und hab in ihm deinen Umgang, und in deinem Werk werde alt.
-11	21	Staune nicht über die Werke des Sünders; glaube aber dem Herrn und bleib in deiner Mühe; denn leicht ist es in den Augen des Herrn, mit Schnelligkeit, plötzlich, den Armen reich zu machen.
-11	22	Der Segen des Herrn ist im Lohn des Gottesfürchtigen, und in baldiger Stunde lässt er seinen Segen wieder aufblühen.
-11	23	Sag nicht: «Welchen Bedarf habe ich, und was wird von jetzt an mein Gutes sein?»
-11	24	Sag nicht: «Ich habe, was genügt, und was werde ich von jetzt an Böses erleiden?»
-11	25	Am Tag des Guten gedenkt man des Schlimmen nicht, und am Tag des Schlimmen wird man des Guten nicht gedenken.
-11	26	Denn leicht ist es vor dem Herrn, am Tag des Todes dem Menschen nach seinen Wegen zu vergelten.
-11	27	Das Elend einer Stunde lässt die Üppigkeit vergessen, und bei der Vollendung eines Menschen geschieht die Offenbarung seiner Werke.
-11	28	Vor dem Tod preise niemanden wohl, und an seinen Kindern wird ein Mann erkannt.
-11	29	Führe nicht jeden Menschen in dein Haus hinein; denn viele sind die Lauern des Arglistigen.
-11	30	Ein Rebhuhn als Jäger im Korb, so ist das Herz des Hochmütigen, und wie der Kundschafter schaut er nach dem Fall aus.
-11	31	Denn er stürzt das Gute ins Schlimme um und lauert auf, und auf das Wählenswerte wird er einen Fehl legen.
-11	32	Von einem Funken des Feuers mehrt sich das Kohlenfeuer, und ein sündiger Mensch lauert auf Blut.
-11	33	Nimm dich in Acht vor dem Übeltäter, denn Böses schmiedet er, damit er dir nicht etwa für immer einen Fehl gibt.
-11	34	Lass einen Fremden bei dir wohnen, und er wird dich in Verstörungen verkehren und dich dem entfremden, was dein Eigen ist.
-12	1	Wenn du Gutes tust, erkenne, wem du es tust, und es wird Dank sein für dein Gutes.
-12	2	Tu dem Gottesfürchtigen Gutes, und du wirst Vergeltung finden, und wenn nicht von ihm, so doch vom Höchsten.
-12	3	Nicht wird Gutes sein für den, der beständig im Schlimmen ist, und für den, der kein Almosen schenkt.
-12	4	Gib dem Gottesfürchtigen, und des Sünders nimm dich nicht an.
-12	5	Tu dem Niedrigen Gutes, und gib nicht dem Gottlosen; hemme seine Brote und gib sie ihm nicht, damit er nicht durch sie Mächtiger über dich ist; denn doppeltes Schlimmes wirst du finden für alles Gute, das du ihm tust.
-12	6	Denn auch der Höchste hat die Sünder gehasst, und den Gottlosen wird er Rache erstatten.
-12	7	Gib dem Guten, und des Sünders nimm dich nicht an.
-12	8	Nicht wird im Guten am Freund Rache genommen werden, und nicht wird sich im Schlimmen der Feind verbergen.
-12	9	Im Guten eines Mannes sind seine Feinde in Betrübnis, und in seinem Schlimmen wird sich auch der Freund trennen.
-12	10	Glaube deinem Feind für immer nicht; denn wie das Erz rostet, so seine Schlechtigkeit.
-12	11	Und wenn er sich erniedrigt und gekrümmt geht, so richte deine Seele darauf und hüte dich vor ihm, und du wirst für ihn sein wie einer, der einen Spiegel blank gerieben hat, und du wirst erkennen, dass er nicht bis ans Ende verrostet ist.
-12	12	Stelle ihn nicht neben dich, damit er dich nicht umstösst und sich an deinen Platz stellt; setze ihn nicht zu deiner Rechten, damit er nicht etwa deinen Sitz sucht; und zuletzt wirst du meine Worte erkennen, und bei meinen Worten wird es dich stechen.
-12	13	Wer wird einem Beschwörer gnädig sein, den die Schlange gebissen hat, und allen, die sich den Tieren nähern?
-12	14	So auch dem, der zu einem sündigen Mann herantritt und sich in seine Sünden mit hineinmengt.
-12	15	Eine Stunde wird er bei dir bleiben, und wenn du abweichst, wird er nicht standhaft bleiben.
-12	16	Mit seinen Lippen wird der Feind süss reden, und in seinem Herzen wird er beratschlagen, dich in eine Grube umzustossen; mit seinen Augen wird der Feind in Tränen ausbrechen, und findet er Gelegenheit, wird er von Blut nicht gefüllt werden.
-12	17	Begegnet dir Schlimmes, wirst du ihn vor dir dort finden, und wie einer, der hilft, wird er dir die Ferse wegschlagen.
-12	18	Sein Haupt wird er schütteln und seine Hände zusammenschlagen, und vieles wird er tuscheln und sein Angesicht anders machen.
-13	1	Wer Pech berührt, wird besudelt werden, und wer mit dem Hochmütigen teilhat, wird ihm ähnlich werden.
-13	2	Heb keine Last auf, die über dich hinausgeht, und mit einem, der stärker und reicher ist als du, habe nicht teil. Wie soll der Kessel mit dem Topf teilhaben? Der prallt auf, und der wird zerbrochen.
-13	3	Der Reiche hat Unrecht getan, und er schnaubt noch dazu; der Arme hat Unrecht gelitten, und er wird noch dazu bitten müssen.
-13	4	Bist du verwendbar, so wird er mit dir arbeiten, und fehlt es dir, so wird er dich verlassen.
-13	5	Hast du etwas, so wird er mit dir zusammenleben und dich leer machen, und er selbst wird keine Pein leiden.
-13	6	Hat er Bedarf an dir, so wird er dich irreführen und dich anlachen und dir Hoffnung geben; er wird Gutes zu dir reden und sagen: «Was ist dein Bedarf?»
-13	7	Und er wird dich beschämen mit seinen Speisen, bis er dich zwei- oder dreimal leer gemacht hat, und zuletzt wird er über dich hohnlachen. Danach wird er dich sehen und dich verlassen und sein Haupt über dich schütteln.
-13	8	Hab acht, dass du nicht irregeführt wirst und nicht erniedrigt wirst in deiner Torheit.
-13	9	Ruft dich ein Mächtiger zu sich, so zieh dich zurück, und umso mehr wird er dich zu sich rufen.
-13	10	Dräng dich nicht auf, damit er dich nicht von sich stösst, und weiche nicht in die Ferne, damit du nicht vergessen wirst.
-13	11	Richte dein Augenmerk nicht darauf, mit ihm wie ein Gleicher zu reden, und glaube seinen vielen Worten nicht; denn mit viel Rede wird er dich versuchen, und wie einer, der dich anlacht, wird er bei dir nachforschen.
-13	12	Ungnädig ist, wer Worte nicht bewahrt, und er wird dich nicht schonen, wenn es um Elend und Fesseln geht.
-13	13	Bewahre es und hab sehr acht, denn mit deinem Fall gehst du umher.
-13	15	Jedes Tier liebt, was ihm ähnlich ist, und jeder Mensch seinen Nächsten.
-13	16	Alles Fleisch versammelt sich nach seiner Art, und dem, der ihm ähnlich ist, wird ein Mann anhangen.
-13	17	Wie soll der Wolf mit dem Lamm teilhaben? So der Sünder mit dem Gottesfürchtigen.
-13	18	Welchen Frieden hat die Hyäne mit dem Hund, und welchen Frieden der Reiche mit dem Armen?
-13	19	Jagdbeute der Löwen sind die Wildesel in der Wüste; so sind die Armen Weiden der Reichen.
-13	20	Ein Gräuel ist dem Hochmütigen die Niedrigkeit; so ist ein Gräuel dem Reichen der Arme.
-13	21	Wankt der Reiche, so wird er von Freunden festgemacht; fällt aber der Niedrige, so stossen ihn Freunde noch dazu von sich.
-13	22	Geht der Reiche fehl, so sind viele da, die sich seiner annehmen; er hat Unaussprechliches geredet, und sie haben ihn gerecht gesprochen. Der Niedrige ist fehlgegangen, und sie haben ihn noch dazu angefahren; er hat mit Einsicht gesprochen, und ihm wurde kein Raum gegeben.
-13	23	Der Reiche hat geredet, und alle haben geschwiegen und sein Wort bis zu den Wolken erhöht; der Arme hat geredet, und sie haben gesagt: «Wer ist das?» Und stösst er sich, so werden sie ihn noch dazu umstossen.
-13	24	Gut ist der Reichtum, an dem keine Sünde ist, und böse ist die Armut im Mund des Gottlosen.
-13	25	Das Herz des Menschen macht sein Angesicht anders, sei es zum Guten, sei es zum Schlimmen.
-13	26	Die Spur eines Herzens im Guten ist ein heiteres Angesicht, und die Erfindung von Gleichnissen sind Überlegungen mit Mühen.
-14	1	Wohl dem Mann, der nicht ausgeglitten ist mit seinem Mund und den nicht die Betrübnis über Sünden gestochen hat.
-14	2	Wohl dem, den seine Seele nicht blossgestellt hat und der nicht aus seiner Hoffnung gefallen ist.
-14	3	Einem kleinlichen Mann ist der Reichtum nicht gut, und einem Menschen, der ein böses Auge hat, wozu Geld?
-14	4	Wer von seiner Seele zusammenbringt, bringt für andere zusammen, und mit dem, was er an Gutem hat, werden andere üppig leben.
-14	5	Wer sich selbst böse ist, wem wird er gut sein? Und er wird nicht fröhlich werden an seinem Geld.
-14	6	Keiner ist böser als der, der sich selbst missgönnt, und das ist die Vergeltung seiner Bosheit.
-14	7	Und wenn er Gutes tut, tut er es in Vergessenheit, und zuletzt legt er seine Bosheit offen.
-14	8	Böse ist, wer mit dem Auge missgönnt, der das Angesicht abwendet und über Seelen hinwegsieht.
-14	9	Das Auge des Habsüchtigen wird von einem Anteil nicht gefüllt, und böses Unrecht lässt die Seele verdorren.
-14	10	Ein böses Auge ist neidisch auf Brot und kärglich an seinem Tisch.
-14	11	Kind, nach dem, was du hast, tu dir selbst Gutes, und bring dem Herrn würdig Darbringungen dar.
-14	12	Gedenke, dass der Tod nicht verweilen wird und der Bund des Totenreichs dir nicht gezeigt worden ist.
-14	13	Bevor du stirbst, tu dem Freund Gutes, und nach deiner Stärke streck die Hand aus und gib ihm.
-14	14	Versäume keinen guten Tag, und ein Anteil an guter Begierde gehe nicht an dir vorüber.
-14	15	Wirst du nicht einem anderen zurücklassen, was du erarbeitet hast, und deine Mühen zur Austeilung des Loses?
-14	16	Gib und nimm und betrüge deine Seele; denn im Totenreich ist Üppigkeit nicht zu suchen.
-14	17	Alles Fleisch veraltet wie ein Kleid; denn der Bund von alters her ist: «Du wirst des Todes sterben.»
-14	18	Wie ein Blatt, das an einem dichten Baum gedeiht: die einen wirft er ab, andere lässt er keimen, so ist das Geschlecht von Fleisch und Blut: das eine stirbt, ein anderes wird geboren.
-14	19	Jedes Werk verfault und geht aus, und wer es wirkt, wird mit ihm weggehen.
-14	20	Wohl dem Mann, der über Weisheit sinnt und der sich mit seiner Einsicht bespricht,
-14	21	der ihre Wege in seinem Herzen überdenkt und ihr Verborgenes im Sinn haben wird.
-14	22	Geh hinaus hinter ihr her wie ein Spurenleser, und auf ihren Wegen lauere auf.
-14	23	Wer sich durch ihre Fenster vorbeugt, der wird auch an ihren Türöffnungen zuhören.
-14	24	Wer ganz nahe bei ihrem Haus einkehrt, der wird auch einen Pflock in ihre Wände einschlagen.
-14	25	Er wird sein Zelt neben ihr aufstellen und einkehren in einer Herberge des Guten.
-14	26	Er wird seine Kinder unter ihren Schirm setzen, und unter ihren Zweigen wird er übernachten.
-14	27	Er wird von ihr vor der Hitze geschirmt werden, und in ihrer Herrlichkeit wird er einkehren.
-15	1	Wer den Herrn fürchtet, wird es tun, und wer Herr über das Gesetz ist, wird sie erfassen.
-15	2	Und sie wird ihm begegnen wie eine Mutter, und wie eine Frau der Jungfrauschaft wird sie ihn aufnehmen.
-15	3	Sie wird ihm Brot der Einsicht zu essen geben, und Wasser der Weisheit wird sie ihm zu trinken geben.
-15	4	Er wird auf sie festgemacht werden und sich nicht neigen, und auf sie wird er sein Augenmerk richten und nicht beschämt werden.
-15	5	Und sie wird ihn erhöhen über seine Nächsten, und mitten in der Gemeinde wird sie seinen Mund öffnen.
-15	6	Fröhlichkeit und einen Kranz des Jauchzens wird er finden, und einen Namen der Ewigkeit wird er erben.
-15	7	Unverständige Menschen werden sie nicht erfassen, und sündige Männer werden sie nicht sehen.
-15	8	Fern ist sie vom Hochmut, und Lügner werden ihrer nicht gedenken.
-15	9	Nicht schön ist Lob im Mund eines Sünders, denn es ist nicht vom Herrn gesandt.
-15	10	Denn in Weisheit wird Lob gesagt werden, und der Herr wird es gelingen lassen.
-15	11	Sag nicht: «Um des Herrn willen bin ich abgefallen»; denn was er hasst, wird er nicht tun.
-15	12	Sag nicht: «Er selbst hat mich irregeführt»; denn er hat keinen Bedarf an einem sündigen Mann.
-15	13	Jeden Gräuel hasst der Herr, und bei denen, die ihn fürchten, ist er nicht geliebt.
-15	14	Er selbst hat von Anfang an den Menschen gemacht und hat ihn in der Hand seines Plans gelassen.
-15	15	Wenn du willst, wirst du die Gebote bewahren, und Glauben zu üben ist Sache des Wohlgefallens.
-15	16	Er hat dir Feuer und Wasser vorgelegt; wohin du willst, wirst du deine Hand ausstrecken.
-15	17	Vor den Menschen sind das Leben und der Tod, und woran einer Wohlgefallen hat, das wird ihm gegeben werden.
-15	18	Denn gross ist die Weisheit des Herrn; stark ist er an Mächtigkeit und schaut alles,
-15	19	und seine Augen gelten denen, die ihn fürchten, und er selbst wird jedes Werk des Menschen erkennen.
-15	20	Keinem hat er geboten, gottlos zu handeln, und keinem hat er Erleichterung gegeben zu sündigen.
-16	1	Begehre keine Schar unverwendbarer Kinder, und sei nicht fröhlich über gottlose Söhne.
-16	2	Wenn sie sich mehren, sei nicht fröhlich über sie, wenn nicht die Furcht des Herrn mit ihnen ist.
-16	3	Glaube nicht an ihr Leben, und richte dein Augenmerk nicht auf ihre Schar; denn besser ist einer als tausend, und kinderlos zu sterben, als gottlose Kinder zu haben.
-16	4	Denn von einem Verständigen wird eine Stadt besiedelt werden, ein Stamm von Gesetzlosen aber wird verwüstet werden.
-16	5	Vieles dergleichen hat mein Auge gesehen, und Stärkeres als dies hat mein Ohr gehört.
-16	6	In der Gemeinschaft der Sünder wird ein Feuer brennen, und in einem ungehorsamen Volk brannte Zorn.
-16	7	Er schuf keine Sühne für die alten Riesen, die abfielen in ihrer Stärke.
-16	8	Er schonte die Fremdlingschaft Lots nicht, die er verabscheute um ihres Hochmuts willen.
-16	9	Er war dem Volk des Untergangs nicht gnädig, denen, die in ihren Sünden entfernt wurden,
-16	10	und so auch nicht den sechshunderttausend zu Fuss, die sich in ihrer Herzenshärte versammelt hatten.
-16	11	Und wäre auch nur einer halsstarrig, wunderbar wäre es, wenn er unschuldig gesprochen würde; denn Güte und Zorn sind bei ihm, ein Mächtiger an Sühnungen ist er und giesst Zorn aus.
-16	12	Wie seine Güte gross ist, so gross ist auch seine Überführung; den Menschen wird er nach seinen Werken richten.
-16	13	Nicht entfliehen wird der Sünder mit seinem Raub, und das Ausharren des Gottesfürchtigen wird nicht zu kurz kommen.
-16	14	Jedem Almosen wird er Raum machen; jeder wird finden nach seinen Werken.
-16	17	Sag nicht: «Vor dem Herrn werde ich mich verbergen, und wer wird aus der Höhe meiner gedenken? In einem allzu grossen Volk werde ich nicht erkannt werden; denn was ist meine Seele in einer unmessbaren Schöpfung?
-16	18	Siehe, der Himmel und die Himmel der Himmel, Abgrund und Erde werden wanken bei seinem Besuch;
-16	19	zugleich die Berge und der Grund der Erde: wenn er sie ansieht, erbeben sie mit Zittern.
-16	20	Und dies wird kein Herz überdenken, und seine Wege, wer wird sie bei sich bedenken?
-16	21	Und ein Sturmwind, den kein Mensch sehen wird — die meisten seiner Werke sind im Verborgenen.
-16	22	Werke der Gerechtigkeit, wer wird sie künden? Oder wer wird ausharren? Denn fern ist der Bund.»
-16	23	Wer am Herzen geringer wird, überdenkt dies, und ein Mann, der ein Tor ist und irregeführt wird, überdenkt Törichtes.
-16	24	Höre mich, Kind, und lerne Erfahrung, und auf meine Worte hab acht mit deinem Herzen.
-16	25	Ich werde Erziehung nach Gewicht offenlegen und mit Genauigkeit Erfahrung berichten.
-16	26	Im Gericht des Herrn sind seine Werke von Anfang an, und seit er sie machte, hat er ihre Anteile abgeteilt.
-16	27	Er hat seine Werke für immer geschmückt und ihre Herrschaft für ihre Geschlechter; sie hungerten nicht und mühten sich nicht ab und erlahmten nicht in ihren Werken.
-16	28	Keines hat seinen Nächsten bedrängt, und bis in Ewigkeit werden sie seinem Wort nicht ungehorsam sein.
-16	29	Und danach sah der Herr die Erde an und füllte sie mit seinem Guten.
-16	30	Mit der Seele jedes Tieres bedeckte er ihr Angesicht, und zu ihr ist ihre Rückkehr.
-17	1	Der Herr schuf aus Erde den Menschen und liess ihn wieder zu ihr zurückkehren.
-17	2	Tage der Zahl und eine Zeit gab er ihnen, und er gab ihnen Gewalt über das, was auf ihr ist.
-17	3	Nach sich selbst zog er ihnen Stärke an, und nach seinem Bild machte er sie.
-17	4	Er legte die Furcht vor ihm auf alles Fleisch, dass er Tiere und Vögel beherrsche.
-17	6	Plan und Zunge und Augen, Ohren und ein Herz gab er ihnen zum Überdenken.
-17	7	Mit Erfahrung der Einsicht füllte er sie, und Gutes und Böses zeigte er ihnen.
-17	8	Er legte sein Auge auf ihre Herzen, um ihnen das Grossartige seiner Werke zu zeigen,
-17	10	und den Namen der Heiligung werden sie loben, damit sie die Grosstaten seiner Werke erzählen.
-17	11	Er fügte ihnen Erfahrung hinzu und liess sie das Gesetz des Lebens erben.
-17	12	Einen Bund der Ewigkeit liess er mit ihnen bestehen, und seine Rechte zeigte er ihnen.
-17	13	Das Grossartige der Herrlichkeit sahen ihre Augen, und die Herrlichkeit seiner Stimme hörte ihr Ohr.
-17	14	Und er sagte zu ihnen: «Nehmt euch in Acht vor allem Ungerechten!» Und er gebot ihnen, einem jeden, über den Nächsten.
-17	15	Ihre Wege sind die ganze Zeit vor ihm, sie werden nicht verborgen sein vor seinen Augen.
-17	17	Jedem Volk setzte er einen Führenden ein, und der Anteil des Herrn ist Israel.
-17	19	Alle ihre Werke sind wie die Sonne vor ihm, und seine Augen sind beständig auf ihren Wegen.
-17	20	Nicht verborgen blieb ihr Unrecht vor ihm, und alle ihre Sünden sind vor dem Herrn.
-17	22	Das Almosen eines Mannes ist wie ein Siegel bei ihm, und die Gnade eines Menschen wird er bewahren wie die Pupille.
-17	23	Danach wird er aufstehen und ihnen vergelten, und ihre Vergeltung wird er auf ihr Haupt zurückgeben.
-17	24	Doch den Umkehrenden hat er Heimkehr gegeben, und er hat die getröstet, die im Ausharren erlahmen.
-17	25	Kehr um zum Herrn und lass die Sünden da, bitte vor dem Angesicht und verringere den Anstoss.
-17	26	Zieh wieder hinauf zum Höchsten und wende dich ab vom Unrecht, und hasse sehr den Gräuel.
-17	27	Den Höchsten — wer wird ihn loben im Totenreich anstelle der Lebenden und derer, die Dank geben?
-17	28	Vom Toten, wie von einem, der nicht ist, geht der Dank verloren; der Lebende und Gesunde wird den Herrn loben.
-17	29	Wie gross ist die Güte des Herrn und die Sühnung für die, die zu ihm umkehren!
-17	30	Denn nicht alles kann bei den Menschen sein, weil ein Menschenkind nicht unsterblich ist.
-17	31	Was ist lichter als die Sonne? Und auch sie geht aus; und Böses wird Fleisch und Blut bei sich bedenken.
-17	32	Die Kraft der Höhe des Himmels besucht er selbst, und alle Menschen sind Erde und Asche.
-18	1	Der für immer lebt, hat alles gemeinsam geschaffen;
-18	2	der Herr allein wird gerecht gesprochen werden.
-18	4	Keinem hat er ermöglicht, seine Werke zu berichten, und wer wird seinen Grosstaten nachspüren?
-18	5	Die Macht seiner Grösse, wer wird sie zählen, und wer wird hinzufügen, seine Güte zu erzählen?
-18	6	Es ist nicht möglich, geringer zu machen noch hinzuzufügen, und es ist nicht möglich, dem Wunderbaren des Herrn nachzuspüren.
-18	7	Wenn ein Mensch vollendet hat, dann beginnt er, und wenn er aufhört, dann wird er ratlos sein.
-18	8	Was ist der Mensch, und was ist sein Gebrauch? Was ist sein Gutes, und was ist sein Schlimmes?
-18	9	Die Zahl der Tage eines Menschen: viele Jahre sind hundert.
-18	10	Wie ein Tropfen Wasser aus dem Meer und ein Steinchen vom Sand, so sind wenige Jahre an einem Tag der Ewigkeit.
-18	11	Darum ist der Herr mit ihnen langmütig gewesen und hat seine Güte über sie ausgegossen.
-18	12	Er hat gesehen und erkannt, dass ihr Umsturz böse ist; darum hat er seine Sühnung gemehrt.
-18	13	Die Güte eines Menschen gilt seinem Nächsten, die Güte des Herrn aber allem Fleisch; er weist zurecht und erzieht und lehrt und bringt zurück wie ein Hirte seine Herde.
-18	14	Denen, die Erziehung aufnehmen, ist er gnädig, und denen, die zu seinen Rechten hineilen.
-18	15	Kind, bei Gutem gib keinen Fehl und bei jedem Geben keine Betrübnis durch Worte.
-18	16	Lässt nicht der Tau die Hitze ausruhen? So ist ein Wort besser als ein Geben.
-18	17	Siehe, geht nicht ein Wort über eine gute Gabe? Und beides ist bei einem begnadeten Mann.
-18	18	Ein Törichter wird ohne Gnade beschimpfen, und das Geben dessen, der ein böses Auge hat, lässt die Augen dahinschmelzen.
-18	19	Bevor du redest, lerne, und vor dem Kranksein lass dich heilen.
-18	20	Vor dem Gericht forsche bei dir selbst nach, und in der Stunde des Besuchs wirst du Sühnung finden.
-18	21	Bevor du krank wirst, erniedrige dich, und zur Zeit der Sünden zeige Hinwendung.
-18	22	Lass dich nicht hemmen, ein Gelübde zu gelegener Zeit zu erstatten, und warte nicht bis zum Tod, um gerecht gesprochen zu werden.
-18	23	Bevor du gelobst, bereite dich selbst, und sei nicht wie ein Mensch, der den Herrn versucht.
-18	24	Gedenke des Grimms in den Tagen des Todes und der Zeit der Rache bei der Abwendung des Angesichts.
-18	25	Gedenke der Zeit der Hungersnot zur Zeit der Sättigung, der Armut und der Bedürftigkeit in den Tagen des Reichtums.
-18	26	Von früh an bis zum Abend verwandelt sich die Zeit, und alles ist schnell vor dem Herrn.
-18	27	Ein weiser Mensch wird in allem besorgt sein und in den Tagen der Sünden sich in Acht nehmen vor Verschuldung.
-18	28	Jeder Verständige hat Weisheit erkannt, und dem, der sie gefunden hat, wird er Dank geben.
-18	29	Die in Worten verständig sind, sind auch selbst weise geworden und haben genaue Bildreden hervorregnen lassen.
-18	30	Hinter deinen Begierden zieh nicht her, und hindere dich an deinen Trieben.
-18	31	Wenn du deine Seele mit dem Wohlgefallen der Begierde versorgst, wird sie dich zur Schadenfreude deiner Feinde machen.
-18	32	Sei nicht fröhlich über viel Üppigkeit, lass dich nicht an ihre Zeche binden.
-18	33	Werde nicht arm, indem du vom Borgen schlemmst, und nichts hast du in der Börse.
-19	1	Ein Arbeiter, ein Trunkenbold, wird nicht reich werden; wer das Wenige verachtet, wird nach und nach fallen.
-19	2	Wein und Frauen werden Verständige abfallen lassen, und wer Huren anhangt, wird verwegener werden.
-19	3	Fäule und Würmer werden ihn beerben, und eine verwegene Seele wird entfernt werden.
-19	4	Wer schnell glaubt, ist leicht von Herzen, und wer gegen seine Seele sündigt, wird sich verschulden.
-19	5	Wer im Herzen fröhlich ist, wird blossgestellt werden,
-19	6	und wer die Rede hasst, wird geringer an Bosheit.
-19	7	Wiederhole niemals ein Wort, und nichts wird dir geringer werden.
-19	8	Bei Freund und Feind erzähle es nicht, und wenn es für dich nicht Sünde ist, offenbare es nicht.
-19	9	Denn er hat dich gehört und sich vor dir gehütet, und zu gegebener Zeit wird er dich hassen.
-19	10	Hast du ein Wort gehört? Es sterbe mit dir! Sei getrost, es wird dich nicht sprengen.
-19	11	Vor dem Angesicht eines Wortes wird ein Törichter in Wehen liegen wie vor dem Angesicht eines Kindes die Gebärende.
-19	12	Ein Pfeil, der im Fleisch des Schenkels steckt: so ist ein Wort im Bauch eines Törichten.
-19	13	Weise einen Freund zurecht; vielleicht hat er es nicht getan, und wenn er etwas getan hat, damit er nicht etwa noch hinzufügt.
-19	14	Weise den Nächsten zurecht; vielleicht hat er es nicht gesagt, und wenn er es gesagt hat, damit er es nicht wiederholt.
-19	15	Weise einen Freund zurecht; denn oft geschieht Anschwärzung, und glaube nicht jedem Wort.
-19	16	Es gibt einen, der ausgleitet, und nicht aus der Seele, und wer hat nicht gesündigt mit seiner Zunge?
-19	17	Weise deinen Nächsten zurecht, bevor du drohst, und gib dem Gesetz des Höchsten Raum.
-19	20	Alle Weisheit ist die Furcht des Herrn, und in aller Weisheit ist das Tun des Gesetzes.
-19	22	Und Erfahrung der Schlechtigkeit ist keine Weisheit, und nirgends ist der Rat der Sünder Klugheit.
-19	23	Es gibt eine Verschlagenheit, und sie ist ein Gräuel, und es gibt einen Toren, der geringer ist an Weisheit.
-19	24	Besser ist einer, der an Einsicht unterlegen ist, in Furcht, als einer, der an Klugheit Überfluss hat und das Gesetz übertritt.
-19	25	Es gibt eine genaue Verschlagenheit, und sie ist ungerecht, und es gibt einen, der Gnade verkehrt, um ein Urteil offenzulegen.
-19	26	Es gibt einen, der böse handelt, gekrümmt in Schwarz, und sein Inneres ist voll Arglist.
-19	27	Er verbirgt das Angesicht und stellt sich taub; wo er nicht erkannt wurde, wird er dir voraus sein.
-19	28	Und wenn er durch einen Rückschlag an Stärke gehindert wird zu sündigen, findet er Gelegenheit, wird er Böses tun.
-19	29	Daran, wie er anzusehen ist, wird ein Mann erkannt, und am Begegnen des Angesichts wird ein Vernünftiger erkannt.
-19	30	Die Kleidung eines Mannes und das Lachen der Zähne und der Gang eines Menschen künden, wie es um ihn steht.
-20	1	Es gibt eine Überführung, die nicht schön ist, und es gibt einen, der schweigt, und er ist klug.
-20	2	Wie gut ist es zurechtzuweisen, statt aufzubrausen,
-20	3	und wer bekennt, wird an der Minderung gehindert werden.
-20	4	Die Begierde eines Eunuchen, eine junge Frau zu entjungfern: so ist, wer mit Gewaltsamkeit Recht schafft.
-20	5	Es gibt einen, der schweigt und als weise gefunden wird, und es gibt einen, der hassenswert ist durch viel Rede.
-20	6	Es gibt einen, der schweigt, denn er hat keine Antwort, und es gibt einen, der schweigt, weil er die Zeit kennt.
-20	7	Ein weiser Mensch wird schweigen bis zur Zeit, der Grosssprecher aber und Tor wird die Zeit überschreiten.
-20	8	Wer im Wort ausufert, wird verabscheut werden, und wer sich Gewalt anmasst, wird gehasst werden.
-20	9	Es gibt einen Mann, dem im Schlimmen sein Weg gelingt, und es gibt einen Fund zur Minderung.
-20	10	Es gibt ein Geben, das dir nicht vorteilhaft sein wird, und es gibt ein Geben, dessen Vergeltung doppelt ist.
-20	11	Es gibt eine Minderung um des Ansehens willen, und es gibt einen, der aus der Niedrigkeit das Haupt aufgehoben hat.
-20	12	Es gibt einen, der viel für wenig kauft und es siebenfach bezahlt.
-20	13	Der Weise in Worten wird sich liebenswert machen, die Gnaden der Törichten aber werden ausgegossen werden.
-20	14	Das Geben eines Toren wird dir nicht vorteilhaft sein; denn seine Augen sind viele statt eines.
-20	15	Wenig wird er geben und viel schelten und seinen Mund öffnen wie ein Ausrufer; heute wird er leihen und morgen zurückfordern: hassenswert ist ein solcher Mensch.
-20	16	Ein Törichter wird sagen: «Ich habe keinen Freund, und es gibt keinen Dank für mein Gutes.»
-20	17	Die sein Brot essen, sind übel mit der Zunge. Wie oft und wie viele werden ihn auslachen!
-20	18	Eher ein Ausgleiten auf dem Erdboden als mit der Zunge; so wird der Fall der Schlimmen in Eile da sein.
-20	19	Ein Mensch ohne Anmut: eine Geschichte zu ungelegener Zeit; im Mund der Unerzogenen wird sie beständig sein.
-20	20	Aus dem Mund eines Törichten wird ein Gleichnis verworfen werden; denn er wird es nicht zu seiner Zeit sagen.
-20	21	Es gibt einen, der aus Bedürftigkeit gehindert wird zu sündigen, und in seiner Rast wird es ihn nicht stechen.
-20	22	Es gibt einen, der sein Leben verliert um der Scham willen, und durch das Angesicht eines Toren wird er es verlieren.
-20	23	Es gibt einen, der der Scham wegen einem Freund etwas verspricht, und er hat ihn sich ohne Grund zum Feind erworben.
-20	24	Ein böser Fehl an einem Menschen ist die Lüge; im Mund der Unerzogenen wird sie beständig sein.
-20	25	Wählenswerter ist ein Dieb als einer, der beständig ist in der Lüge; beide aber werden den Untergang erben.
-20	26	Der Charakter eines lügnerischen Menschen ist Unehre, und seine Scham ist beständig bei ihm.
-20	27	Der Weise in Worten wird sich selbst voranbringen, und ein kluger Mensch wird den Grossen gefallen.
-20	28	Wer den Boden bearbeitet, wird seinen Stapel erhöhen, und wer den Grossen gefällt, wird für Unrecht Sühne schaffen.
-20	29	Gastgeschenke und Gaben machen die Augen der Weisen blind, und wie ein Maulkorb im Mund wehren sie Zurechtweisungen ab.
-20	30	Verborgene Weisheit und ein Schatz, der nicht offenbar ist: welcher Nutzen ist an beiden?
-20	31	Besser ist ein Mensch, der seine Torheit verbirgt, als ein Mensch, der seine Weisheit verbirgt.
-21	1	Kind, hast du gesündigt, so füge nichts mehr hinzu, und wegen deiner früheren Sünden flehe.
-21	2	Wie vor dem Angesicht einer Schlange fliehe vor der Sünde; denn wenn du herzutrittst, wird sie dich beissen. Zähne eines Löwen sind ihre Zähne, die die Menschen ums Leben bringen.
-21	3	Wie ein zweischneidiges Schwert ist alle Gesetzlosigkeit; für ihren Schlag gibt es nichts, das heil macht.
-21	4	Einschüchterung und Übermut werden Reichtum verwüsten; so wird das Haus eines Hochmütigen verwüstet werden.
-21	5	Das Flehen eines Armen geht aus dem Mund bis zu seinen Ohren, und sein Urteil kommt in Eile.
-21	6	Wer Zurechtweisung hasst, ist in der Spur des Sünders, und wer den Herrn fürchtet, wird im Herzen umkehren.
-21	7	Bekannt ist von ferne, wer mit der Zunge mächtig ist; der Vernünftige aber weiss, wann er ausgleitet.
-21	8	Wer sein Haus mit fremdem Geld baut, ist wie einer, der seine Steine für den Winter zusammenbringt.
-21	9	Zusammengebrachtes Werg ist die Versammlung der Gesetzlosen, und ihre Vollendung ist eine Feuerflamme.
-21	10	Der Weg der Sünder ist geglättet, frei von Steinen, doch zuletzt ist auf ihm die Grube des Totenreichs.
-21	11	Wer das Gesetz bewahrt, gewinnt die Oberhand über das, was er im Sinn hat, und die Vollendung der Furcht des Herrn ist Weisheit.
-21	12	Wer nicht gewitzt ist, wird nicht erzogen werden; es gibt aber eine Verschlagenheit, die Bitterkeit mehrt.
-21	13	Das Wissen des Weisen wird sich mehren wie eine Flut und sein Rat wie eine Quelle des Lebens.
-21	14	Die Innereien eines Törichten sind wie ein zerbrochener Behälter, und kein Wissen wird er festhalten.
-21	15	Hört ein Erfahrener ein weises Wort, so wird er es loben und ihm etwas hinzufügen; hört es, wer prasst, so missfällt es ihm, und er wendet es ab hinter seinen Rücken.
-21	16	Die Darlegung eines Törichten ist wie eine Bürde auf dem Weg, auf den Lippen eines Verständigen aber wird Gnade gefunden werden.
-21	17	Der Mund eines Klugen wird in der Gemeinde gesucht werden, und seine Worte wird man im Herzen überdenken.
-21	18	Wie ein Haus, das zunichte geworden ist, so ist einem Törichten die Weisheit, und das Wissen eines Unverständigen sind undurchdachte Worte.
-21	19	Fussfesseln an den Füssen eines Unvernünftigen ist die Erziehung und wie Handfesseln an der rechten Hand.
-21	20	Ein Törichter erhöht beim Lachen seine Stimme, ein gewitzter Mann aber wird kaum still lächeln.
-21	21	Wie goldener Schmuck ist dem Klugen die Erziehung und wie eine Armkette am rechten Arm.
-21	22	Der Fuss eines Törichten ist schnell ins Haus hinein, ein vielerfahrener Mensch aber wird sich schämen vor dem Angesicht.
-21	23	Ein Tor beugt sich von der Tür aus ins Haus vor, ein wohlerzogener Mann aber wird draussen stehen bleiben.
-21	24	Unerzogenheit eines Menschen ist es, an der Tür mit anzuhören, der Kluge aber wird durch die Unehre beschwert werden.
-21	25	Die Lippen Fremder werden davon erzählen, die Worte der Klugen aber werden auf der Waage gewogen werden.
-21	26	Im Mund der Törichten ist ihr Herz, das Herz der Weisen aber ist ihr Mund.
-21	27	Wenn der Gottlose den Satan verflucht, verflucht er selbst seine eigene Seele.
-21	28	Seine eigene Seele besudelt, wer tuschelt, und in der Nachbarschaft wird er gehasst werden.
-22	1	Einem beschmierten Stein wird der Träge an die Seite gestellt, und jeder wird über seine Unehre zischen.
-22	2	Einem Kotballen aus den Misthaufen wird der Träge an die Seite gestellt; jeder, der ihn aufliest, wird die Hand abschütteln.
-22	3	Eine Scham für den Vater ist die Geburt eines Unerzogenen, eine Tochter aber wird zur Minderung.
-22	4	Eine kluge Tochter wird ihren Mann erben, die aber beschämt, ist dem, der sie gezeugt hat, zur Betrübnis.
-22	5	Vater und Mann beschämt die Kühne, und von beiden wird sie entehrt werden.
-22	6	Klänge in der Trauer: eine Erzählung zu ungelegener Zeit; Geisselungen aber und Erziehung gehören zu jeder Zeit zur Weisheit.
-22	9	Einer, der eine Scherbe zusammenleimt, ist, wer einen Törichten lehrt, einer, der einen Schlafenden aus tiefem Schlaf aufweckt.
-22	10	Einem Schläfrigen erzählt, wer einem Törichten erzählt, und bei der Vollendung wird er sagen: «Was ist?»
-22	11	Über einen Toten weine, denn das Licht ist ihm ausgegangen, und über einen Törichten weine, denn die Einsicht ist ihm ausgegangen. Lieber weine über einen Toten, denn er ruht aus; das Leben des Törichten aber ist böser als der Tod.
-22	12	Die Trauer um einen Toten: sieben Tage; die um einen Törichten aber und Gottlosen: alle Tage seines Lebens.
-22	13	Mit einem Toren mehre nicht das Wort, und zu einem Unverständigen geh nicht hin. Hüte dich vor ihm, damit du keine Mühe hast und nicht besudelt wirst, wenn er sich schüttelt. Weiche von ihm, und du wirst Rast finden und nicht verdriesslich werden an seinem Wahnsinn.
-22	14	Was wird schwerer sein als Blei? Und was ist sein Name, wenn nicht «Törichter»?
-22	15	Unter Sand und Salz und einem Klumpen Eisen standzuhalten ist leichter als unter einem unverständigen Menschen.
-22	16	Ein hölzerner Binder, in einen Bau eingebunden, wird im Erdbeben nicht zerfallen; so wird ein Herz, festgemacht auf dem Gedanken des Rats, zu gegebener Zeit nicht verzagt sein.
-22	17	Ein Herz, verankert auf einem Denken der Einsicht, ist wie Schmuck aus Sandputz an einer geschabten Wand.
-22	18	Palisaden, die auf einer Anhöhe stehen, werden dem Wind gegenüber nicht ausharren; so wird ein verzagtes Herz auf dem Gedanken eines Törichten keiner Furcht gegenüber ausharren.
-22	19	Wer ins Auge sticht, wird Tränen herabführen, und wer ins Herz sticht, legt Empfinden offen.
-22	20	Wer einen Stein auf Vögel wirft, scheucht sie davon, und wer einen Freund beschimpft, wird die Freundschaft zerfallen lassen.
-22	21	Hast du gegen einen Freund das Schwert gezogen, so gib die Hoffnung nicht auf; denn es gibt eine Heimkehr.
-22	22	Hast du gegen einen Freund den Mund geöffnet, so sei nicht besorgt; denn es gibt eine Aussöhnung — ausser bei Schmach und Hochmut und Offenbarung eines Geheimnisses und arglistigem Schlag: vor diesen Dingen wird jeder Freund entrinnen.
-22	23	Erwirb Glauben beim Nächsten in der Armut, damit du an seinen Gütern zusammen mit ihm voll werdest; in der Zeit der Bedrängnis halte bei ihm durch, damit du an seinem Erbe miterbst.
-22	24	Vor dem Feuer: Dampf des Glutofens und Rauch; so vor dem Blut: Verunglimpfungen.
-22	25	Einen Freund zu schirmen, werde ich mich nicht schämen, und vor seinem Angesicht werde ich mich nicht verbergen.
-22	26	Und wenn mir um seinetwillen Schlimmes widerfährt, wird jeder, der es hört, sich vor ihm hüten.
-22	27	Wer wird eine Wache an meinen Mund geben und auf meine Lippen ein gewitztes Siegel, damit ich nicht durch sie falle und meine Zunge mich nicht vertilgt?
-23	1	Herr, Vater und Gebieter meines Lebens, verlass mich nicht bei ihrem Rat, lass mich nicht durch sie fallen.
-23	2	Wer wird Geisselungen über meine Gedanken stellen und über mein Herz die Erziehung der Weisheit, damit sie meine Versehen nicht schonen und ihre Sünden nicht durchgehen lassen,
-23	3	damit sich meine Unwissenheit nicht mehrt und meine Sünden nicht ausufern und ich nicht falle vor den Entgegenstehenden und mein Feind nicht schadenfroh ist über mich?
-23	4	Herr, Vater und Gott meines Lebens, Höhenflug der Augen gib mir nicht,
-23	5	und Begierde wende von mir ab.
-23	6	Der Trieb des Bauches und das Beilager sollen mich nicht erfassen, und einer unverschämten Seele liefere mich nicht aus.
-23	7	Die Erziehung des Mundes hört, Kinder; wer sie bewahrt, wird nicht gefangen werden.
-23	8	Durch seine Lippen wird der Sünder erfasst werden, und der Verunglimpfer und der Hochmütige werden durch sie straucheln.
-23	9	Den Eid gewöhne deinem Mund nicht an, und das Nennen des Heiligen gewöhne dir nicht an.
-23	10	Denn wie ein Hausknecht, bei dem beständig nachgeforscht wird, an Striemen nicht geringer werden wird, so wird auch, wer schwört und die ganze Zeit den Namen nennt, von Sünde nicht rein werden.
-23	11	Ein Mann, der viel schwört, wird voll werden von Gesetzlosigkeit, und von seinem Haus wird die Plage nicht weichen. Verschuldet er sich, so ist seine Sünde auf ihm, und sieht er darüber hinweg, so hat er zweifach gesündigt; und hat er ins Leere geschworen, wird er nicht gerecht gesprochen werden, denn voll Trübsal wird sein Haus werden.
-23	12	Es gibt einen Ausdruck, der dem Tod gegenübergestellt ist; er werde nicht gefunden im Erbe Jakobs. Denn von den Gottesfürchtigen wird dies alles weichen, und in Sünden werden sie sich nicht wälzen.
-23	13	Unflätige Unerzogenheit gewöhne deinem Mund nicht an; denn in ihr ist ein Wort der Sünde.
-23	14	Gedenke deines Vaters und deiner Mutter, denn du sitzt inmitten der Grossen bei, damit du dich nicht etwa vor ihnen vergisst und durch deinen Brauch töricht wirst; und du wirst wollen, du wärest nicht geboren, und wirst den Tag deiner Geburt verfluchen.
-23	15	Ein Mensch, der sich Worte der Schmach angewöhnt, wird in all seinen Tagen nicht erzogen werden.
-23	16	Zwei Arten mehren Sünden, und die dritte wird Zorn bringen:
-23	17	eine heisse Seele wie brennendes Feuer, sie wird nicht erlöschen, bis sie verschlungen ist; ein unzüchtiger Mensch in seinem Leib aus Fleisch, er wird nicht aufhören, bis er ein Feuer zum Brennen bringt; einem unzüchtigen Menschen ist jedes Brot wohlschmeckend, er wird nicht zur Ruhe kommen, bis er stirbt.
-23	18	Ein Mensch, der von seinem Bett abweicht, der in seiner Seele spricht: «Wer sieht mich? Finsternis ist rings um mich, und die Wände bedecken mich, und keiner sieht mich; was soll ich besorgt sein? Meiner Sünden wird der Höchste nicht gedenken.»
-23	19	Und die Augen der Menschen sind seine Furcht, und er hat nicht erkannt, dass die Augen des Herrn zehntausendmal lichter sind als die Sonne; sie sehen alle Wege der Menschen an und nehmen bis in die verborgenen Teile wahr.
-23	20	Bevor alles geschaffen wurde, ist es von ihm erkannt, so auch, nachdem es vollendet ist.
-23	21	An diesem wird Rache genommen werden auf den Strassen der Stadt, und wo er es nicht vermutete, wird er gegriffen werden.
-23	22	So auch eine Frau, die ihren Mann verlässt und einen Erben von einem Fremden hinstellt.
-23	23	Denn erstens war sie dem Gesetz des Höchsten ungehorsam, und zweitens hat sie sich an ihrem Mann verschuldet, und drittens hat sie in Unzucht die Ehe gebrochen und von einem fremden Mann Kinder hingestellt.
-23	24	Sie wird vor die Gemeinde hinausgeführt werden, und über ihre Kinder wird ein Besuch kommen.
-23	25	Ihre Kinder werden nicht Wurzel treiben, und ihre Zweige werden keine Frucht bringen.
-23	26	Sie wird ihr Gedenken zum Fluch zurücklassen, und ihre Schmach wird nicht ausgelöscht werden.
-23	27	Und die Zurückgelassenen werden erkennen, dass nichts besser ist als die Furcht des Herrn und nichts süsser, als auf die Gebote des Herrn achtzuhaben.
-24	1	Die Weisheit wird ihre Seele loben, und mitten in ihrem Volk wird sie sich rühmen.
-24	2	In der Gemeinde des Höchsten wird sie ihren Mund öffnen, und vor seiner Streitmacht wird sie sich rühmen.
-24	3	Ich ging hervor aus dem Mund des Höchsten, und wie ein Schwaden bedeckte ich die Erde.
-24	4	Ich schlug in der Höhe mein Zelt auf, und mein Thron war in einer Wolkensäule.
-24	5	Das Rund des Himmels umrundete ich allein, und in der Tiefe der Abgründe ging ich umher.
-24	6	In den Wellen des Meeres und auf der ganzen Erde und in jedem Volk und jeder Nation erwarb ich mir Besitz.
-24	7	Bei all diesen suchte ich Rast: In wessen Erbe werde ich übernachten?
-24	8	Da gebot mir der Schöpfer von allem, und der mich geschaffen hat, brachte mein Zelt zur Ruhe und sprach: «Schlage in Jakob dein Zelt auf, und erbe in Israel!»
-24	9	Vor der Weltzeit, von Anfang an schuf er mich, und bis in Ewigkeit werde ich nicht ausgehen.
-24	10	Im heiligen Zelt tat ich vor ihm Dienst, und so wurde ich in Zion festgemacht.
-24	11	In der geliebten Stadt brachte er mich ebenso zur Ruhe, und in Jerusalem ist meine Vollmacht.
-24	12	Und ich schlug Wurzeln in einem verherrlichten Volk, im Anteil des Herrn, seines Erbes.
-24	13	Wie eine Zeder wurde ich erhöht auf dem Libanon und wie eine Zypresse auf den Bergen des Hermon.
-24	14	Wie eine Palme wurde ich erhöht in En-Gedi und wie Rosengesträuch in Jericho, wie ein Ölbaum von Wohlgestalt in der Ebene, und ich wurde erhöht wie eine Platane.
-24	15	Wie Zimt und Aspalath gab ich Duft von Balsamen, und wie auserlesene Myrrhe verteilte ich Wohlgeruch, wie Galbanum und Räucherklaue und Tropfharz und wie Dampf von Weihrauch im Zelt.
-24	16	Ich streckte wie eine Terebinthe meine Zweige aus, und meine Zweige sind Zweige der Herrlichkeit und der Gnade.
-24	17	Ich liess wie ein Weinstock Gnade sprossen, und meine Blumen sind Frucht von Ansehen und Reichtum.
-24	19	Tretet herzu zu mir, die ihr mich begehrt, und werdet voll von meinem Ertrag.
-24	20	Denn das Gedenken an mich ist süsser als Honig und mein Erbe süsser als die Honigwabe.
-24	21	Die mich essen, werden weiter hungern, und die mich trinken, werden weiter dürsten.
-24	22	Wer mir gehorcht, wird nicht zuschanden werden, und die in mir wirken, werden nicht sündigen.
-24	23	Dies alles ist das Buch des Bundes Gottes, des Höchsten, das Gesetz, das uns Mose geboten hat, als Erbe für die Versammlungen Jakobs.
-24	25	Es lässt Weisheit voll werden wie der Pischon und wie der Tigris in den Tagen der neuen Früchte.
-24	26	Es macht Einsicht voll wie der Eufrat und wie der Jordan in den Tagen der Ernte.
-24	27	Es legt Erziehung offen wie Licht, wie der Gihon in den Tagen der Weinlese.
-24	28	Der Erste hat es nicht vollendet, sie zu erkennen, und so hat auch der Letzte ihr nicht nachgespürt.
-24	29	Denn über das Meer hinaus hat sich ihr Gedanke gemehrt und ihr Rat über den grossen Abgrund hinaus.
-24	30	Und ich ging wie ein Wassergraben aus einem Strom und wie eine Wasserleitung hinaus in das Paradies.
-24	31	Ich sprach: «Ich will meinem Garten zu trinken geben und mein Beet betrunken machen.» Und siehe, der Wassergraben wurde mir zum Strom, und mein Strom wurde zum Meer.
-24	32	Noch will ich Erziehung wie die Frühe erleuchten und sie offenlegen bis in die Ferne.
-24	33	Noch will ich Lehre wie Weissagung ausgiessen und sie zurücklassen bis in die Geschlechter der Ewigkeiten.
-24	34	Seht, dass ich mich nicht für mich allein gemüht habe, sondern für alle, die sie suchen.
-25	1	In dreien bin ich schön geworden, und schön bin ich aufgestanden vor dem Herrn und den Menschen: Eintracht von Brüdern und Freundschaft unter Nächsten und Frau und Mann, die sich miteinander vertragen.
-25	2	Drei Arten aber hasst meine Seele, und vor ihrem Leben empfinde ich sehr Ekel: einen Armen, der hochmütig ist, und einen Reichen, der ein Lügner ist, einen Greis, der ein Ehebrecher ist und an Einsicht geringer wird.
-25	3	In der Jugend hast du nicht zusammengebracht, und wie könntest du finden in deinem Alter?
-25	4	Wie schön ist dem grauen Haar das Gericht und den Älteren, Rat zu erkennen!
-25	5	Wie schön ist die Weisheit von Greisen und bei denen, die verherrlicht sind, Gedanke und Rat!
-25	6	Der Kranz der Greise ist Vielerfahrenheit, und ihr Ruhm ist die Furcht des Herrn.
-25	7	Neun Vermutungen habe ich im Herzen wohl gepriesen, und die zehnte will ich auf der Zunge sagen: Ein Mensch, der an Kindern fröhlich ist, der lebt und auf den Fall der Feinde schaut.
-25	8	Wohl dem, der mit einer verständigen Frau zusammenwohnt, und dem, der mit der Zunge nicht ausgeglitten ist, und dem, der nicht als Sklave gedient hat einem, der seiner unwürdig ist.
-25	9	Wohl dem, der Klugheit gefunden hat, und dem, der in die Ohren derer erzählt, die hören.
+3	4	wer seine Mutter in Ehren hält, gleicht einem, der Schätze sammelt.
+3	5	Wer den Vater ehrt, wird Freude haben an seinen Kindern, am Tag seines Gebets wird er erhört.
+3	6	Wer dem Vater Ehre erweist, wird lange leben, und wer auf den Herrn hört, wird seiner Mutter Ruhe geben;
+3	7	wie Gebietern wird er als Sklave denen dienen, die ihn gezeugt und geboren haben.
+3	8	Mit Tat und Wort ehre deinen Vater, damit sein Segen über dich kommt.
+3	9	Denn der Segen des Vaters festigt die Häuser der Kinder, der Fluch der Mutter aber reisst die Grundmauern aus.
+3	10	Mach dir keine Ehre aus der Schande deines Vaters; des Vaters Schande ist dir keine Ehre.
+3	11	Denn die Ehre eines Menschen kommt aus der Ehre seines Vaters, und eine Mutter ohne Ehre ist den Kindern eine Schmach.
+3	12	Kind, nimm dich deines Vaters an, wenn er alt ist, betrübe ihn nicht, solange er am Leben ist!
+3	13	Auch wenn ihm die Einsicht schwindet, hab Nachsicht, verachte ihn nicht in der Fülle deiner Kraft!
+3	14	Denn die Wohltat am Vater wird nicht vergessen, an der Stelle der Sünden wird sie dir aufgebaut.
+3	15	Am Tag deiner Bedrängnis wird deiner gedacht; wie Reif unter heiterem Himmel, so schmelzen deine Sünden.
+3	16	Wie ein Lästerer ist, wer den Vater im Stich lässt, vom Herrn verflucht, wer seine Mutter erzürnt.
+3	17	Kind, was du tust, das tu mit Sanftmut, so wirst du geliebt von dem, der Gott gefällt.
+3	18	Je grösser du bist, desto mehr erniedrige dich selbst, so wirst du Gnade finden vor dem Herrn.
+3	20	Denn gross ist die Macht des Herrn, von den Niedrigen wird er verherrlicht.
+3	21	Was dir zu schwer ist, das suche nicht, was deine Kraft übersteigt, das erforsche nicht!
+3	22	Was dir aufgetragen ist, dem sinne nach; denn das Verborgene brauchst du nicht.
+3	23	Misch dich nicht vorwitzig in das, was über deine Aufgaben hinausgeht; denn mehr, als menschliche Einsicht fasst, ist dir gezeigt worden.
+3	24	Denn viele hat ihre Einbildung in die Irre geführt, böses Mutmassen liess ihr Denken ausgleiten.
+3	26	Ein hartes Herz wird am Ende Böses erleiden, wer die Gefahr liebt, kommt in ihr um.
+3	27	Ein hartes Herz trägt schwer an Mühsal, der Sünder häuft Sünde auf Sünde.
+3	28	Für die Trübsal des Hochmütigen gibt es keine Heilung; denn ein böses Gewächs hat in ihm Wurzeln geschlagen.
+3	29	Das Herz des Einsichtigen sinnt einem Spruch nach, ein Ohr, das zuhört, wünscht sich der Weise.
+3	30	Wasser löscht loderndes Feuer, Almosen schafft Sühne für Sünden.
+3	31	Wer Dank erweist, denkt an die Zukunft; kommt er zu Fall, so findet er Halt.
+4	1	Kind, enthalte dem Armen nicht vor, wovon er lebt, lass die Augen des Notleidenden nicht warten!
+4	2	Betrübe keine hungernde Seele, reize keinen zum Zorn, der weder aus noch ein weiss!
+4	3	Ein gereiztes Herz bring nicht noch mehr in Aufruhr, lass den Bedürftigen nicht auf deine Gabe warten!
+4	4	Stoss den bedrängten Bittsteller nicht zurück, wende dein Angesicht nicht ab vom Armen!
+4	5	Vom Flehenden wende dein Auge nicht ab, gib keinem Menschen Anlass, dich zu verfluchen!
+4	6	Denn verflucht er dich in der Bitterkeit seiner Seele, so erhört der sein Flehen, der ihn gemacht hat.
+4	7	Mach dich in der Versammlung beliebt, vor einem Grossen beuge dein Haupt!
+4	8	Neige dem Armen dein Ohr, antworte ihm sanft mit Worten des Friedens!
+4	9	Reiss den, der Unrecht leidet, aus der Hand dessen, der Unrecht tut, sei nicht verzagt, wenn du zu Gericht sitzt!
+4	10	Sei den Waisen wie ein Vater und ihrer Mutter anstelle des Mannes, dann wirst du sein wie ein Sohn des Höchsten, und er wird dich mehr lieben als deine Mutter.
+4	11	Die Weisheit erhöht ihre Söhne, sie nimmt sich derer an, die sie suchen.
+4	12	Wer sie liebt, liebt das Leben; wer sich früh am Morgen zu ihr aufmacht, wird erfüllt von Fröhlichkeit.
+4	13	Wer an ihr festhält, erbt Ehre, und wo er einkehrt, segnet der Herr.
+4	14	Die ihr dienen, dienen dem Heiligen, und die sie lieben, liebt der Herr.
+4	15	Wer ihr gehorcht, wird Völker richten, wer auf sie achtet, wohnt getrost.
+4	16	Traut er ihr, so wird er sie erben, und seine Nachkommen behalten sie in Besitz.
+4	17	Denn zuerst geht sie mit ihm auf gewundenen Wegen, bringt Furcht und Verzagtheit über ihn und quält ihn mit ihrer Erziehung, bis sie seiner Seele traut, und prüft ihn mit ihren Satzungen.
+4	18	Dann kehrt sie auf geradem Weg zu ihm zurück, macht ihn fröhlich und offenbart ihm, was sie verborgen hält.
+4	19	Geht er in die Irre, so verlässt sie ihn und liefert ihn seinem Untergang in die Hände.
+4	20	Achte auf den rechten Augenblick und hüte dich vor Bösem, schäme dich nicht, wo es um dich selbst geht!
+4	21	Denn es gibt eine Scham, die Sünde nach sich zieht, und es gibt eine Scham, die Ehre und Gnade ist.
+4	22	Sieh nicht auf die Person, wenn es dir selbst schadet, lass dich nicht aus Scheu zu Fall bringen!
+4	23	Halte kein Wort zurück, wenn die Zeit es fordert!
+4	24	Denn am Wort erkennt man die Weisheit und die Erziehung an dem, was die Zunge spricht.
+4	25	Widersprich nicht der Wahrheit, schäme dich, wo dir Erziehung fehlt!
+4	26	Schäme dich nicht, deine Sünden zu bekennen, stemm dich nicht gegen die Strömung des Flusses!
+4	27	Mach dich nicht zum Teppich für einen Toren, sieh nicht auf die Person des Mächtigen!
+4	28	Bis zum Tod kämpfe für die Wahrheit, und der Herr Gott wird für dich streiten.
+4	29	Sei nicht dreist mit der Zunge und träge und schlaff im Tun!
+4	30	Sei nicht wie ein Löwe in deinem Haus und launisch gegen deine Knechte!
+4	31	Deine Hand sei nicht ausgestreckt zum Nehmen und beim Zurückgeben verschlossen.
+5	1	Bau nicht auf dein Geld, sag nicht: «Ich habe ausgesorgt.»
+5	2	Folge nicht deinen Gelüsten und deiner Kraft, um zu leben, wie dein Herz begehrt.
+5	3	Sag nicht: «Wer kann mir etwas anhaben?» Denn der Herr wird es gewiss rächen.
+5	4	Sag nicht: «Ich habe gesündigt, und was ist mir schon geschehen?» Denn der Herr ist langmütig.
+5	5	Rechne nicht so furchtlos mit der Sühne, dass du Sünde auf Sünde häufst.
+5	6	Sag nicht: «Sein Erbarmen ist gross, er schafft Sühne für die Menge meiner Sünden.» Denn Güte und Zorn sind bei ihm, auf den Sündern lastet sein Grimm.
+5	7	Zögere nicht, zum Herrn umzukehren, schieb es nicht auf von Tag zu Tag; denn plötzlich bricht der Zorn des Herrn hervor, und zur Zeit der Rache gehst du zugrunde.
+5	8	Bau nicht auf unrecht erworbenes Geld, denn es nützt dir nichts am Tag der Trübsal.
+5	9	Worfle nicht bei jedem Wind, schlag nicht jeden Pfad ein: So ist der doppelzüngige Sünder.
+5	10	Steh fest in deiner Einsicht, eines sei dein Wort!
+5	11	Sei schnell zum Hören, doch mit Langmut gib Antwort!
+5	12	Hast du Einsicht, so antworte deinem Nächsten; wenn nicht, so leg die Hand auf den Mund.
+5	13	Ehre und Schande liegen im Reden; die eigene Zunge bringt den Menschen zu Fall.
+5	14	Lass dich nicht Zuträger nennen, lauere mit deiner Zunge keinem auf; denn Schande trifft den Dieb und ein böses Urteil den Doppelzüngigen.
+5	15	Im Grossen wie im Kleinen versieh dich nicht, werde nicht aus einem Freund zum Feind; denn ein übler Ruf erbt Schande und Schmach: So ist der doppelzüngige Sünder.
+6	2	Folge nicht hochmütig dem Rat deiner Seele, sonst wird deine Seele zerrissen wie ein Stier.
+6	3	Deine Blätter frisst du auf, deine Früchte verlierst du, und zurück bleibst du wie dürres Holz.
+6	4	Böse Gelüste richten den zugrunde, der sie hegt, und geben ihn der Schadenfreude seiner Feinde preis.
+6	5	Ein süsser Mund mehrt die Freunde, eine gewinnende Zunge die freundlichen Grüsse.
+6	6	Viele sollen mit dir in Frieden leben, doch dein Ratgeber sei einer unter tausend.
+6	7	Gewinnst du einen Freund, so gewinne ihn durch Prüfung, und trau ihm nicht zu schnell.
+6	8	Denn mancher ist Freund, solange es ihm gelegen ist, doch am Tag deiner Bedrängnis bleibt er nicht bei dir.
+6	9	Mancher ist Freund und wird zum Feind, euren Streit deckt er auf, dir zur Schmach.
+6	10	Mancher ist Freund und teilt deinen Tisch, doch am Tag deiner Bedrängnis bleibt er nicht bei dir.
+6	11	In deinen guten Tagen ist er wie du selbst und führt bei deinem Gesinde das grosse Wort.
+6	12	Wirst du erniedrigt, wendet er sich gegen dich und hält sich vor dir verborgen.
+6	13	Von deinen Feinden halte dich fern, vor deinen Freunden nimm dich in Acht!
+6	14	Ein treuer Freund ist ein starker Schutz; wer ihn findet, hat einen Schatz gefunden.
+6	15	Ein treuer Freund ist durch nichts zu ersetzen, keine Waage wiegt seine Schönheit auf.
+6	16	Ein treuer Freund ist eine Arznei des Lebens; die den Herrn fürchten, werden ihn finden.
+6	17	Wer den Herrn fürchtet, führt seine Freundschaft recht, denn wie er ist, so ist auch, wer ihm nahesteht.
+6	18	Kind, von Jugend an wähle dir Erziehung, so findest du Weisheit, bis dein Haar ergraut.
+6	19	Wie einer, der pflügt und sät, komm zu ihr und warte auf ihre guten Früchte; denn bei ihrem Anbau mühst du dich wenig, und bald isst du von ihrem Ertrag.
+6	20	Wie rau ist sie für die Ungebildeten! Wer ohne Verstand ist, hält bei ihr nicht aus.
+6	21	Wie ein schwerer Prüfstein liegt sie auf ihm, und rasch wirft er sie von sich.
+6	22	Denn die Weisheit ist, was ihr Name sagt, und nur wenigen zeigt sie sich.
+6	23	Höre, Kind, nimm mein Urteil an, schlag meinen Rat nicht aus!
+6	24	Leg deine Füsse in ihre Fussfesseln, deinen Hals in ihren Halsring!
+6	25	Stemm deine Schulter unter sie und trage sie, werde ihrer Fesseln nicht überdrüssig!
+6	26	Mit deiner ganzen Seele komm zu ihr, mit deiner ganzen Kraft halte dich an ihre Wege!
+6	27	Spür ihr nach und suche, und sie gibt sich dir zu erkennen; hast du sie ergriffen, so lass sie nicht mehr los!
+6	28	Denn am Ende findest du Rast bei ihr, und sie wird dir zur Fröhlichkeit.
+6	29	Dann werden dir ihre Fussfesseln zu starkem Schutz und ihre Halsringe zum Gewand der Herrlichkeit.
+6	30	Denn goldener Schmuck liegt auf ihr, und ihre Fesseln sind eine Kordel aus Blaupurpur.
+6	31	Als Gewand der Herrlichkeit ziehst du sie an, als Kranz des Jubels setzt du sie dir auf.
+6	32	Wenn du willst, Kind, wirst du erzogen, setzt du deine Seele daran, wirst du klug.
+6	33	Hörst du gern zu, so nimmst du auf, neigst du dein Ohr, so wirst du weise.
+6	34	Tritt in den Kreis der Alten: Wer ist weise? An den halte dich!
+6	35	Sei bereit, jeder göttlichen Erzählung zu lauschen, kein Spruch der Einsicht soll dir entgehen.
+6	36	Siehst du einen Einsichtigen, so mach dich früh zu ihm auf, dein Fuss soll die Stufen seiner Tür abtreten.
+6	37	Bedenke die Satzungen des Herrn, über seine Gebote sinne beständig; er selbst macht dein Herz fest, und das Verlangen nach Weisheit wird dir geschenkt.
+7	1	Tu nichts Böses, so holt dich das Böse nicht ein.
+7	2	Geh dem Unrecht aus dem Weg, so geht es dir aus dem Weg.
+7	3	Sohn, säe nicht in die Furchen des Unrechts, sonst erntest du es siebenfach.
+7	4	Verlange vom Herrn keine Herrschaft, vom König keinen Ehrenplatz!
+7	5	Sprich dich vor dem Herrn nicht selbst gerecht, spiel vor dem König nicht den Weisen!
+7	6	Strebe nicht danach, Richter zu werden; du könntest zu schwach sein, das Unrecht zu tilgen, vor einem Mächtigen Ehrfurcht haben und einen Stolperstein auf deinen geraden Weg legen.
+7	7	Versündige dich nicht an der Bürgerschaft der Stadt, bring dich nicht selbst zu Fall vor der Menge!
+7	8	Verstrick dich nicht zweimal in dieselbe Sünde; denn schon für die eine bleibst du nicht ungestraft.
+7	9	Sag nicht: «Er wird auf meine vielen Gaben sehen; bringe ich sie Gott, dem Höchsten, dar, so nimmt er sie an.»
+7	10	Sei nicht verzagt in deinem Gebet, versäume nicht, Almosen zu geben!
+7	11	Lache keinen Menschen aus, dessen Seele verbittert ist; denn einer ist da, der erniedrigt und erhöht.
+7	12	Pflüge keine Lüge gegen deinen Bruder, tu dem Freund nicht dasselbe an!
+7	13	Sei zu keinerlei Lüge bereit; denn wer bei ihr bleibt, den führt sie nicht zum Guten.
+7	14	Schwatze nicht im Kreis der Alten, sag im Gebet kein Wort zweimal!
+7	15	Hasse nicht die mühsame Arbeit noch den Ackerbau, den der Höchste schuf.
+7	16	Zähl dich nicht zur Schar der Sünder; denk daran: Der Zorn lässt nicht auf sich warten.
+7	17	Erniedrige dich tief; denn die Rache am Gottlosen ist Feuer und Wurm.
+7	18	Tausche keinen Freund um Geldes willen, keinen echten Bruder gegen Gold aus Ofir!
+7	19	Wende dich nicht ab von einer weisen und guten Frau; denn ihre Anmut ist mehr wert als Gold.
+7	20	Tu keinem Haussklaven ein Leid an, der redlich arbeitet, keinem Tagelöhner, der sich mit ganzer Seele einsetzt!
+7	21	Einen einsichtigen Haussklaven soll deine Seele lieben; bring ihn nicht um seine Freiheit!
+7	22	Hast du Vieh, so sieh nach ihm; ist es dir nützlich, so behalte es.
+7	23	Hast du Kinder, so erziehe sie, beuge ihnen von Jugend an den Nacken.
+7	24	Hast du Töchter, so wache über ihren Leib, zeig ihnen kein heiteres Gesicht.
+7	25	Gib eine Tochter zur Frau, so hast du ein grosses Werk vollbracht; einem einsichtigen Mann schenke sie.
+7	26	Hast du eine Frau nach deinem Sinn, so verstoss sie nicht; einer, die dir verhasst ist, vertrau dich nicht an.
+7	27	Mit deinem ganzen Herzen ehre deinen Vater, die Wehen deiner Mutter vergiss nicht!
+7	28	Denk daran: Durch sie bist du geboren; wie willst du ihnen vergelten, was sie für dich getan haben?
+7	29	Mit deiner ganzen Seele hab Ehrfurcht vor dem Herrn, seine Priester achte hoch!
+7	30	Mit deiner ganzen Kraft liebe den, der dich gemacht hat, die ihm dienen, lass nicht im Stich!
+7	31	Fürchte den Herrn und ehre den Priester, gib ihm seinen Anteil, wie dir geboten ist: die Erstlinge und das Schuldopfer, die Gabe der Vorderkeule und das Schlachtopfer der Heiligung und die Erstlinge der heiligen Dinge.
+7	32	Auch dem Armen streck deine Hand entgegen, damit dein Segen vollkommen wird.
+7	33	Eine Gabe findet Gunst bei allem, was lebt; auch dem Toten versage die Gunst nicht.
+7	34	Bleib nicht fern von den Weinenden, mit den Trauernden traure!
+7	35	Zögere nicht, nach einem Kranken zu sehen; denn dafür wird man dich lieben.
+7	36	Bei all deinen Worten denk an dein Ende, so wirst du niemals sündigen.
+8	1	Streite nicht mit einem Mächtigen, sonst fällst du ihm in die Hände.
+8	2	Zanke nicht mit einem Reichen, sonst wirft er mehr Gewicht in die Waagschale als du; denn viele hat das Gold zugrunde gerichtet, und Königsherzen hat es vom Weg abgebracht.
+8	3	Streite nicht mit einem, der eine böse Zunge hat, leg nicht noch Holz auf sein Feuer!
+8	4	Treib keinen Scherz mit einem Menschen ohne Erziehung, sonst werden deine Vorfahren geschmäht.
+8	5	Beschimpfe keinen, der sich von der Sünde abwendet; denk daran: Wir alle verdienen Tadel.
+8	6	Verachte keinen Menschen in seinem Alter; denn auch von uns wird mancher alt.
+8	7	Frohlocke nicht über einen Toten; denk daran: Wir alle sterben.
+8	8	Achte nicht gering, was die Weisen erzählen, in ihren Sprüchen sei zu Hause; denn bei ihnen lernst du Erziehung und wie man den Grossen dient.
+8	9	Lass dir nicht entgehen, was die Alten erzählen, auch sie haben ja bei ihren Vätern gelernt; denn bei ihnen lernst du Einsicht und Antwort zu geben, wenn es nottut.
+8	10	Fache die Kohlen des Sünders nicht an, sonst verbrennst du in seinem lodernden Feuer.
+8	11	Steh nicht auf vor dem Überheblichen, sonst setzt er sich hin und lauert dir auf jedes Wort.
+8	12	Leih keinem, der stärker ist als du; leihst du ihm doch, so gib es verloren.
+8	13	Bürge nicht über dein Vermögen; bürgst du doch, so mach dich aufs Zahlen gefasst.
+8	14	Rechte nicht mit einem Richter, denn man gibt ihm recht nach seinem Ansehen.
+8	15	Mit einem Verwegenen mach dich nicht auf den Weg, sonst lädt er dir Unheil auf; denn er tut, was er will, und durch seine Torheit kommst du mit ihm um.
+8	16	Mit einem Aufbrausenden fang keinen Streit an, zieh mit ihm nicht durch die Wüste; denn Blut zählt nichts in seinen Augen, und wo keine Hilfe ist, streckt er dich nieder.
+8	17	Mit einem Toren berate dich nicht, denn er kann kein Wort für sich behalten.
+8	18	Vor einem Fremden tu nichts, was verborgen bleiben soll, denn du weisst nicht, was er gebiert.
+8	19	Öffne nicht jedem Menschen dein Herz, sonst wird er es dir nicht danken.
+9	1	Sei nicht eifersüchtig auf die Frau an deiner Brust, erzieh sie nicht zum Bösen, dir selbst zum Schaden!
+9	2	Gib deine Seele keiner Frau hin, sonst schwingt sie sich auf deine Kraft.
+9	3	Geh keiner Dirne entgegen, sonst gerätst du in ihre Fallen.
+9	4	Bei einer Saitenspielerin verweile nicht, sonst verfängst du dich in ihren Verlockungen.
+9	5	Hefte deinen Blick nicht auf eine Jungfrau, sonst bringt dich die Busse für sie zu Fall.
+9	6	Gib deine Seele nicht den Huren hin, sonst verlierst du dein Erbe.
+9	7	Schau dich nicht um in den Gassen der Stadt, irre nicht umher in ihren verlassenen Winkeln!
+9	8	Wende dein Auge ab von einer schönen Frau, hefte deinen Blick nicht auf fremde Schönheit! Durch die Schönheit einer Frau sind viele in die Irre gegangen, an ihr entbrennt die Liebe wie Feuer.
+9	9	Sitz niemals bei einer verheirateten Frau, zech nicht mit ihr beim Wein, sonst neigt sich deine Seele ihr zu und du gleitest mit deinem Geist ins Verderben.
+9	10	Gib einen alten Freund nicht auf, denn der neue reicht nicht an ihn heran. Ein neuer Freund ist junger Wein: wird er alt, trinkst du ihn voll Fröhlichkeit.
+9	11	Beneide den Sünder nicht um seine Ehre, denn du weisst nicht, welcher Sturz ihm bevorsteht.
+9	12	Finde kein Gefallen an dem, was den Gottlosen gefällt; denk daran: Bis ins Totenreich werden sie nicht gerecht gesprochen.
+9	13	Halte dich fern von einem Menschen, der die Macht hat zu morden, so beschleicht dich nie die Furcht vor dem Tod. Trittst du doch zu ihm, so begeh keinen Fehltritt, sonst nimmt er dir das Leben. Wisse: Du schreitest mitten durch Fallen und gehst auf den Zinnen der Stadt.
+9	14	So gut du kannst, prüfe die Menschen um dich, mit Weisen halte Rat!
+9	15	Mit Einsichtigen teile deine Gedanken, all dein Reden handle vom Gesetz des Höchsten.
+9	16	Gerechte Männer seien deine Tischgenossen, in der Furcht des Herrn liege dein Ruhm.
+9	17	Das Werk lobt man nach der Hand des Meisters, den Führer des Volkes nach seinem Wort als weise.
+9	18	Gefürchtet in seiner Stadt ist ein Mann mit böser Zunge, und wer vorschnell ist mit seinem Wort, macht sich verhasst.
+10	1	Ein weiser Richter erzieht sein Volk, wo ein Einsichtiger regiert, herrscht Ordnung.
+10	2	Wie der Richter des Volkes, so seine Diener, wie der Vorsteher der Stadt, so alle ihre Bewohner.
+10	3	Ein König ohne Erziehung richtet sein Volk zugrunde, durch die Einsicht der Mächtigen wird eine Stadt bevölkert.
+10	4	In der Hand des Herrn liegt die Macht über die Erde, zur rechten Zeit lässt er über ihr den erstehen, der taugt.
+10	5	In der Hand des Herrn liegt das Gelingen eines Mannes, auf das Angesicht des Schriftgelehrten legt er seine Herrlichkeit.
+10	6	Trag deinem Nächsten kein Unrecht nach, was es auch sei, tu nichts aus Übermut!
+10	7	Verhasst ist der Hochmut dem Herrn und den Menschen, und beiden ist das Unrecht ein Vergehen.
+10	8	Von Volk zu Volk geht die Königsherrschaft über wegen Unrecht, Übermut und Geld.
+10	9	Wie kann Staub und Asche hochmütig sein? Denn schon im Leben habe ich sein Inneres weggeworfen.
+10	10	Über lange Krankheit scherzt der Arzt, und doch: heute König, morgen tot.
+10	11	Denn wenn ein Mensch stirbt, erbt er Kriechtiere, wilde Tiere und Würmer.
+10	12	Der Anfang des Hochmuts ist, dass der Mensch vom Herrn abfällt; von dem, der ihn gemacht hat, fällt sein Herz ab.
+10	13	Denn der Anfang des Hochmuts ist die Sünde, wer an ihr festhält, lässt Gräuel herabregnen. Darum hat der Herr unerhörte Trübsal über sie verhängt und sie ganz und gar zu Fall gebracht.
+10	14	Die Throne der Herrscher hat der Herr gestürzt und Sanfte an ihre Stelle gesetzt.
+10	15	Die Wurzeln der Völker hat der Herr ausgerissen und Niedrige an ihre Stelle gepflanzt.
+10	16	Die Länder der Völker hat der Herr umgestürzt und bis auf die Grundfesten der Erde vernichtet.
+10	17	Einige von ihnen hat er weggerafft und vernichtet und ihrem Andenken auf Erden ein Ende gemacht.
+10	18	Nicht für Menschen ist der Hochmut geschaffen noch die Glut des Zorns für die, die von Frauen geboren sind.
+10	19	Welches Geschlecht steht in Ehren? Das Geschlecht der Menschen. Welches Geschlecht steht in Ehren? Die den Herrn fürchten. Welches Geschlecht ist ohne Ehre? Das Geschlecht der Menschen. Welches Geschlecht ist ohne Ehre? Die die Gebote übertreten.
+10	20	Unter Brüdern steht ihr Oberhaupt in Ehren, in seinen Augen aber die, die den Herrn fürchten.
+10	22	Der Reiche, der Angesehene, der Arme: ihr Ruhm ist die Furcht des Herrn.
+10	23	Es ist nicht recht, einem einsichtigen Armen die Ehre zu nehmen, und es gehört sich nicht, einen sündigen Mann zu ehren.
+10	24	Der Grosse, der Richter und der Mächtige werden geehrt, doch keiner von ihnen ist grösser als der, der den Herrn fürchtet.
+10	25	Einem weisen Haussklaven dienen Freie, und ein erfahrener Mann murrt nicht.
+10	26	Sei nicht zu weise, um deine Arbeit zu tun, mach dich nicht wichtig zur Zeit deiner Not!
+10	27	Besser, wer arbeitet und an allem Überfluss hat, als wer umhergeht, sich wichtig macht und kein Brot hat.
+10	28	Kind, ehre deine Seele in Sanftmut und gib ihr die Ehre, die ihr gebührt.
+10	29	Wer gegen die eigene Seele sündigt — wer spricht ihn gerecht? Wer ehrt den, der dem eigenen Leben die Ehre nimmt?
+10	30	Der Arme wird geehrt um seiner Erfahrung willen, der Reiche um seines Reichtums willen.
+10	31	Wer in Armut geehrt wird, wie viel mehr erst im Reichtum! Und wer im Reichtum ohne Ehre bleibt, wie viel mehr erst in Armut!
+11	1	Dem Niedrigen erhebt seine Weisheit das Haupt und setzt ihn mitten unter die Grossen.
+11	2	Lobe keinen Mann um seiner Schönheit willen, verabscheue keinen Menschen um seines Aussehens willen!
+11	3	Klein ist die Biene unter allem, was fliegt, doch ihre Frucht ist das Erste unter allem Süssen.
+11	4	Rühme dich nicht der Kleider, in die du dich hüllst, an deinem Ehrentag überhebe dich nicht; denn wunderbar sind die Werke des Herrn, und seine Werke bleiben den Menschen verborgen.
+11	5	Viele Machthaber mussten am Boden sitzen, doch einer, an den niemand dachte, trug die Krone.
+11	6	Viele Mächtige fielen in tiefe Schande, Angesehene wurden fremden Händen ausgeliefert.
+11	7	Tadle nicht, bevor du nachgeforscht hast; erst begreife, dann rüge!
+11	8	Antworte nicht, bevor du zugehört hast, fall keinem ins Wort!
+11	9	Zanke nicht um eine Sache, die dich nichts angeht, sitz nicht mit Sündern zu Gericht!
+11	10	Kind, richte dein Tun nicht auf vielerlei; mehrst du es, so bleibst du nicht ungestraft; jagst du allem nach, so erreichst du es nicht, und läufst du davon, so entkommst du doch nicht.
+11	11	Mancher müht sich, plagt sich und hastet, und umso mehr fehlt es ihm.
+11	12	Mancher ist schwerfällig und braucht Hilfe, ihm fehlt es an Kraft, an Armut hat er Überfluss; doch die Augen des Herrn blickten auf ihn, ihm zum Guten, er richtete ihn auf aus seiner Niedrigkeit
+11	13	und erhob sein Haupt, und viele staunten über ihn.
+11	14	Gutes und Schlimmes, Leben und Tod, Armut und Reichtum kommen vom Herrn.
+11	17	Was der Herr gibt, bleibt bei den Gottesfürchtigen, und was ihm gefällt, gelingt für immer.
+11	18	Mancher wird reich durch Umsicht und Knauserei, und das ist der Lohn, der ihm zufällt:
+11	19	Er sagt: «Ich habe Ruhe gefunden, nun will ich von meinen Gütern essen», und weiss nicht, wie viel Zeit noch vergeht; er wird sie anderen hinterlassen und sterben.
+11	20	Steh fest in deinem Bund und lebe darin, werde alt über deinem Werk!
+11	21	Staune nicht über die Werke des Sünders, glaube dem Herrn und bleib bei deiner Mühe! Denn leicht ist es für den Herrn, schnell und unversehens den Armen reich zu machen.
+11	22	Im Lohn des Gottesfürchtigen liegt der Segen des Herrn, rasch lässt er seinen Segen neu erblühen.
+11	23	Sag nicht: «Was brauche ich noch? Was kann mir fortan noch Gutes zuteilwerden?»
+11	24	Sag nicht: «Ich habe ausgesorgt, was kann mir fortan noch Schlimmes geschehen?»
+11	25	Am guten Tag denkt man nicht an das Schlimme, am schlimmen Tag nicht an das Gute.
+11	26	Denn leicht ist es für den Herrn, dem Menschen am Tag seines Todes nach seinen Wegen zu vergelten.
+11	27	Eine Stunde Elend lässt das Wohlleben vergessen, und am Ende eines Menschen werden seine Werke offenbar.
+11	28	Preise keinen glücklich vor seinem Tod; an seinen Kindern erkennt man den Mann.
+11	29	Hol nicht jeden Menschen in dein Haus, denn auf vielerlei Weise lauert der Arglistige.
+11	30	Wie ein Lockvogel im Korb, so ist das Herz des Hochmütigen, wie ein Kundschafter späht er, wo einer fällt.
+11	31	Denn er lauert und verkehrt das Gute ins Schlimme, noch dem Erlesenen hängt er einen Makel an.
+11	32	Aus einem Funken wächst ein Kohlenfeuer, ein sündiger Mensch lauert auf Blut.
+11	33	Nimm dich in Acht vor dem Übeltäter, denn er schmiedet Böses, sonst hängt er dir für immer einen Makel an.
+11	34	Lass einen Fremden bei dir wohnen, und er bringt dich mit Unruhe aus der Bahn und entfremdet dich dem, was dein Eigen ist.
+12	1	Tust du Gutes, so sieh zu, wem du es tust, dann findet dein Gutes Dank.
+12	2	Tu dem Gottesfürchtigen Gutes, so wird es dir vergolten, wenn nicht von ihm, so doch vom Höchsten.
+12	3	Nichts Gutes wird dem zuteil, der im Bösen verharrt, noch dem, der kein Almosen gibt.
+12	4	Gib dem Gottesfürchtigen, des Sünders nimm dich nicht an!
+12	5	Tu dem Niedrigen Gutes, dem Gottlosen gib nichts; halte ihm sein Brot zurück, gib es ihm nicht, sonst gewinnt er damit Macht über dich; denn doppelt so viel Schlimmes trifft dich für alles Gute, das du ihm tust.
+12	6	Denn auch der Höchste hasst die Sünder, und den Gottlosen wird er mit Rache vergelten.
+12	7	Gib dem Guten, des Sünders nimm dich nicht an!
+12	8	Im Glück wird der Freund nicht gestraft, im Unglück bleibt der Feind nicht verborgen.
+12	9	Hat einer Glück, so grämen sich seine Feinde, hat er Unglück, so hält sich auch der Freund fern.
+12	10	Glaube deinem Feind niemals; denn wie Erz Rost ansetzt, so seine Bosheit.
+12	11	Selbst wenn er sich klein macht und gebückt einhergeht, sei wachsam und hüte dich vor ihm; so begegnest du ihm wie einer, der einen Spiegel blank reibt, und erkennst, dass er nicht ganz verrostet ist.
+12	12	Stell ihn nicht neben dich, sonst stösst er dich um und nimmt deinen Platz ein; setz ihn nicht zu deiner Rechten, sonst trachtet er nach deinem Sitz; am Ende wirst du meine Worte begreifen, und bei meinen Worten gibt es dir einen Stich.
+12	13	Wer hat Mitleid mit dem Beschwörer, den die Schlange gebissen hat, mit all denen, die sich an wilde Tiere heranwagen?
+12	14	Ebenso wenig mit dem, der sich zu einem Sünder gesellt und sich in seine Sünden verstrickt.
+12	15	Eine Stunde lang bleibt er bei dir, kommst du ins Wanken, so harrt er nicht aus.
+12	16	Mit den Lippen redet der Feind süss, doch im Herzen sinnt er, dich in die Grube zu stossen; der Feind hat Tränen in den Augen, doch findet er Gelegenheit, wird er des Blutes nicht satt.
+12	17	Trifft dich Unglück, so ist er schon vor dir zur Stelle, und als wollte er dir helfen, schlägt er dir die Ferse weg.
+12	18	Er schüttelt das Haupt und klatscht in die Hände, tuschelt viel und setzt eine andere Miene auf.
+13	1	Wer Pech anrührt, besudelt sich, wer Gemeinschaft hat mit dem Hochmütigen, wird ihm gleich.
+13	2	Nimm keine Last auf dich, die über deine Kraft geht, such keine Gemeinschaft mit dem, der stärker und reicher ist als du! Was hat der Tontopf mit dem Kessel gemein? Er stösst an ihn und zerbricht.
+13	3	Der Reiche tut Unrecht und schnaubt obendrein vor Empörung; der Arme leidet Unrecht und muss obendrein bitten.
+13	4	Bist du ihm nützlich, so nutzt er dich aus; hast du nichts mehr, so lässt er dich fallen.
+13	5	Hast du etwas, so lebt er mit dir, nimmt dich aus, und ihm selbst tut es nicht weh.
+13	6	Braucht er dich, so betört er dich, lächelt dich an, gibt dir Hoffnung; er macht dir schöne Worte und fragt: «Was brauchst du?»
+13	7	Er beschämt dich mit seinen Gastmählern, bis er dich zwei-, dreimal ausgenommen hat, und am Ende verhöhnt er dich. Danach sieht er dich und lässt dich stehen und schüttelt über dich das Haupt.
+13	8	Gib acht, dass du dich nicht betören lässt und in deiner Torheit nicht erniedrigt wirst.
+13	9	Ruft dich ein Mächtiger zu sich, so halte dich zurück, dann ruft er dich umso mehr.
+13	10	Dräng dich nicht auf, sonst stösst er dich von sich, bleib nicht zu fern, sonst vergisst er dich!
+13	11	Nimm dir nicht heraus, mit ihm zu reden wie mit deinesgleichen, glaube seinen vielen Worten nicht! Denn mit vielem Reden stellt er dich auf die Probe, und mit einem Lächeln horcht er dich aus.
+13	12	Ohne Erbarmen ist, wer Worte nicht bewahrt; er erspart dir weder Misshandlung noch Fesseln.
+13	13	Bewahre es und gib gut acht, denn dein Sturz geht neben dir her.
+13	15	Jedes Tier liebt seinesgleichen, jeder Mensch seinen Nächsten.
+13	16	Alles Fleisch gesellt sich nach seiner Art, und ein Mann hält sich an seinesgleichen.
+13	17	Was hat der Wolf mit dem Lamm gemein? Ebenso wenig der Sünder mit dem Gottesfürchtigen.
+13	18	Welchen Frieden hat die Hyäne mit dem Hund, welchen Frieden der Reiche mit dem Armen?
+13	19	Beute der Löwen sind die Wildesel in der Wüste, so sind die Armen das Weideland der Reichen.
+13	20	Ein Gräuel ist dem Hochmütigen die Niedrigkeit, so ist dem Reichen der Arme ein Gräuel.
+13	21	Wankt der Reiche, so stützen ihn die Freunde; fällt der Niedrige, so stossen ihn die Freunde obendrein von sich.
+13	22	Strauchelt der Reiche, so stehen ihm viele bei; redet er Unsägliches, so sprechen sie ihn gerecht. Strauchelt der Niedrige, so fahren sie ihn obendrein an; redet er voll Einsicht, so findet er kein Gehör.
+13	23	Redet der Reiche, so schweigen alle und heben sein Wort bis in die Wolken; redet der Arme, so heisst es: «Wer ist das?» Stolpert er, so stossen sie ihn obendrein um.
+13	24	Gut ist der Reichtum, an dem keine Sünde haftet, böse die Armut im Mund des Gottlosen.
+13	25	Das Herz des Menschen verändert sein Angesicht, sei es zum Guten, sei es zum Schlimmen.
+13	26	Die Spur eines Herzens im Glück ist ein heiteres Angesicht; Sprüche ersinnen heisst mühsam nachdenken.
+14	1	Wohl dem Mann, der mit seinem Mund nicht ausgleitet und dem der Kummer über Sünden nicht ins Herz sticht.
+14	2	Wohl dem, den seine Seele nicht verurteilt und der nicht aus seiner Hoffnung fällt.
+14	3	Dem Knauser steht Reichtum nicht an, und wozu hat der Missgünstige Geld?
+14	4	Wer sich's vom Mund abspart, spart für andere, an seinen Gütern schwelgen andere.
+14	5	Wer gegen sich selbst böse ist, zu wem soll der gut sein? Seines Geldes wird er nie froh.
+14	6	Keiner ist böser als der, der sich selbst nichts gönnt, und eben das ist die Vergeltung für seine Bosheit.
+14	7	Tut er einmal Gutes, dann aus Versehen, und am Ende kehrt er seine Bosheit hervor.
+14	8	Böse ist, wer mit missgünstigem Auge blickt, das Gesicht abwendet und über Menschen hinwegsieht.
+14	9	Das Auge des Habsüchtigen wird von keinem Anteil satt, und böses Unrecht dörrt die Seele aus.
+14	10	Ein böses Auge geizt mit dem Brot und deckt seinen Tisch nur karg.
+14	11	Kind, tu dir selbst Gutes nach deinen Mitteln, bring dem Herrn würdige Opfergaben dar!
+14	12	Denk daran: Der Tod lässt nicht auf sich warten, und der Bund des Totenreichs wurde dir nicht gezeigt.
+14	13	Bevor du stirbst, tu dem Freund Gutes, streck die Hand aus, so weit du vermagst, und gib ihm!
+14	14	Versäume keinen guten Tag, vom Guten, nach dem dich verlangt, lass dir deinen Anteil nicht entgehen!
+14	15	Musst du nicht einem andern hinterlassen, was du erarbeitet hast, und was du mühsam erworben hast, damit man es durchs Los verteilt?
+14	16	Gib und nimm und erheitere deine Seele; denn im Totenreich gibt es kein Wohlleben zu suchen.
+14	17	Alles Fleisch zerschleisst wie ein Kleid; denn von alters her gilt der Bund: «Du musst sterben.»
+14	18	Wie das Laub, das an einem dichten Baum grünt: die einen Blätter wirft er ab, andere treibt er hervor, so ist das Geschlecht von Fleisch und Blut: das eine stirbt, ein anderes wird geboren.
+14	19	Jedes Werk verfault und vergeht, und wer es wirkt, geht mit ihm dahin.
+14	20	Wohl dem Mann, der über Weisheit sinnt und mit seiner Einsicht Zwiesprache hält,
+14	21	der ihren Wegen im Herzen nachsinnt und sich in das vertieft, was sie verborgen hält.
+14	22	Geh ihr nach wie ein Spurenleser, lauere auf ihren Wegen!
+14	23	Wer durch ihre Fenster späht, der lauscht auch an ihren Türen.
+14	24	Wer ganz nah bei ihrem Haus einkehrt, der schlägt auch einen Pflock in ihre Mauern.
+14	25	Neben ihr stellt er sein Zelt auf und kehrt ein in einer Herberge voller Güter.
+14	26	Seine Kinder bringt er in ihren Schatten, unter ihren Zweigen verbringt er die Nacht.
+14	27	Sie gibt ihm Schatten vor der Hitze, und er kehrt ein in ihrer Herrlichkeit.
+15	1	Wer den Herrn fürchtet, handelt so, wer das Gesetz fest in Händen hält, erfasst sie.
+15	2	Wie eine Mutter kommt sie ihm entgegen, wie eine junge Braut nimmt sie ihn auf.
+15	3	Mit Brot der Einsicht speist sie ihn, mit Wasser der Weisheit tränkt sie ihn.
+15	4	Auf sie stützt er sich und wankt nicht, an sie hält er sich und wird nicht zuschanden.
+15	5	Über seinesgleichen wird sie ihn erhöhen, mitten in der Gemeinde ihm den Mund öffnen.
+15	6	Fröhlichkeit wird er finden und einen Kranz des Jubels, einen ewigen Namen wird er erben.
+15	7	Unverständige Menschen erfassen sie nicht, Sünder bekommen sie nie zu Gesicht.
+15	8	Dem Hochmut ist sie fern, Lügnern kommt sie nie in den Sinn.
+15	9	Nicht schön klingt Lob im Mund des Sünders, denn nicht der Herr hat es gesandt.
+15	10	Denn in Weisheit wird Lob gesprochen, und der Herr lässt es gelingen.
+15	11	Sag nicht: «Der Herr ist schuld, dass ich abgefallen bin.» Denn was er hasst, das tut er nicht.
+15	12	Sag nicht: «Er selbst hat mich in die Irre geführt.» Denn er braucht keinen Sünder.
+15	13	Alles, was ein Gräuel ist, hasst der Herr, und die ihn fürchten, lieben es nicht.
+15	14	Er selbst hat am Anfang den Menschen gemacht und ihn der Hand seines eigenen Entscheidens überlassen.
+15	15	Wenn du willst, hältst du die Gebote, und Glauben zu halten steht in deinem Belieben.
+15	16	Er hat dir Feuer und Wasser vorgelegt: wonach du willst, streckst du die Hand aus.
+15	17	Vor dem Menschen liegen Leben und Tod; was einem beliebt, das wird ihm gegeben.
+15	18	Denn gross ist die Weisheit des Herrn, stark ist er an Macht und sieht alles.
+15	19	Er hat ein Auge auf die, die ihn fürchten, und er selbst kennt jedes Werk des Menschen.
+15	20	Keinem hat er geboten, gottlos zu handeln, keinem einen Freibrief zum Sündigen gegeben.
+16	1	Wünsch dir keine Schar nichtsnutziger Kinder, freu dich nicht an gottlosen Söhnen!
+16	2	Mehren sie sich, so freu dich nicht an ihnen, wenn ihnen die Furcht des Herrn fehlt.
+16	3	Trau nicht darauf, dass sie lange leben, bau nicht auf ihre Schar! Besser einer als tausend, besser kinderlos sterben als gottlose Kinder haben.
+16	4	Denn durch einen einzigen Einsichtigen wird eine Stadt bevölkert, ein Stamm von Gesetzlosen aber verödet.
+16	5	Vieles dergleichen hat mein Auge gesehen, noch Gewaltigeres hat mein Ohr gehört.
+16	6	In der Gemeinschaft der Sünder entbrennt ein Feuer, in einem ungehorsamen Volk entbrannte der Zorn.
+16	7	Keine Sühne schuf er für die Riesen der Vorzeit, die abfielen im Vertrauen auf ihre Stärke.
+16	8	Nicht schonte er die Leute, bei denen Lot als Fremder wohnte; er verabscheute sie um ihres Hochmuts willen.
+16	9	Nicht gnädig war er dem Volk des Untergangs, denen, die in ihren Sünden weggerafft wurden,
+16	10	ebenso wenig den sechshunderttausend Mann zu Fuss, die sich verstockten Herzens versammelt hatten.
+16	11	Wäre auch nur einer halsstarrig, ein Wunder wäre es, bliebe er ungestraft; denn Güte und Zorn sind bei ihm, er ist mächtig, Sühne zu schaffen, und giesst Zorn aus.
+16	12	Wie gross seine Güte, so gross auch seine Strafe; den Menschen richtet er nach seinen Werken.
+16	13	Der Sünder entkommt nicht mit seinem Raub, der Gottesfürchtige harrt nicht vergebens aus.
+16	14	Jeder Wohltat schafft er ihren Ort, jeder erhält nach seinen Werken.
+16	17	Sag nicht: «Vor dem Herrn kann ich mich verbergen; wer in der Höhe denkt an mich? Im grossen Volk bleibe ich unerkannt; was ist schon meine Seele in der unermesslichen Schöpfung?
+16	18	Sieh, der Himmel und der Himmel über allen Himmeln, Abgrund und Erde wanken, wenn er zur Heimsuchung kommt;
+16	19	die Berge zugleich und die Grundfesten der Erde: blickt er sie an, so erbeben sie zitternd.
+16	20	Darüber denkt kein Herz nach, und seine Wege — wer bedenkt sie?
+16	21	Ein Sturmwind, den kein Mensch sieht — die meisten seiner Werke bleiben im Verborgenen.
+16	22	Werke der Gerechtigkeit — wer kündet sie? Wer harrt noch aus? Denn der Bund ist fern.»
+16	23	So denkt, wem es an Verstand fehlt, ein Tor, der in die Irre geht, denkt Törichtes.
+16	24	Hör mir zu, Kind, und erwirb Erfahrung, richte dein Herz auf meine Worte!
+16	25	Wohl abgewogen will ich Erziehung darlegen, mit Genauigkeit Erfahrung kundtun.
+16	26	Nach dem Urteil des Herrn stehen seine Werke von Anfang an; seit er sie schuf, hat er jedem seinen Bereich zugeteilt.
+16	27	Für immer hat er seine Werke geordnet, ihre Herrschaft für alle Geschlechter; sie hungerten nicht und wurden nicht müde und liessen nicht ab von ihren Werken.
+16	28	Keines hat seinen Nachbarn bedrängt, bis in Ewigkeit werden sie sich seinem Wort nicht widersetzen.
+16	29	Danach blickte der Herr die Erde an und füllte sie mit seinen guten Gaben.
+16	30	Mit allen lebendigen Wesen bedeckte er ihr Angesicht, und zu ihr kehren sie zurück.
+17	1	Aus Erde schuf der Herr den Menschen, und zu ihr lässt er ihn wieder zurückkehren.
+17	2	Gezählte Tage und eine Frist gab er ihnen und Macht über alles, was auf ihr ist.
+17	3	Nach seiner eigenen Art kleidete er sie in Stärke, nach seinem Bild hat er sie gemacht.
+17	4	Die Furcht vor dem Menschen legte er auf alles Fleisch, damit er über wilde Tiere und Vögel herrsche.
+17	6	Willen, Zunge und Augen, Ohren und ein Herz gab er ihnen zum Denken.
+17	7	Mit Erfahrung und Einsicht erfüllte er sie, Gutes und Böses zeigte er ihnen.
+17	8	Sein Auge legte er in ihre Herzen, um ihnen die Grösse seiner Werke zu zeigen,
+17	10	und den heiligen Namen werden sie loben, damit sie von der Grösse seiner Werke erzählen.
+17	11	Er gab ihnen Erfahrung dazu und das Gesetz des Lebens zum Erbe.
+17	12	Einen ewigen Bund richtete er mit ihnen auf und zeigte ihnen sein Recht.
+17	13	Die Grösse der Herrlichkeit sahen ihre Augen, die Herrlichkeit seiner Stimme hörte ihr Ohr.
+17	14	Er sprach zu ihnen: «Hütet euch vor jedem Unrecht!» Jedem gebot er, was er dem Nächsten schuldet.
+17	15	Ihre Wege sind allezeit vor ihm, seinen Augen bleiben sie nicht verborgen.
+17	17	Jedem Volk setzte er einen Herrscher ein, des Herrn Anteil aber ist Israel.
+17	19	Alle ihre Werke sind vor ihm wie die Sonne, unverwandt ruhen seine Augen auf ihren Wegen.
+17	20	Ihr Unrecht blieb ihm nicht verborgen, alle ihre Sünden stehen vor dem Herrn.
+17	22	Wie ein Siegelring ist ihm die Wohltat eines Mannes, die Gunst eines Menschen hütet er wie seinen Augapfel.
+17	23	Danach wird er sich erheben und ihnen vergelten und ihre Vergeltung auf ihr Haupt zurückfallen lassen.
+17	24	Doch wer umkehrt, dem schenkt er Heimkehr, und wer im Ausharren erlahmt, den tröstet er.
+17	25	Kehr um zum Herrn und lass die Sünden hinter dir, bete vor seinem Angesicht und verringere, was dich zu Fall bringt!
+17	26	Kehr heim zum Höchsten, wende dich ab vom Unrecht, hasse zutiefst den Gräuel!
+17	27	Den Höchsten — wer lobt ihn im Totenreich an Stelle der Lebenden, die ihm Dank sagen?
+17	28	Beim Toten, als wäre er nicht, verstummt der Dank; der Lebende, der Gesunde lobt den Herrn.
+17	29	Wie gross ist die Güte des Herrn, seine Sühne für jeden, der zu ihm umkehrt!
+17	30	Denn nicht alles ist den Menschen gegeben: kein Menschenkind ist unsterblich.
+17	31	Was ist heller als die Sonne? Auch sie verliert ihren Schein; und Fleisch und Blut sinnt auf Böses.
+17	32	Das Heer der Himmelshöhe mustert er selbst, und alle Menschen sind Staub und Asche.
+18	1	Der ewig lebt, hat alles ohne Ausnahme geschaffen;
+18	2	der Herr allein wird gerecht gesprochen.
+18	4	Keinem hat er es vergönnt, seine Werke zu verkünden; wer kann seinen Grosstaten nachspüren?
+18	5	Die Macht seiner Grösse — wer kann sie ermessen? Wer kann darüber hinaus seine Güte erzählen?
+18	6	Nichts kann man mindern, nichts hinzufügen, keiner kann den Wundern des Herrn nachspüren.
+18	7	Ist der Mensch fertig, so fängt er erst an; hört er auf, so steht er ratlos da.
+18	8	Was ist der Mensch, und wozu taugt er? Was ist sein Gutes, was sein Schlimmes?
+18	9	Die Zahl der Tage eines Menschen: hundert Jahre sind schon viel.
+18	10	Wie ein Tropfen Wasser aus dem Meer, wie ein Körnchen Sand, so sind wenige Jahre gegen einen Tag der Ewigkeit.
+18	11	Darum ist der Herr langmütig mit ihnen und giesst seine Güte über sie aus.
+18	12	Er sieht und erkennt: Ihr Ende ist schlimm; darum schafft er reichlich Sühne.
+18	13	Die Güte des Menschen gilt seinem Nächsten, die Güte des Herrn allem Fleisch; er weist zurecht, erzieht und lehrt und holt sie zurück wie ein Hirte seine Herde.
+18	14	Gnädig ist er denen, die Erziehung annehmen, und denen, die zu seinem Recht eilen.
+18	15	Kind, häng dem Guten, das du tust, keinen Makel an, gib nie mit kränkenden Worten!
+18	16	Lindert nicht der Tau die Hitze? So ist ein Wort besser als das Geben.
+18	17	Ist nicht ein Wort mehr als eine gute Gabe? Beides findet sich bei einem begnadeten Mann.
+18	18	Ein Tor schmäht ohne Gnade, und gibt der Missgünstige, so schmachten die Augen.
+18	19	Bevor du redest, lerne, vor der Krankheit pflege dich!
+18	20	Vor dem Gericht erforsche dich selbst, so findest du Sühne in der Stunde der Heimsuchung.
+18	21	Bevor du krank wirst, demütige dich, hast du gesündigt, so zeige Umkehr!
+18	22	Lass dich nicht hindern, ein Gelübde zur rechten Zeit zu erfüllen, warte nicht bis zum Tod, um gerecht gesprochen zu werden!
+18	23	Bevor du gelobst, mach dich bereit, sei nicht wie einer, der den Herrn auf die Probe stellt!
+18	24	Denk an den Grimm in den Tagen des Todes und an die Zeit der Rache, wenn er sein Angesicht abwendet.
+18	25	Denk in der Zeit der Fülle an die Zeit des Hungers, in den Tagen des Reichtums an Armut und Not.
+18	26	Vom Morgen bis zum Abend wechselt die Zeit, vor dem Herrn geht alles schnell.
+18	27	Ein weiser Mensch ist in allem behutsam und nimmt sich in Tagen der Sünde vor Schuld in Acht.
+18	28	Jeder Einsichtige erkennt die Weisheit und lobt den, der sie gefunden hat.
+18	29	Die in Worten einsichtig sind, werden selbst weise und lassen treffende Sprüche strömen wie Regen.
+18	30	Lauf deinen Begierden nicht nach, halte dich fern von deinen Trieben!
+18	31	Gönnst du deiner Seele die Lust der Begierde, so gibt sie dich der Schadenfreude deiner Feinde preis.
+18	32	Freu dich nicht an üppigem Wohlleben, lass dich nicht an seine Zeche binden!
+18	33	Werde nicht arm, weil du auf Borg zechst und doch nichts im Beutel hast!
+19	1	Ein trunksüchtiger Arbeiter wird nicht reich; wer das Wenige verachtet, kommt nach und nach zu Fall.
+19	2	Wein und Frauen machen Einsichtige abtrünnig, wer sich an Huren hängt, wird immer verwegener.
+19	3	Fäulnis und Würmer werden ihn beerben, die verwegene Seele wird weggerafft.
+19	4	Wer zu schnell traut, ist leichtsinnig; wer sich an der eigenen Seele versündigt, lädt Schuld auf sich.
+19	5	Wer sich im Herzen freut, wird verurteilt;
+19	6	wer das Geschwätz hasst, büsst an Bosheit ein.
+19	7	Sag niemals ein Wort weiter, so büsst du nichts ein.
+19	8	Erzähl es weder Freund noch Feind, deck es nicht auf, es sei denn, dein Schweigen wäre Sünde!
+19	9	Denn wer dich gehört hat, hütet sich vor dir, und zu gegebener Zeit wird er dich hassen.
+19	10	Hast du ein Wort gehört? Es sterbe mit dir! Nur Mut, es sprengt dich nicht.
+19	11	Der Tor liegt in Wehen mit einem Wort wie die Gebärende mit dem Kind.
+19	12	Wie ein Pfeil, der im Fleisch des Schenkels steckt, so ein Wort im Bauch des Toren.
+19	13	Stell den Freund zur Rede; vielleicht hat er es nicht getan, und hat er etwas getan, damit er es nicht wieder tut.
+19	14	Stell den Nächsten zur Rede; vielleicht hat er es nicht gesagt, und hat er es gesagt, damit er es nicht wieder sagt.
+19	15	Stell den Freund zur Rede, denn oft wird einer verleumdet; glaub nicht jedem Wort!
+19	16	Mancher gleitet aus, doch nicht mit Absicht; wer hat nicht schon mit seiner Zunge gesündigt?
+19	17	Stell deinen Nächsten zur Rede, bevor du drohst, gib dem Gesetz des Höchsten Raum!
+19	20	Alle Weisheit ist die Furcht des Herrn, und zu aller Weisheit gehört, das Gesetz zu tun.
+19	22	Erfahrung im Bösen ist keine Weisheit, der Rat der Sünder ist nirgends Klugheit.
+19	23	Es gibt eine Verschlagenheit, die ist ein Gräuel, es gibt einen Toren, dem fehlt es nur an Weisheit.
+19	24	Besser, wer an Einsicht zurücksteht und den Herrn fürchtet, als wer reich ist an Klugheit und das Gesetz übertritt.
+19	25	Es gibt eine scharfsinnige Verschlagenheit, die ist ungerecht, es gibt einen, der Gunst missbraucht, um ein Urteil herbeizuführen.
+19	26	Mancher Übeltäter geht gebückt in Schwarz, doch sein Inneres ist voll Arglist.
+19	27	Er verbirgt sein Angesicht und stellt sich taub; wo man ihn nicht erkennt, kommt er dir zuvor.
+19	28	Hindert ihn Schwäche am Sündigen, so tut er Böses, sobald er Gelegenheit findet.
+19	29	Am Aussehen erkennt man den Mann, an der Begegnung von Angesicht zu Angesicht den Vernünftigen.
+19	30	Die Kleidung eines Mannes, das Lachen, das die Zähne zeigt, und der Gang eines Menschen verraten, wer er ist.
+20	1	Manche Zurechtweisung ist nicht am Platz, mancher schweigt und ist klug.
+20	2	Wie viel besser ist zurechtweisen als aufbrausen!
+20	3	Wer sich schuldig bekennt, dem bleibt Verlust erspart.
+20	4	Die Begierde eines Eunuchen, eine junge Frau zu entjungfern — so ist, wer Recht mit Gewalt erzwingt.
+20	5	Mancher schweigt und gilt als weise, mancher macht sich verhasst mit seinem vielen Reden.
+20	6	Mancher schweigt, weil er keine Antwort hat, mancher schweigt, weil er weiss, wann es Zeit ist.
+20	7	Der Weise schweigt bis zur rechten Zeit, doch der Grosssprecher und Tor kann sie nicht erwarten.
+20	8	Wer viele Worte macht, wird verabscheut, wer das Wort an sich reisst, wird gehasst.
+20	9	Manchem gelingt im Unglück sein Weg, mancher Fund bringt Verlust.
+20	10	Manche Gabe bringt dir keinen Gewinn, manche Gabe wird doppelt vergolten.
+20	11	Mancher Verlust geschieht um der Ehre willen, mancher hat aus der Niedrigkeit das Haupt erhoben.
+20	12	Mancher kauft viel für wenig und bezahlt es siebenfach.
+20	13	Wer weise redet, macht sich beliebt, doch die Gunst der Toren rinnt ins Leere.
+20	14	Die Gabe eines Toren bringt dir keinen Gewinn, denn für eines hat er viele Augen.
+20	15	Wenig gibt er und schilt viel, reisst den Mund auf wie ein Ausrufer; heute leiht er, morgen fordert er zurück: verhasst ist ein solcher Mensch.
+20	16	Der Tor sagt: «Ich habe keinen Freund, für das Gute, das ich tue, dankt mir keiner.»
+20	17	Die sein Brot essen, haben eine böse Zunge. Wie oft, wie viele lachen ihn aus!
+20	18	Lieber auf dem Boden ausgleiten als mit der Zunge; so jäh kommt der Sturz der Bösen.
+20	19	Ein Mensch ohne Anmut ist wie eine Geschichte zur Unzeit: wer ohne Erziehung ist, führt sie ständig im Mund.
+20	20	Aus dem Mund des Toren wird ein Spruch verworfen, denn er sagt ihn nie zur rechten Zeit.
+20	21	Mancher wird durch Armut vom Sündigen abgehalten, und ruht er, so sticht ihn kein Gewissen.
+20	22	Mancher verliert sein Leben aus Scham, aus Scheu vor einem Toren verliert er es.
+20	23	Mancher verspricht einem Freund aus Scham etwas und macht ihn sich ohne Not zum Feind.
+20	24	Ein böser Makel am Menschen ist die Lüge; wer ohne Erziehung ist, führt sie ständig im Mund.
+20	25	Lieber ein Dieb als einer, der ständig lügt; doch beide erben den Untergang.
+20	26	Ehrlos ist die Art des Lügners, seine Schande haftet ständig an ihm.
+20	27	Wer weise redet, bringt es weit, ein kluger Mensch gefällt den Grossen.
+20	28	Wer den Acker bestellt, häuft seine Garben hoch, wer den Grossen gefällt, schafft Sühne für Unrecht.
+20	29	Gastgeschenke und Gaben blenden die Augen der Weisen, wie ein Knebel im Mund wehren sie jede Zurechtweisung ab.
+20	30	Verborgene Weisheit und ein Schatz, den keiner sieht — was nützen sie beide?
+20	31	Besser ein Mensch, der seine Torheit verbirgt, als ein Mensch, der seine Weisheit verbirgt.
+21	1	Kind, hast du gesündigt, so tu es nicht wieder, flehe wegen deiner früheren Sünden!
+21	2	Flieh vor der Sünde wie vor einer Schlange, denn kommst du ihr nahe, so beisst sie dich. Löwenzähne sind ihre Zähne, sie rauben den Menschen das Leben.
+21	3	Wie ein zweischneidiges Schwert ist jede Gesetzlosigkeit, ihr Hieb ist nicht zu heilen.
+21	4	Schrecken und Übermut verwüsten den Reichtum, so wird das Haus des Hochmütigen verwüstet.
+21	5	Das Flehen des Armen geht vom Mund bis an Gottes Ohr, und eilends kommt sein Urteil.
+21	6	Wer Zurechtweisung hasst, geht in der Spur des Sünders, wer den Herrn fürchtet, kehrt um in seinem Herzen.
+21	7	Weithin bekannt ist der Redegewaltige, doch der Vernünftige merkt es, wenn er ausgleitet.
+21	8	Wer sein Haus mit fremdem Geld baut, gleicht einem, der seine Steine für den Winter sammelt.
+21	9	Gesammeltes Werg ist die Versammlung der Gesetzlosen, ihr Ende eine Feuerflamme.
+21	10	Geebnet ist der Weg der Sünder, frei von Steinen, doch am Ende mündet er in die Grube des Totenreichs.
+21	11	Wer das Gesetz hält, beherrscht seine Gedanken, die Furcht des Herrn vollendet sich in Weisheit.
+21	12	Wer nicht klug ist, lässt sich nicht erziehen, doch es gibt eine Klugheit, die Bitterkeit mehrt.
+21	13	Wie eine Flut mehrt sich das Wissen des Weisen, sein Rat ist wie eine Quelle des Lebens.
+21	14	Das Innere des Toren gleicht einem zerbrochenen Gefäss, kein Wissen hält er fest.
+21	15	Hört ein Erfahrener ein weises Wort, so lobt er es und fügt noch etwas hinzu; hört es der Prasser, so missfällt es ihm, und er schiebt es hinter seinen Rücken.
+21	16	Was der Tor darlegt, ist wie eine Last auf dem Weg, doch auf den Lippen des Einsichtigen findet sich Anmut.
+21	17	In der Gemeinde ist der Mund des Klugen gefragt, seinen Worten sinnt man nach im Herzen.
+21	18	Wie ein verfallenes Haus ist dem Toren die Weisheit, und was der Unverständige weiss, sind unbedachte Worte.
+21	19	Eine Fessel an den Füssen ist dem Unvernünftigen die Erziehung, wie eine Handfessel an der rechten Hand.
+21	20	Der Tor lacht lauthals, ein kluger Mann lächelt allenfalls still.
+21	21	Wie goldener Schmuck ist dem Klugen die Erziehung, wie ein Reif am rechten Arm.
+21	22	Der Fuss des Toren eilt ins Haus, doch der Vielerfahrene hält sich scheu zurück.
+21	23	Ein Tor späht von der Tür aus ins Haus, ein wohlerzogener Mann aber bleibt draussen stehen.
+21	24	Ohne Erziehung ist, wer an der Tür lauscht, der Kluge trüge schwer an solcher Schande.
+21	25	Fremde Lippen reden davon, die Worte der Klugen aber werden auf der Waage gewogen.
+21	26	Im Mund der Toren liegt ihr Herz, den Weisen aber ist das Herz ihr Mund.
+21	27	Verflucht der Gottlose den Satan, so verflucht er seine eigene Seele.
+21	28	Seine eigene Seele besudelt, wer tuschelt, in der Nachbarschaft ist er verhasst.
+22	1	Einem beschmutzten Stein gleicht der Faule, jeder zischt über seine Schande.
+22	2	Einem Kotballen vom Misthaufen gleicht der Faule, wer ihn aufhebt, schüttelt ihn von der Hand.
+22	3	Schande für den Vater ist ein Kind ohne Erziehung, eine Tochter aber wird ihm zum Verlust.
+22	4	Eine kluge Tochter gewinnt ihren Mann zum Erbe, eine, die Schande bringt, betrübt den, der sie zeugte.
+22	5	Vater und Mann bringt die Dreiste in Schande, von beiden wird sie entehrt.
+22	6	Wie Musik in der Trauer ist eine Erzählung zur Unzeit, Schläge aber und Zucht gehören allezeit zur Weisheit.
+22	9	Wer einen Toren belehrt, leimt Scherben zusammen, weckt einen Schläfer aus tiefem Schlaf.
+22	10	Einem Schläfrigen erzählt, wer einem Toren erzählt, und zum Schluss fragt er: «Worum geht es?»
+22	11	Weine um einen Toten, denn ihm erlosch das Licht, weine um einen Toren, denn ihm erlosch die Einsicht. Weine sanfter um den Toten, denn er ist zur Ruhe gekommen; doch das Leben des Toren ist schlimmer als der Tod.
+22	12	Sieben Tage trauert man um einen Toten, um einen Toren und Gottlosen alle Tage seines Lebens.
+22	13	Mach nicht viele Worte mit einem Toren, geh nicht zu einem Unverständigen! Hüte dich vor ihm, sonst hast du nur Mühe und wirst besudelt, wenn er sich schüttelt. Weich ihm aus, so findest du Ruhe, und sein Wahnsinn macht dich nicht mürbe.
+22	14	Was wiegt schwerer als Blei? Wie heisst es, wenn nicht «Tor»?
+22	15	Sand, Salz und einen Klumpen Eisen trägt man leichter als einen unverständigen Menschen.
+22	16	Ein Holzbalken, fest ins Mauerwerk gefügt, bricht im Erdbeben nicht auseinander; so wird ein Herz, gegründet auf besonnenen Gedanken, nicht verzagen, wenn es darauf ankommt.
+22	17	Ein Herz, das fest auf einsichtigem Denken ruht, ist wie Zierputz aus Sand auf geglätteter Wand.
+22	18	Pfähle, auf einer Anhöhe aufgestellt, halten dem Wind nicht stand; so hält ein verzagtes Herz, das auf die Gedanken eines Toren baut, keiner Furcht stand.
+22	19	Wer ins Auge sticht, lässt Tränen fliessen, wer ins Herz sticht, bringt Gefühl zutage.
+22	20	Wer einen Stein nach Vögeln wirft, verscheucht sie, wer einen Freund schmäht, zerbricht die Freundschaft.
+22	21	Hast du gegen einen Freund das Schwert gezogen, so gib die Hoffnung nicht auf, denn es gibt einen Weg zurück.
+22	22	Hast du gegen einen Freund den Mund aufgetan, so sorge dich nicht, denn es gibt Aussöhnung — ausser bei Schmähung und Hochmut, verratenem Geheimnis und heimtückischem Schlag: vor solchem flieht jeder Freund.
+22	23	Halte deinem Nächsten Glauben in der Armut, so sättigst du dich mit ihm an seinen Gütern; zur Zeit der Bedrängnis bleib bei ihm, so erbst du sein Erbe mit ihm.
+22	24	Vor dem Feuer steigen Dampf und Rauch aus dem Glutofen, so vor dem Blutvergiessen Beschimpfungen.
+22	25	Einen Freund zu schützen, schäme ich mich nicht, vor ihm verberge ich mich nicht.
+22	26	Trifft mich seinetwegen Schlimmes, so hütet sich vor ihm jeder, der es hört.
+22	27	Wer stellt eine Wache vor meinen Mund, auf meine Lippen ein kluges Siegel, damit ich durch sie nicht falle und meine Zunge mich nicht zugrunde richtet?
+23	1	Herr, Vater und Gebieter meines Lebens, überlass mich nicht ihrem Rat, lass mich nicht durch sie fallen!
+23	2	Wer setzt Geisseln über mein Denken und über mein Herz die Erziehung der Weisheit, dass sie mich bei keinem Versehen schonen und ihnen keine Sünde durchgehen lassen,
+23	3	damit sich meine Irrtümer nicht mehren und meine Sünden nicht überhandnehmen, damit ich nicht falle vor meinen Widersachern und mein Feind nicht über mich frohlockt?
+23	4	Herr, Vater und Gott meines Lebens, gib mir keine hochfliegenden Augen,
+23	5	halte die Begierde von mir fern!
+23	6	Die Gier des Bauches und die Wollust sollen mich nicht packen, schamlosen Gelüsten gib mich nicht preis!
+23	7	Kinder, hört die Erziehung des Mundes! Wer sie bewahrt, geht nicht in die Falle.
+23	8	An den eigenen Lippen wird der Sünder gepackt, der Schmäher und der Hochmütige kommen durch sie zu Fall.
+23	9	Gewöhne deinen Mund nicht ans Schwören, gewöhn dich nicht daran, den Namen des Heiligen zu nennen!
+23	10	Denn wie ein Haussklave, der ständig verhört wird, nie ohne Striemen bleibt, so wird, wer schwört und immerzu den Namen nennt, von Sünde nicht rein.
+23	11	Wer viel schwört, füllt sich mit Gesetzlosigkeit, und die Geissel weicht nicht von seinem Haus. Wird er schuldig, so liegt seine Sünde auf ihm, setzt er sich darüber hinweg, so hat er doppelt gesündigt; hat er leichtfertig geschworen, so wird er nicht gerecht gesprochen, denn sein Haus füllt sich mit Trübsal.
+23	12	Es gibt ein Wort, das dem Tod gleichkommt — im Erbe Jakobs soll es sich nicht finden! Denn von den Gottesfürchtigen weicht dies alles, sie wälzen sich nicht in Sünden.
+23	13	Gewöhne deinen Mund nicht an ungezogenes, unflätiges Reden, denn darin steckt ein sündiges Wort.
+23	14	Denk an deinen Vater und deine Mutter, denn du sitzt mitten unter den Grossen; sonst vergisst du dich vor ihnen und stehst mit deiner Angewohnheit als Tor da; dann wünschst du, du wärst nie geboren, und verfluchst den Tag deiner Geburt.
+23	15	Wer sich an Schmähworte gewöhnt, lässt sich sein Leben lang nicht erziehen.
+23	16	Zwei Arten mehren die Sünden, die dritte zieht Zorn nach sich:
+23	17	eine heisse Seele, wie loderndes Feuer — sie erlischt nicht, bis sie verzehrt ist; ein Unzüchtiger in seinem Leib aus Fleisch — er lässt nicht ab, bis er ein Feuer entfacht; dem Unzüchtigen schmeckt jedes Brot köstlich — er kommt nicht zur Ruhe, bis er stirbt.
+23	18	Ein Mann, der sein Ehebett verlässt und bei sich spricht: «Wer sieht mich? Dunkel ist um mich her, die Wände verbergen mich, niemand sieht mich — wozu mich hüten? An meine Sünden denkt der Höchste nicht.»
+23	19	Nur die Augen der Menschen fürchtet er; er weiss nicht, dass die Augen des Herrn zehntausendmal heller sind als die Sonne; sie blicken auf alle Wege der Menschen und schauen bis in die verborgensten Winkel.
+23	20	Alles kannte er, ehe es geschaffen wurde, und ebenso, seit es vollendet ist.
+23	21	Diesen trifft auf den Plätzen der Stadt die Strafe, wo er es nicht ahnte, wird er gefasst.
+23	22	So auch eine Frau, die ihren Mann verlässt und ihm einen Erben von einem Fremden unterschiebt.
+23	23	Denn erstens hat sie dem Gesetz des Höchsten nicht gehorcht, zweitens ist sie an ihrem Mann schuldig geworden, drittens hat sie in Unzucht die Ehe gebrochen und Kinder von einem fremden Mann untergeschoben.
+23	24	Sie wird vor die Gemeinde hinausgeführt, und über ihre Kinder kommt die Heimsuchung.
+23	25	Ihre Kinder werden keine Wurzeln treiben, ihre Zweige keine Frucht tragen.
+23	26	Ihr Andenken lässt sie als Fluch zurück, und ihre Schmach wird nicht ausgelöscht.
+23	27	Die zurückbleiben, werden erkennen: Nichts ist besser als die Furcht des Herrn, nichts süsser, als auf die Gebote des Herrn zu achten.
+24	1	Die Weisheit lobt sich selbst, inmitten ihres Volkes rühmt sie sich.
+24	2	In der Gemeinde des Höchsten tut sie ihren Mund auf, vor seinem Heer rühmt sie sich.
+24	3	Ich ging hervor aus dem Mund des Höchsten, wie Nebel bedeckte ich die Erde.
+24	4	In der Höhe schlug ich mein Zelt auf, mein Thron stand in einer Wolkensäule.
+24	5	Das Rund des Himmels umschritt ich allein, in der Tiefe der Abgründe ging ich umher.
+24	6	In den Wogen des Meeres, auf der ganzen Erde, in jedem Volk und jeder Nation erwarb ich Besitz.
+24	7	Bei ihnen allen suchte ich Rast: In wessen Erbe sollte ich einkehren?
+24	8	Da gebot mir der Schöpfer aller Dinge; er, der mich schuf, gab meinem Zelt Ruhe und sprach: «Schlage in Jakob dein Zelt auf, in Israel tritt dein Erbe an!»
+24	9	Vor aller Zeit, von Anfang an schuf er mich, bis in Ewigkeit vergehe ich nicht.
+24	10	Im heiligen Zelt versah ich vor ihm den Dienst, so wurde ich in Zion fest gegründet.
+24	11	Auch in der geliebten Stadt gab er mir Ruhe, in Jerusalem walte ich mit Vollmacht.
+24	12	Ich schlug Wurzeln in einem Volk, das in Ehren steht, im Anteil des Herrn, in seinem Erbe.
+24	13	Wie eine Zeder wuchs ich empor auf dem Libanon, wie eine Zypresse auf den Bergen des Hermon.
+24	14	Wie eine Palme wuchs ich empor in En-Gedi, wie Rosensträucher in Jericho, wie ein stattlicher Ölbaum in der Ebene, wie eine Platane wuchs ich empor.
+24	15	Wie Zimt und Aspalath verströmte ich Balsamduft, wie erlesene Myrrhe verbreitete ich Wohlgeruch, wie Galbanum, Räucherklaue und Tropfharz, wie der Rauch des Weihrauchs im Zelt.
+24	16	Wie eine Terebinthe breitete ich meine Zweige aus, meine Zweige sind Zweige der Herrlichkeit und der Anmut.
+24	17	Wie ein Weinstock liess ich Anmut sprossen, meine Blüten sind Frucht von Ansehen und Reichtum.
+24	19	Kommt zu mir, die ihr nach mir verlangt, esst euch satt an meinen Früchten!
+24	20	Denn an mich zu denken ist süsser als Honig, mein Erbe süsser als Wabenhonig.
+24	21	Die mich essen, hungern weiter, die mich trinken, dürsten weiter.
+24	22	Wer auf mich hört, wird nicht zuschanden, wer in mir sein Werk tut, sündigt nicht.
+24	23	Dies alles ist das Buch des Bundes Gottes, des Höchsten, das Gesetz, das Mose uns geboten hat, ein Erbe für die Versammlungen Jakobs.
+24	25	Es lässt Weisheit überfliessen wie der Pischon, wie der Tigris in den Tagen der ersten Früchte.
+24	26	Es lässt Einsicht anschwellen wie der Eufrat, wie der Jordan in den Tagen der Ernte.
+24	27	Es lässt Erziehung aufstrahlen wie das Licht, wie der Gihon in den Tagen der Weinlese.
+24	28	Der Erste kam nicht zu Ende, sie zu erkennen, so hat auch der Letzte sie nicht ergründet.
+24	29	Denn ihre Gedanken sind reicher als das Meer, ihr Rat ist tiefer als der grosse Abgrund.
+24	30	Ich aber ging wie ein Kanal aus einem Strom, wie eine Wasserleitung hinaus ins Paradies.
+24	31	Ich sprach: «Ich will meinen Garten tränken, mein Beet trunken machen.» Und siehe, mein Kanal wurde zum Strom, mein Strom wurde zum Meer.
+24	32	Noch will ich Erziehung leuchten lassen wie das Morgenlicht und sie aufstrahlen lassen bis in die Ferne.
+24	33	Noch will ich Lehre ausgiessen wie Prophetenwort und sie hinterlassen für alle kommenden Geschlechter.
+24	34	Seht: Nicht für mich allein habe ich mich gemüht, sondern für alle, die sie suchen.
+25	1	Drei Dinge haben mich schön gemacht, schön stehe ich da vor dem Herrn und den Menschen: Eintracht unter Brüdern, Freundschaft unter Nachbarn, Frau und Mann, die sich vertragen.
+25	2	Dreierlei Menschen aber hasst meine Seele, ihr Leben widert mich zutiefst an: einen Armen, der hochmütig ist, einen Reichen, der lügt, einen Greis, der die Ehe bricht und dem es an Einsicht fehlt.
+25	3	Hast du in der Jugend nichts gesammelt, wie willst du im Alter etwas finden?
+25	4	Wie schön, wenn graues Haar zu urteilen versteht und die Älteren Rat wissen!
+25	5	Wie schön ist Weisheit bei Greisen, bei den Geehrten Bedacht und Rat!
+25	6	Der Kranz der Greise ist reiche Erfahrung, ihr Ruhm die Furcht des Herrn.
+25	7	Neunerlei habe ich im Herzen glücklich gepriesen, ein Zehntes will ich laut aussprechen: Ein Mensch, der sich an seinen Kindern freut, der lebt und mit ansieht, wie seine Feinde fallen.
+25	8	Wohl dem, der mit einer einsichtigen Frau zusammenlebt, der mit der Zunge nicht ausgeglitten ist, der nicht als Sklave einem dienen musste, der ihn nicht wert ist.
+25	9	Wohl dem, der Klugheit gefunden hat, der zu Ohren spricht, die hören.
 25	10	Wie gross ist, wer Weisheit gefunden hat! Doch er steht nicht über dem, der den Herrn fürchtet.
-25	11	Die Furcht des Herrn hat alles übertroffen; wer sie festhält, mit wem wird er verglichen werden?
-25	13	Jeden Schlag, nur keinen Schlag des Herzens, und jede Schlechtigkeit, nur keine Schlechtigkeit einer Frau!
-25	14	Jede Trübsal, nur keine Trübsal von denen, die hassen, und jede Rache, nur keine Rache von Feinden!
-25	15	Es gibt kein Haupt über dem Haupt einer Schlange, und es gibt kein Aufbrausen über dem Aufbrausen eines Feindes.
-25	16	Mit einem Löwen und einem Drachen zusammenzuwohnen, daran werde ich eher Wohlgefallen haben als mit einer bösen Frau zusammenzuwohnen.
-25	17	Die Schlechtigkeit einer Frau macht sie anders anzusehen und verfinstert ihr Angesicht wie ein Bär.
-25	18	Mitten unter seinen Nächsten wird ihr Mann sich zu Tisch niederlegen, und unwillkürlich seufzt er tief und bitter.
-25	19	Klein ist alle Bosheit gegen die Bosheit einer Frau; das Los eines Sünders falle auf sie!
-25	20	Eine sandige Steige unter den Füssen eines Älteren: so ist eine Frau der Zunge für einen stillen Mann.
-25	21	Fall nicht nieder vor der Schönheit einer Frau, und nach einer Frau sehne dich nicht.
-25	22	Zorn und Unverschämtheit und grosse Scham: wenn eine Frau ihren Mann versorgt.
-25	23	Ein niedriges Herz und ein finsteres Angesicht und ein Schlag des Herzens ist eine böse Frau; schlaffe Hände und gelähmte Knie: eine, die ihren Mann nicht wohl preisen wird.
-25	24	Von einer Frau kam der Anfang der Sünde, und ihretwegen sterben wir alle.
-25	25	Gib dem Wasser keinen Durchlass und einer bösen Frau keinen Freimut.
-25	26	Geht sie nicht nach deiner Hand, so schneide sie ab von deinem Fleisch.
-26	1	Wohl dem Mann einer guten Frau, und die Zahl seiner Tage ist doppelt.
-26	2	Eine tüchtige Frau macht ihren Mann fröhlich, und seine Jahre wird sie in Frieden erfüllen.
-26	3	Eine gute Frau ist ein guter Anteil; im Anteil derer, die den Herrn fürchten, wird sie gegeben werden.
-26	4	Ob er reich ist oder arm, sein Herz ist gut, zu jeder Zeit ist sein Angesicht heiter.
-26	5	Vor dreien war mein Herz besorgt, und beim vierten Angesicht habe ich gefleht: die Anschwärzung einer Stadt und die Versammlung einer Menge und das Lügen gegen einen — ärger als der Tod ist das alles.
-26	6	Leid des Herzens und Trauer ist eine Frau, die Rivalin einer Frau ist, und eine Plage der Zunge, an der sie alle teilhaben lässt.
-26	7	Ein wankendes Ochsenjoch ist eine böse Frau; wer sie festhält, ist wie einer, der einen Skorpion umklammert.
-26	8	Ein grosser Zorn ist eine trunksüchtige Frau, und ihre Blösse wird sie nicht zudecken.
-26	9	Die Unzucht einer Frau wird an den Höhenflügen der Augen und an ihren Lidern erkannt werden.
-26	10	Über einer Tochter, die sich nicht scheut, mache die Wache fest, damit sie nicht, wenn sie Erleichterung findet, diese für sich gebraucht.
-26	11	Hinter einem unverschämten Auge her hüte dich, und staune nicht, wenn sie sich an dir verschuldet.
-26	12	Wie ein dürstender Wanderer wird sie den Mund öffnen und von jedem Wasser trinken, das ganz nahe ist; gegenüber jedem Pflock wird sie sitzen und vor dem Pfeil den Köcher öffnen.
-26	13	Die Gnade einer Frau wird ihren Mann erfreuen, und ihre Erfahrung wird seine Knochen fett machen.
-26	14	Ein Geben des Herrn ist eine schweigsame Frau, und es gibt keinen Gegenwert für eine wohlerzogene Seele.
-26	15	Gnade über Gnade ist eine schamhafte Frau, und es gibt kein Gewicht, das einer beherrschten Seele würdig ist.
-26	16	Die Sonne, die aufgeht in den Höhen des Herrn, und die Schönheit einer guten Frau im Schmuck ihres Hauses.
-26	17	Eine Lampe, die aufleuchtet auf dem heiligen Leuchter, und die Schönheit des Angesichts auf standfestem Wuchs.
-26	18	Goldene Säulen auf silbernem Sockel und schöne Füsse auf dem Brustkorb einer Stetigen.
-26	28	Über zweierlei ist mein Herz betrübt, und über das dritte ist Aufbrausen über mich gekommen: ein Krieger, dem es aus Bedürftigkeit fehlt, und verständige Männer, wenn sie wie Dreck behandelt werden; wer von der Gerechtigkeit wieder zur Sünde zieht, den wird der Herr für das Schwert bereiten.
-26	29	Kaum wird ein Kaufmann sich aus Verschuldung herausreissen, und ein Kleinhändler wird nicht von Sünde gerecht gesprochen werden.
+25	11	Die Furcht des Herrn übertrifft alles; wer an ihr festhält, wem ist er zu vergleichen?
+25	13	Jeden Schlag, nur keinen Schlag ins Herz, jede Bosheit, nur keine Bosheit einer Frau!
+25	14	Jede Trübsal, nur keine Trübsal von Hassern, jede Rache, nur keine Rache von Feinden!
+25	15	Kein Kopf geht über den Kopf der Schlange, keine Wut über die Wut des Feindes.
+25	16	Lieber will ich mit einem Löwen und einem Drachen zusammenleben als mit einer bösen Frau.
+25	17	Die Bosheit einer Frau verändert ihr Aussehen, sie verfinstert ihr Gesicht wie ein Bär.
+25	18	Liegt ihr Mann mitten unter seinen Nachbarn zu Tisch, so seufzt er wider Willen tief und bitter.
+25	19	Gering ist jede Bosheit gegen die Bosheit einer Frau; das Los des Sünders treffe sie!
+25	20	Ein sandiger Aufstieg unter den Füssen eines Alten — so ist eine geschwätzige Frau für einen stillen Mann.
+25	21	Verfall nicht der Schönheit einer Frau, sehne dich nicht nach einer Frau!
+25	22	Zorn, Frechheit und grosse Schande, wenn eine Frau ihren Mann ernährt.
+25	23	Ein bedrücktes Herz, ein finsteres Gesicht, ein Schlag ins Herz ist eine böse Frau; schlaffe Hände und gelähmte Knie: eine, die ihren Mann nicht glücklich macht.
+25	24	Von einer Frau nahm die Sünde ihren Anfang, ihretwegen sterben wir alle.
+25	25	Gib dem Wasser keinen Durchlass, einer bösen Frau keine freie Hand!
+25	26	Lässt sie sich nicht von deiner Hand leiten, so schneide sie ab von deinem Fleisch.
+26	1	Wohl dem Mann, der eine gute Frau hat; doppelt ist die Zahl seiner Tage.
+26	2	Eine tüchtige Frau macht ihren Mann froh, in Frieden erfüllt sie seine Jahre.
+26	3	Eine gute Frau ist ein guter Anteil, sie wird denen zuteil, die den Herrn fürchten.
+26	4	Ob reich, ob arm, sein Herz ist guter Dinge, zu jeder Zeit ist sein Angesicht heiter.
+26	5	Vor dreien bangt mein Herz, beim vierten Anblick flehe ich: die üble Nachrede einer Stadt, die Versammlung einer Menge und die lügnerische Anklage — ärger als der Tod ist das alles.
+26	6	Herzeleid und Trauer ist die Rivalin einer Frau, die Geissel ihrer Zunge lässt sie alle spüren.
+26	7	Ein wankendes Ochsenjoch ist eine böse Frau, wer sie festhält, umklammert einen Skorpion.
+26	8	Grossen Zorn erregt eine trunksüchtige Frau, ihre Blösse deckt sie nicht zu.
+26	9	Die Unzucht einer Frau verrät sich im Aufschlag der Augen, man erkennt sie an ihren Lidern.
+26	10	Über eine Tochter ohne Scheu verstärke die Wache, sonst findet sie Spielraum und nutzt ihn für sich.
+26	11	Gib acht, wohin ein schamloses Auge blickt, wundere dich nicht, wenn sie an dir schuldig wird!
+26	12	Wie ein durstiger Wanderer öffnet sie den Mund und trinkt von jedem Wasser in der Nähe; vor jedem Pflock lässt sie sich nieder und öffnet dem Pfeil den Köcher.
+26	13	Die Anmut einer Frau erfreut ihren Mann, ihre Erfahrung gibt seinen Knochen Mark.
+26	14	Eine Gabe des Herrn ist eine schweigsame Frau, eine wohlerzogene Seele ist durch nichts zu ersetzen.
+26	15	Anmut über Anmut ist eine schamhafte Frau, keine Waage wiegt eine beherrschte Seele auf.
+26	16	Die Sonne, die aufgeht in den Höhen des Herrn — die Schönheit einer guten Frau im Schmuck ihres Hauses.
+26	17	Die Lampe, die auf dem heiligen Leuchter strahlt — die Schönheit des Angesichts auf aufrechter Gestalt.
+26	18	Goldene Säulen auf silbernem Sockel — schöne Füsse unter festgefügtem Leib.
+26	28	Zweierlei betrübt mein Herz, beim dritten braust es in mir auf: ein Krieger, der in Armut darbt, einsichtige Männer, die man wie Dreck behandelt; wer von der Gerechtigkeit zur Sünde zurückkehrt, den wird der Herr für das Schwert bestimmen.
+26	29	Kaum reisst sich ein Kaufmann von der Schuld los, kein Krämer wird von der Sünde gerecht gesprochen.
 27	1	Um der Einkünfte willen haben viele gesündigt, und wer zu mehren sucht, wird das Auge abwenden.
 27	2	Zwischen den Fugen der Steine wird ein Pflock eingeschlagen werden, und zwischen Verkauf und Kauf wird die Sünde zerrieben werden.
 27	3	Hält er nicht mit Ernst an der Furcht des Herrn fest, so wird schnell sein Haus umgestossen werden.
