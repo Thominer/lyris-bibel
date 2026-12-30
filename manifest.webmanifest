@@ -3,7 +3,7 @@
  "short_name": "LYRIS-BIBEL",
  "lang": "de",
  "dir": "ltr",
- "description": "Eigenständige deutsche Übersetzung aus den Grundsprachen. Vorläufige Teilausgabe: Altes Testament und Neues Testament.",
+ "description": "Eigenständige deutsche Übersetzung aus den Grundsprachen: Altes Testament und Neues Testament.",
  "id": "./",
  "start_url": "./?start",
  "scope": "./",
